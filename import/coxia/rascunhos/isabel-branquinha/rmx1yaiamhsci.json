@@ -9,8 +9,18 @@
  "imgfonte": "",
  "imgdir": "",
  "fontes": "",
- "temFoto": false,
- "foto": null,
+ "temFoto": true,
+ "foto": {
+  "orig": {
+   "imgOriginal": "assets/uploads/rascunho-original-1795963506039.jpg"
+  },
+  "enq": {
+   "fx": 0.5,
+   "fy": 0.5,
+   "z": 1
+  },
+  "k": "1008508:0JoJeHRPiKRiyatZXttmmG5s7lQsB5UhXTiTykj0/Wg//9k=:G+PSp9q/KXDA56gf3qVZkXBV"
+ },
  "op": null,
  "autor": "Isabel Branquinha",
  "ev": {
@@ -23,9 +33,9 @@
   "modo": "agora",
   "data": ""
  },
- "quando": "2026-11-29T14:44:52.445Z",
+ "quando": "2026-11-29T14:45:08.286Z",
  "id": "rmx1yaiamhsci",
- "salvoEm": "2026-11-29T14:44:53.344Z",
+ "salvoEm": "2026-11-29T14:45:11.796Z",
  "por": "Isabel Branquinha",
  "v": 2
 }
