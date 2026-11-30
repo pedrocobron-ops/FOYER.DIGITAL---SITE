@@ -157,6 +157,11 @@ Como escolher:
   servem: no Brasil a foto fica protegida por 70 anos (Lei 9.610, art. 44).
   Exceção: colunas de opinião (tipo `coluna`) não precisam de foto (ordem do
   Pedro, 25/11/2026).
+- **nunca mexer em matéria da Isabel Branquinha (ordem do Pedro, 30/11/2026).**
+  Não editar, corrigir, reagendar nem propor correção em matéria assinada por
+  ela, publicada ou agendada. Pode ler e linkar as que já estão no ar. Se uma
+  apuração da mesa contradisser um texto dela, a matéria do Pedro traz o dado
+  certo com a fonte, e o aviso fica só na conversa, sem tocar no arquivo dela.
 - **agenda da semana às quintas (ordem do Pedro, 19/11/2026).** Toda quinta
   saem duas agendas assinadas por Pedro Amaral: São Paulo às 6h e Rio às 8h,
   cobrindo de quinta a domingo. Porte `agenda`, cat Guia, cats Em Cartaz.
