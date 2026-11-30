@@ -1,8 +1,244 @@
 {
- "coletado_em": "2026-11-27T13:48:40-03:00",
- "erro": "Expecting value: line 1 column 1 (char 0)",
+ "coletado_em": "2026-11-30T16:26:35-03:00",
  "fonte": "municipal",
  "itens": [
+  {
+   "area": {
+    "o": 0,
+    "v": "musica"
+   },
+   "categoria": {
+    "o": 0,
+    "v": "Música"
+   },
+   "id": "municipal-26722",
+   "imagem": {
+    "credito": "Divulgação / Theatro Municipal",
+    "o": 0,
+    "v": "https://theatromunicipal.org.br/wp-content/uploads/2026/10/creditos-paschoal-rodriguez-10-scaled.jpg"
+   },
+   "link_fonte": {
+    "o": 0,
+    "v": "https://theatromunicipal.org.br/eventos/tarsila-a-brasileira/"
+   },
+   "origens": [
+    {
+     "coletado_em": "2026-11-30T16:26:29-03:00",
+     "fonte": "municipal",
+     "url": "https://theatromunicipal.org.br/eventos/tarsila-a-brasileira/"
+    }
+   ],
+   "sessoes": [
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "Acima de 10 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 150
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://theatromunicipalsp.byinti.com/#/event/tarsila-a-brasileira"
+     },
+     "inicio": {
+      "o": 0,
+      "v": "2026-12-12T15:00"
+     },
+     "lugar": "theatro-municipal"
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "Acima de 10 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 150
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://theatromunicipalsp.byinti.com/#/event/tarsila-a-brasileira"
+     },
+     "inicio": {
+      "o": 0,
+      "v": "2026-12-12T20:00"
+     },
+     "lugar": "theatro-municipal"
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "Acima de 10 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 150
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://theatromunicipalsp.byinti.com/#/event/tarsila-a-brasileira"
+     },
+     "inicio": {
+      "o": 0,
+      "v": "2026-12-13T15:00"
+     },
+     "lugar": "theatro-municipal"
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "Acima de 10 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 150
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://theatromunicipalsp.byinti.com/#/event/tarsila-a-brasileira"
+     },
+     "inicio": {
+      "o": 0,
+      "v": "2026-12-13T20:00"
+     },
+     "lugar": "theatro-municipal"
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "Tarsila, a brasileira"
+   }
+  },
+  {
+   "area": {
+    "o": 0,
+    "v": "opera"
+   },
+   "categoria": {
+    "o": 0,
+    "v": "Ópera"
+   },
+   "id": "municipal-24586",
+   "imagem": {
+    "credito": "Divulgação / Theatro Municipal",
+    "o": 0,
+    "v": "https://theatromunicipal.org.br/wp-content/uploads/2026/08/os-pescadores-de-perolas.jpg"
+   },
+   "link_fonte": {
+    "o": 0,
+    "v": "https://theatromunicipal.org.br/eventos/opera-os-pescadores-de-perolas-de-georges-bizet/"
+   },
+   "origens": [
+    {
+     "coletado_em": "2026-11-30T16:26:29-03:00",
+     "fonte": "municipal",
+     "url": "https://theatromunicipal.org.br/eventos/opera-os-pescadores-de-perolas-de-georges-bizet/"
+    }
+   ],
+   "sessoes": [
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "Acima de 12 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 150
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://theatromunicipalsp.byinti.com/#/event/opera-pescadores-de-perolas-ctmsp"
+     },
+     "inicio": {
+      "o": 0,
+      "v": "2026-12-01T20:00"
+     },
+     "lugar": "theatro-municipal"
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "Acima de 12 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 150
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://theatromunicipalsp.byinti.com/#/event/opera-pescadores-de-perolas-ctmsp"
+     },
+     "inicio": {
+      "o": 0,
+      "v": "2026-12-02T20:00"
+     },
+     "lugar": "theatro-municipal"
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "Acima de 12 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 150
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://theatromunicipalsp.byinti.com/#/event/opera-pescadores-de-perolas-ctmsp"
+     },
+     "inicio": {
+      "o": 0,
+      "v": "2026-12-04T20:00"
+     },
+     "lugar": "theatro-municipal"
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "Acima de 12 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 150
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://theatromunicipalsp.byinti.com/#/event/opera-pescadores-de-perolas-ctmsp"
+     },
+     "inicio": {
+      "o": 0,
+      "v": "2026-12-05T17:00"
+     },
+     "lugar": "theatro-municipal"
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "Acima de 12 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 150
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://theatromunicipalsp.byinti.com/#/event/opera-pescadores-de-perolas-ctmsp"
+     },
+     "inicio": {
+      "o": 0,
+      "v": "2026-12-06T17:00"
+     },
+     "lugar": "theatro-municipal"
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "Ópera Os Pescadores de Pérolas, de Georges Bizet"
+   }
+  },
   {
    "area": {
     "o": 0,
@@ -298,300 +534,6 @@
    },
    "categoria": {
     "o": 0,
-    "v": "Música"
-   },
-   "id": "municipal-26722",
-   "imagem": {
-    "credito": "Divulgação / Theatro Municipal",
-    "o": 0,
-    "v": "https://theatromunicipal.org.br/wp-content/uploads/2026/10/creditos-paschoal-rodriguez-10-scaled.jpg"
-   },
-   "link_fonte": {
-    "o": 0,
-    "v": "https://theatromunicipal.org.br/eventos/tarsila-a-brasileira/"
-   },
-   "origens": [
-    {
-     "coletado_em": "2026-11-08T14:51:37-03:00",
-     "fonte": "municipal",
-     "url": "https://theatromunicipal.org.br/eventos/tarsila-a-brasileira/"
-    }
-   ],
-   "sessoes": [
-    {
-     "classificacao": {
-      "o": 0,
-      "v": "Acima de 10 anos"
-     },
-     "duracao_min": {
-      "o": 0,
-      "v": 150
-     },
-     "ingresso": {
-      "o": 0,
-      "v": "https://theatromunicipalsp.byinti.com/#/event/tarsila-a-brasileira"
-     },
-     "inicio": {
-      "o": 0,
-      "v": "2026-12-12T15:00"
-     },
-     "lugar": "theatro-municipal"
-    },
-    {
-     "classificacao": {
-      "o": 0,
-      "v": "Acima de 10 anos"
-     },
-     "duracao_min": {
-      "o": 0,
-      "v": 150
-     },
-     "ingresso": {
-      "o": 0,
-      "v": "https://theatromunicipalsp.byinti.com/#/event/tarsila-a-brasileira"
-     },
-     "inicio": {
-      "o": 0,
-      "v": "2026-12-12T20:00"
-     },
-     "lugar": "theatro-municipal"
-    },
-    {
-     "classificacao": {
-      "o": 0,
-      "v": "Acima de 10 anos"
-     },
-     "duracao_min": {
-      "o": 0,
-      "v": 150
-     },
-     "ingresso": {
-      "o": 0,
-      "v": "https://theatromunicipalsp.byinti.com/#/event/tarsila-a-brasileira"
-     },
-     "inicio": {
-      "o": 0,
-      "v": "2026-12-13T15:00"
-     },
-     "lugar": "theatro-municipal"
-    },
-    {
-     "classificacao": {
-      "o": 0,
-      "v": "Acima de 10 anos"
-     },
-     "duracao_min": {
-      "o": 0,
-      "v": 150
-     },
-     "ingresso": {
-      "o": 0,
-      "v": "https://theatromunicipalsp.byinti.com/#/event/tarsila-a-brasileira"
-     },
-     "inicio": {
-      "o": 0,
-      "v": "2026-12-13T20:00"
-     },
-     "lugar": "theatro-municipal"
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "Tarsila, a brasileira"
-   }
-  },
-  {
-   "area": {
-    "o": 0,
-    "v": "opera"
-   },
-   "categoria": {
-    "o": 0,
-    "v": "Ópera"
-   },
-   "id": "municipal-24586",
-   "imagem": {
-    "credito": "Divulgação / Theatro Municipal",
-    "o": 0,
-    "v": "https://theatromunicipal.org.br/wp-content/uploads/2026/08/os-pescadores-de-perolas.jpg"
-   },
-   "link_fonte": {
-    "o": 0,
-    "v": "https://theatromunicipal.org.br/eventos/opera-os-pescadores-de-perolas-de-georges-bizet/"
-   },
-   "origens": [
-    {
-     "coletado_em": "2026-11-08T14:51:37-03:00",
-     "fonte": "municipal",
-     "url": "https://theatromunicipal.org.br/eventos/opera-os-pescadores-de-perolas-de-georges-bizet/"
-    }
-   ],
-   "sessoes": [
-    {
-     "classificacao": {
-      "o": 0,
-      "v": "Acima de 12 anos"
-     },
-     "duracao_min": {
-      "o": 0,
-      "v": 150
-     },
-     "ingresso": {
-      "o": 0,
-      "v": "https://theatromunicipalsp.byinti.com/#/event/opera-pescadores-de-perolas-ctmsp"
-     },
-     "inicio": {
-      "o": 0,
-      "v": "2026-11-27T20:00"
-     },
-     "lugar": "theatro-municipal"
-    },
-    {
-     "classificacao": {
-      "o": 0,
-      "v": "Acima de 12 anos"
-     },
-     "duracao_min": {
-      "o": 0,
-      "v": 150
-     },
-     "ingresso": {
-      "o": 0,
-      "v": "https://theatromunicipalsp.byinti.com/#/event/opera-pescadores-de-perolas-ctmsp"
-     },
-     "inicio": {
-      "o": 0,
-      "v": "2026-11-28T17:00"
-     },
-     "lugar": "theatro-municipal"
-    },
-    {
-     "classificacao": {
-      "o": 0,
-      "v": "Acima de 12 anos"
-     },
-     "duracao_min": {
-      "o": 0,
-      "v": 150
-     },
-     "ingresso": {
-      "o": 0,
-      "v": "https://theatromunicipalsp.byinti.com/#/event/opera-pescadores-de-perolas-ctmsp"
-     },
-     "inicio": {
-      "o": 0,
-      "v": "2026-11-29T17:00"
-     },
-     "lugar": "theatro-municipal"
-    },
-    {
-     "classificacao": {
-      "o": 0,
-      "v": "Acima de 12 anos"
-     },
-     "duracao_min": {
-      "o": 0,
-      "v": 150
-     },
-     "ingresso": {
-      "o": 0,
-      "v": "https://theatromunicipalsp.byinti.com/#/event/opera-pescadores-de-perolas-ctmsp"
-     },
-     "inicio": {
-      "o": 0,
-      "v": "2026-12-01T20:00"
-     },
-     "lugar": "theatro-municipal"
-    },
-    {
-     "classificacao": {
-      "o": 0,
-      "v": "Acima de 12 anos"
-     },
-     "duracao_min": {
-      "o": 0,
-      "v": 150
-     },
-     "ingresso": {
-      "o": 0,
-      "v": "https://theatromunicipalsp.byinti.com/#/event/opera-pescadores-de-perolas-ctmsp"
-     },
-     "inicio": {
-      "o": 0,
-      "v": "2026-12-02T20:00"
-     },
-     "lugar": "theatro-municipal"
-    },
-    {
-     "classificacao": {
-      "o": 0,
-      "v": "Acima de 12 anos"
-     },
-     "duracao_min": {
-      "o": 0,
-      "v": 150
-     },
-     "ingresso": {
-      "o": 0,
-      "v": "https://theatromunicipalsp.byinti.com/#/event/opera-pescadores-de-perolas-ctmsp"
-     },
-     "inicio": {
-      "o": 0,
-      "v": "2026-12-04T20:00"
-     },
-     "lugar": "theatro-municipal"
-    },
-    {
-     "classificacao": {
-      "o": 0,
-      "v": "Acima de 12 anos"
-     },
-     "duracao_min": {
-      "o": 0,
-      "v": 150
-     },
-     "ingresso": {
-      "o": 0,
-      "v": "https://theatromunicipalsp.byinti.com/#/event/opera-pescadores-de-perolas-ctmsp"
-     },
-     "inicio": {
-      "o": 0,
-      "v": "2026-12-05T17:00"
-     },
-     "lugar": "theatro-municipal"
-    },
-    {
-     "classificacao": {
-      "o": 0,
-      "v": "Acima de 12 anos"
-     },
-     "duracao_min": {
-      "o": 0,
-      "v": 150
-     },
-     "ingresso": {
-      "o": 0,
-      "v": "https://theatromunicipalsp.byinti.com/#/event/opera-pescadores-de-perolas-ctmsp"
-     },
-     "inicio": {
-      "o": 0,
-      "v": "2026-12-06T17:00"
-     },
-     "lugar": "theatro-municipal"
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "Ópera Os Pescadores de Pérolas, de Georges Bizet"
-   }
-  },
-  {
-   "area": {
-    "o": 0,
-    "v": "musica"
-   },
-   "categoria": {
-    "o": 0,
     "v": "Concertos"
    },
    "id": "municipal-9761",
@@ -670,9 +612,9 @@
    },
    "origens": [
     {
-     "coletado_em": "2026-11-27T13:48:37-03:00",
+     "coletado_em": "2026-11-30T16:26:29-03:00",
      "fonte": "municipal",
-     "url": "https://theatromunicipal.org.br/eventos/corpo-sonoro/"
+     "url": "https://theatromunicipal.org.br/eventos/tarsila-a-brasileira/"
     }
    ]
   },
@@ -695,7 +637,7 @@
    ]
   }
  ],
- "nota": "73 páginas de evento conferidas",
- "ok": false,
- "rodou_em": "2026-11-29T12:41:27-03:00"
+ "nota": "71 páginas de evento conferidas",
+ "ok": true,
+ "rodou_em": "2026-11-30T16:26:35-03:00"
 }

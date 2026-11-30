@@ -1,211 +1,58 @@
 {
- "coletado_em": "2026-11-29T12:41:23-03:00",
+ "coletado_em": "2026-11-30T16:26:26-03:00",
  "fonte": "museufutebol",
  "itens": [
   {
    "area": {
     "o": 0,
-    "v": "cursos"
+    "v": "eventos"
    },
-   "id": "museufutebol-visitas-educativas-para-publico-espontaneo",
+   "id": "museufutebol-super-terca",
    "imagem": {
     "credito": "Divulgação / Museu do Futebol",
     "o": 0,
-    "v": "https://museudofutebol.org.br/wp-content/uploads/2024/12/0817_Amaury_02-1-768x435.jpg"
+    "v": "https://museudofutebol.org.br/wp-content/uploads/2025/04/Museu_20240703_001_NiltonFukuda-768x410.jpg"
    },
    "link_fonte": {
     "o": 0,
-    "v": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-358/"
+    "v": "https://museudofutebol.org.br/evento/super-terca-17/"
    },
    "origens": [
     {
-     "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23040",
-     "coletado_em": "2026-11-29T12:41:23-03:00",
+     "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23086",
+     "coletado_em": "2026-11-30T16:26:26-03:00",
      "fonte": "museufutebol",
-     "url": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-358/"
-    },
-    {
-     "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23042",
-     "coletado_em": "2026-11-29T12:41:23-03:00",
-     "fonte": "museufutebol",
-     "url": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-359/"
-    },
-    {
-     "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23076",
-     "coletado_em": "2026-11-29T12:41:23-03:00",
-     "fonte": "museufutebol",
-     "url": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-360/"
-    },
-    {
-     "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23084",
-     "coletado_em": "2026-11-29T12:41:23-03:00",
-     "fonte": "museufutebol",
-     "url": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-362/"
-    },
-    {
-     "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23082",
-     "coletado_em": "2026-11-29T12:41:23-03:00",
-     "fonte": "museufutebol",
-     "url": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-361/"
+     "url": "https://museudofutebol.org.br/evento/super-terca-17/"
     }
    ],
    "sessoes": [
     {
      "fim": {
       "o": 0,
-      "v": "2026-11-29T12:30"
+      "v": "2026-12-01T21:00"
      },
      "inicio": {
       "o": 0,
-      "v": "2026-11-29T11:00"
+      "v": "2026-12-01T09:00"
      },
      "link": {
       "o": 0,
-      "v": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-358/"
+      "v": "https://museudofutebol.org.br/evento/super-terca-17/"
      },
      "lugar": "museu-do-futebol",
      "sala": {
       "o": 0,
-      "v": "Grande Área"
-     }
-    },
-    {
-     "fim": {
-      "o": 1,
-      "v": "2026-11-29T15:30"
-     },
-     "inicio": {
-      "o": 1,
-      "v": "2026-11-29T14:00"
-     },
-     "link": {
-      "o": 1,
-      "v": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-359/"
-     },
-     "lugar": "museu-do-futebol",
-     "sala": {
-      "o": 1,
-      "v": "Grande Área"
-     }
-    },
-    {
-     "fim": {
-      "o": 2,
-      "v": "2026-12-05T15:30"
-     },
-     "inicio": {
-      "o": 2,
-      "v": "2026-12-05T14:00"
-     },
-     "link": {
-      "o": 2,
-      "v": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-360/"
-     },
-     "lugar": "museu-do-futebol",
-     "sala": {
-      "o": 2,
-      "v": "Grande Área"
-     }
-    },
-    {
-     "fim": {
-      "o": 3,
-      "v": "2026-12-06T12:30"
-     },
-     "inicio": {
-      "o": 3,
-      "v": "2026-12-06T11:00"
-     },
-     "link": {
-      "o": 3,
-      "v": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-362/"
-     },
-     "lugar": "museu-do-futebol",
-     "sala": {
-      "o": 3,
-      "v": "Grande Área"
-     }
-    },
-    {
-     "fim": {
-      "o": 4,
-      "v": "2026-12-06T15:30"
-     },
-     "inicio": {
-      "o": 4,
-      "v": "2026-12-06T14:00"
-     },
-     "link": {
-      "o": 4,
-      "v": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-361/"
-     },
-     "lugar": "museu-do-futebol",
-     "sala": {
-      "o": 4,
-      "v": "Grande Área"
+      "v": "Museu do Futebol"
      }
     }
    ],
    "titulo": {
     "o": 0,
-    "v": "Visitas educativas para público espontâneo"
+    "v": "Super Terça"
    },
    "trecho": {
     "o": 0,
-    "v": "Nos fins de semana e feriados, o Museu do Futebol oferece visitas acompanhadas pelo time educativo, com grupos de até 15 pessoas por ordem de chegada. A experiência dura cerca de 11h30, começa pela mostra temporária e…"
-   }
-  },
-  {
-   "area": {
-    "o": 0,
-    "v": "cursos"
-   },
-   "id": "museufutebol-atividade-educativa-desafio-copas-do-mundo",
-   "imagem": {
-    "credito": "Divulgação / Museu do Futebol",
-    "o": 0,
-    "v": "https://museudofutebol.org.br/wp-content/uploads/2025/07/250111_DesafioCopasMundo_Matheus1-768x487.jpg"
-   },
-   "link_fonte": {
-    "o": 0,
-    "v": "https://museudofutebol.org.br/evento/atividade-educativa-desafio-copas-do-mundo-7/"
-   },
-   "origens": [
-    {
-     "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23044",
-     "coletado_em": "2026-11-29T12:41:23-03:00",
-     "fonte": "museufutebol",
-     "url": "https://museudofutebol.org.br/evento/atividade-educativa-desafio-copas-do-mundo-7/"
-    }
-   ],
-   "sessoes": [
-    {
-     "fim": {
-      "o": 0,
-      "v": "2026-11-29T15:00"
-     },
-     "inicio": {
-      "o": 0,
-      "v": "2026-11-29T14:00"
-     },
-     "link": {
-      "o": 0,
-      "v": "https://museudofutebol.org.br/evento/atividade-educativa-desafio-copas-do-mundo-7/"
-     },
-     "lugar": "museu-do-futebol",
-     "sala": {
-      "o": 0,
-      "v": "Almanaque da Bola (2º andar)"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "Atividade Educativa | Desafio: Copas do Mundo"
-   },
-   "trecho": {
-    "o": 0,
-    "v": "O jogo educativo Desafio: Copas do Mundo visa compreender os efeitos da globalização no futebol internacional, naquilo que se refere à continuidade de uma visão eurocentrista do esporte e à manutenção de uma…"
+    "v": "Na primeira terça-feira de cada mês, o Museu do Futebol tem horário estendido até às 21h e entrada gratuita, com acesso permitido até às 20h."
    }
   },
   {
@@ -226,7 +73,7 @@
    "origens": [
     {
      "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23078",
-     "coletado_em": "2026-11-29T12:41:23-03:00",
+     "coletado_em": "2026-11-30T16:26:26-03:00",
      "fonte": "museufutebol",
      "url": "https://museudofutebol.org.br/evento/192-encontro-memofut/"
     }
@@ -279,13 +126,13 @@
    "origens": [
     {
      "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/22861",
-     "coletado_em": "2026-11-29T12:41:23-03:00",
+     "coletado_em": "2026-11-30T16:26:26-03:00",
      "fonte": "museufutebol",
      "url": "https://museudofutebol.org.br/evento/espaco-dente-de-leite-73/"
     },
     {
      "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23080",
-     "coletado_em": "2026-11-29T12:41:23-03:00",
+     "coletado_em": "2026-11-30T16:26:26-03:00",
      "fonte": "museufutebol",
      "url": "https://museudofutebol.org.br/evento/espaco-dente-de-leite-74/"
     }
@@ -338,6 +185,109 @@
     "o": 0,
     "v": "O Espaço Dente de Leite oferece, no terceiro fim de semana do mês, uma experiência lúdica no Museu do Futebol para bebês e crianças de até 3 anos, estimulando o brincar e a descoberta junto às famílias e cuidadores."
    }
+  },
+  {
+   "area": {
+    "o": 0,
+    "v": "cursos"
+   },
+   "id": "museufutebol-visitas-educativas-para-publico-espontaneo",
+   "imagem": {
+    "credito": "Divulgação / Museu do Futebol",
+    "o": 0,
+    "v": "https://museudofutebol.org.br/wp-content/uploads/2024/12/0817_Amaury_02-1-768x435.jpg"
+   },
+   "link_fonte": {
+    "o": 0,
+    "v": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-360/"
+   },
+   "origens": [
+    {
+     "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23076",
+     "coletado_em": "2026-11-30T16:26:26-03:00",
+     "fonte": "museufutebol",
+     "url": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-360/"
+    },
+    {
+     "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23084",
+     "coletado_em": "2026-11-30T16:26:26-03:00",
+     "fonte": "museufutebol",
+     "url": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-362/"
+    },
+    {
+     "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23082",
+     "coletado_em": "2026-11-30T16:26:26-03:00",
+     "fonte": "museufutebol",
+     "url": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-361/"
+    }
+   ],
+   "sessoes": [
+    {
+     "fim": {
+      "o": 0,
+      "v": "2026-12-05T15:30"
+     },
+     "inicio": {
+      "o": 0,
+      "v": "2026-12-05T14:00"
+     },
+     "link": {
+      "o": 0,
+      "v": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-360/"
+     },
+     "lugar": "museu-do-futebol",
+     "sala": {
+      "o": 0,
+      "v": "Grande Área"
+     }
+    },
+    {
+     "fim": {
+      "o": 1,
+      "v": "2026-12-06T12:30"
+     },
+     "inicio": {
+      "o": 1,
+      "v": "2026-12-06T11:00"
+     },
+     "link": {
+      "o": 1,
+      "v": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-362/"
+     },
+     "lugar": "museu-do-futebol",
+     "sala": {
+      "o": 1,
+      "v": "Grande Área"
+     }
+    },
+    {
+     "fim": {
+      "o": 2,
+      "v": "2026-12-06T15:30"
+     },
+     "inicio": {
+      "o": 2,
+      "v": "2026-12-06T14:00"
+     },
+     "link": {
+      "o": 2,
+      "v": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-361/"
+     },
+     "lugar": "museu-do-futebol",
+     "sala": {
+      "o": 2,
+      "v": "Grande Área"
+     }
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "Visitas educativas para público espontâneo"
+   },
+   "trecho": {
+    "o": 0,
+    "v": "Nos fins de semana e feriados, o Museu do Futebol oferece visitas acompanhadas pelo time educativo, com grupos de até 15 pessoas por ordem de chegada. A experiência dura cerca de 11h30, começa pela mostra temporária e…"
+   }
   }
  ],
  "lugares": [
@@ -353,7 +303,7 @@
    },
    "origens": [
     {
-     "coletado_em": "2026-11-29T12:41:23-03:00",
+     "coletado_em": "2026-11-30T16:26:26-03:00",
      "fonte": "museufutebol",
      "url": "https://www.museudofutebol.org.br"
     }
@@ -364,7 +314,7 @@
    }
   }
  ],
- "nota": "9 sessões nos próximos 45 dias",
+ "nota": "7 sessões nos próximos 45 dias",
  "ok": true,
- "rodou_em": "2026-11-29T12:41:23-03:00"
+ "rodou_em": "2026-11-30T16:26:26-03:00"
 }

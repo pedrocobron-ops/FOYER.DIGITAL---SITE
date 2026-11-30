@@ -1,204 +1,7 @@
 {
- "coletado_em": "2026-11-27T13:47:44-03:00",
- "erro": "Expecting value: line 1 column 1 (char 0)",
+ "coletado_em": "2026-11-30T16:26:00-03:00",
  "fonte": "cinemateca",
  "itens": [
-  {
-   "area": {
-    "o": 0,
-    "v": "cinema"
-   },
-   "categoria": {
-    "o": 0,
-    "v": "Sessão"
-   },
-   "id": "cinemateca-sessao-de-encerramento",
-   "imagem": {
-    "credito": "Divulgação / Cinemateca Brasileira",
-    "o": 0,
-    "v": "https://cinemateca.org.br/wp-content/uploads/2026/11/cbs_id_joao_candido-768x322.webp"
-   },
-   "link_fonte": {
-    "o": 0,
-    "v": "https://cinemateca.org.br/exibicao/sessao-de-encerramento-3/"
-   },
-   "origens": [
-    {
-     "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67500",
-     "coletado_em": "2026-11-27T13:47:44-03:00",
-     "fonte": "cinemateca",
-     "url": "https://cinemateca.org.br/exibicao/sessao-de-encerramento-3/"
-    }
-   ],
-   "sessoes": [
-    {
-     "inicio": {
-      "o": 0,
-      "v": "2026-11-27T20:00"
-     },
-     "link": {
-      "o": 0,
-      "v": "https://cinemateca.org.br/exibicao/sessao-de-encerramento-3/"
-     },
-     "lugar": "cinemateca-brasileira",
-     "sala": {
-      "o": 0,
-      "v": "Sala Grande Otelo"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "SESSÃO DE ENCERRAMENTO"
-   }
-  },
-  {
-   "area": {
-    "o": 0,
-    "v": "cinema"
-   },
-   "categoria": {
-    "o": 0,
-    "v": "Sessão, Infantil"
-   },
-   "id": "cinemateca-sabado-infantil-alice-dos-anjos",
-   "imagem": {
-    "credito": "Divulgação / Cinemateca Brasileira",
-    "o": 0,
-    "v": "https://cinemateca.org.br/wp-content/uploads/2024/06/cbs_id_alice_dos_anjos-768x432.jpg"
-   },
-   "link_fonte": {
-    "o": 0,
-    "v": "https://cinemateca.org.br/exibicao/sabado-infantil-alice-dos-anjos/"
-   },
-   "origens": [
-    {
-     "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67670",
-     "coletado_em": "2026-11-27T13:47:44-03:00",
-     "fonte": "cinemateca",
-     "url": "https://cinemateca.org.br/exibicao/sabado-infantil-alice-dos-anjos/"
-    }
-   ],
-   "sessoes": [
-    {
-     "inicio": {
-      "o": 0,
-      "v": "2026-11-28T14:30"
-     },
-     "link": {
-      "o": 0,
-      "v": "https://cinemateca.org.br/exibicao/sabado-infantil-alice-dos-anjos/"
-     },
-     "lugar": "cinemateca-brasileira",
-     "sala": {
-      "o": 0,
-      "v": "Sala Grande Otelo"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "SÁBADO INFANTIL | ALICE DOS ANJOS"
-   }
-  },
-  {
-   "area": {
-    "o": 0,
-    "v": "cinema"
-   },
-   "categoria": {
-    "o": 0,
-    "v": "Sessão"
-   },
-   "id": "cinemateca-a-dama-do-cine-shanghai",
-   "imagem": {
-    "credito": "Divulgação / Cinemateca Brasileira",
-    "o": 0,
-    "v": "https://cinemateca.org.br/wp-content/uploads/2024/01/cbs_id_a_dama_do_cine_shangai-768x432.jpg"
-   },
-   "link_fonte": {
-    "o": 0,
-    "v": "https://cinemateca.org.br/exibicao/a-dama-do-cine-shanghai-3/"
-   },
-   "origens": [
-    {
-     "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67599",
-     "coletado_em": "2026-11-27T13:47:44-03:00",
-     "fonte": "cinemateca",
-     "url": "https://cinemateca.org.br/exibicao/a-dama-do-cine-shanghai-3/"
-    }
-   ],
-   "sessoes": [
-    {
-     "inicio": {
-      "o": 0,
-      "v": "2026-11-28T19:30"
-     },
-     "link": {
-      "o": 0,
-      "v": "https://cinemateca.org.br/exibicao/a-dama-do-cine-shanghai-3/"
-     },
-     "lugar": "cinemateca-brasileira",
-     "sala": {
-      "o": 0,
-      "v": "Sala Grande Otelo"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "A DAMA DO CINE SHANGHAI"
-   }
-  },
-  {
-   "area": {
-    "o": 0,
-    "v": "cinema"
-   },
-   "categoria": {
-    "o": 0,
-    "v": "Sessão"
-   },
-   "id": "cinemateca-os-doces-barbaros",
-   "imagem": {
-    "credito": "Divulgação / Cinemateca Brasileira",
-    "o": 0,
-    "v": "https://cinemateca.org.br/wp-content/uploads/2026/11/cbs_id_os_doces_barbaros-768x432.jpg"
-   },
-   "link_fonte": {
-    "o": 0,
-    "v": "https://cinemateca.org.br/exibicao/sessao-especial-os-doces-barbaros/"
-   },
-   "origens": [
-    {
-     "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67348",
-     "coletado_em": "2026-11-27T13:47:44-03:00",
-     "fonte": "cinemateca",
-     "url": "https://cinemateca.org.br/exibicao/sessao-especial-os-doces-barbaros/"
-    }
-   ],
-   "sessoes": [
-    {
-     "inicio": {
-      "o": 0,
-      "v": "2026-11-29T16:00"
-     },
-     "link": {
-      "o": 0,
-      "v": "https://cinemateca.org.br/exibicao/sessao-especial-os-doces-barbaros/"
-     },
-     "lugar": "cinemateca-brasileira",
-     "sala": {
-      "o": 0,
-      "v": "Sala Grande Otelo"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "OS DOCES BÁRBAROS"
-   }
-  },
   {
    "area": {
     "o": 0,
@@ -216,7 +19,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67823",
-     "coletado_em": "2026-11-27T13:47:44-03:00",
+     "coletado_em": "2026-11-30T16:26:00-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/apresentacao-blu-ray/"
     }
@@ -260,7 +63,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67834",
-     "coletado_em": "2026-11-27T13:47:44-03:00",
+     "coletado_em": "2026-11-30T16:26:00-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/apresentacao-institucional/"
     }
@@ -309,7 +112,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67844",
-     "coletado_em": "2026-11-27T13:47:44-03:00",
+     "coletado_em": "2026-11-30T16:26:00-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/pre-estreia-di-cavalcanti-di-glauber-restaurado-em-4k/"
     }
@@ -358,7 +161,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67846",
-     "coletado_em": "2026-11-27T13:47:44-03:00",
+     "coletado_em": "2026-11-30T16:26:00-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/pre-estreia-amazonas-amazonas-restaurado-em-4k/"
     }
@@ -407,7 +210,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67367",
-     "coletado_em": "2026-11-27T13:47:44-03:00",
+     "coletado_em": "2026-11-30T16:26:00-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/revisao-critica-do-cinema-brasileiro-deus-e-o-diabo-na-terra-do-sol/"
     }
@@ -456,7 +259,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67848",
-     "coletado_em": "2026-11-27T13:47:44-03:00",
+     "coletado_em": "2026-11-30T16:26:00-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/exibicao-do-documentario-glauber-4k/"
     }
@@ -500,7 +303,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67851",
-     "coletado_em": "2026-11-27T13:47:44-03:00",
+     "coletado_em": "2026-11-30T16:26:00-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/conversa-com-o-publico/"
     }
@@ -534,6 +337,59 @@
    },
    "categoria": {
     "o": 0,
+    "v": "Cursos e debates"
+   },
+   "id": "cinemateca-oficina-mediacao-cultural-e-memoria-audiovisual-conhecendo-o-acervo-da-bibliotec",
+   "imagem": {
+    "credito": "Divulgação / Cinemateca Brasileira",
+    "o": 0,
+    "v": "https://cinemateca.org.br/wp-content/uploads/2024/07/cb_20240729105137_4330_cb-768x512.jpg"
+   },
+   "link_fonte": {
+    "o": 0,
+    "v": "https://cinemateca.org.br/exibicao/oficina-mediacao-cultural-e-memoria-audiovisual-conhecendo-o-acervo-da-biblioteca-da-cinemateca-brasileira/"
+   },
+   "origens": [
+    {
+     "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67868",
+     "coletado_em": "2026-11-30T16:26:00-03:00",
+     "fonte": "cinemateca",
+     "url": "https://cinemateca.org.br/exibicao/oficina-mediacao-cultural-e-memoria-audiovisual-conhecendo-o-acervo-da-biblioteca-da-cinemateca-brasileira/"
+    }
+   ],
+   "sessoes": [
+    {
+     "inicio": {
+      "o": 0,
+      "v": "2026-12-03T15:00"
+     },
+     "link": {
+      "o": 0,
+      "v": "https://cinemateca.org.br/exibicao/oficina-mediacao-cultural-e-memoria-audiovisual-conhecendo-o-acervo-da-biblioteca-da-cinemateca-brasileira/"
+     },
+     "lugar": "cinemateca-brasileira",
+     "sala": {
+      "o": 0,
+      "v": "Biblioteca do Centro de Documentação e Pesquisa Paulo Emilio Sales Gomes"
+     }
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "OFICINA | MEDIAÇÃO CULTURAL E MEMÓRIA AUDIOVISUAL: CONHECENDO O ACERVO DA BIBLIOTECA DA CINEMATECA BRASILEIRA"
+   },
+   "trecho": {
+    "o": 0,
+    "v": "No dia 3 de dezembro (quinta-feira), a Cinemateca Brasileira promove a oficina MEDIAÇÃO CULTURAL E MEMÓRIA AUDIOVISUAL: CONHECENDO O ACERVO DA BIBLIOTECA DA CINEMATECA BRASILEIRA, com Renato Noviello (Cinemateca…"
+   }
+  },
+  {
+   "area": {
+    "o": 0,
+    "v": "cinema"
+   },
+   "categoria": {
+    "o": 0,
     "v": "Sessão"
    },
    "id": "cinemateca-sessao-dupla-patio-e-barravento",
@@ -549,7 +405,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67723",
-     "coletado_em": "2026-11-27T13:47:44-03:00",
+     "coletado_em": "2026-11-30T16:26:00-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/sessao-dupla-patio-e-barravento/"
     }
@@ -593,7 +449,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67725",
-     "coletado_em": "2026-11-27T13:47:44-03:00",
+     "coletado_em": "2026-11-30T16:26:00-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/painel-cinema-negro-na-obra-de-glauber-rocha/"
     }
@@ -642,7 +498,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67727",
-     "coletado_em": "2026-11-27T13:47:44-03:00",
+     "coletado_em": "2026-11-30T16:26:00-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/o-leao-de-sete-cabecas-2/"
     }
@@ -691,7 +547,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67746",
-     "coletado_em": "2026-11-27T13:47:44-03:00",
+     "coletado_em": "2026-11-30T16:26:00-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/pre-estreia-historia-do-brasil-restaurado-em-4k/"
     }
@@ -725,6 +581,112 @@
    },
    "categoria": {
     "o": 0,
+    "v": "Evento"
+   },
+   "id": "cinemateca-feira-sabor-nacional-2025-edicao-de-natal-dezembro-2026",
+   "imagem": {
+    "credito": "Divulgação / Cinemateca Brasileira",
+    "o": 0,
+    "v": "https://cinemateca.org.br/wp-content/uploads/2025/09/az_2432-768x512.jpg"
+   },
+   "link_fonte": {
+    "o": 0,
+    "v": "https://cinemateca.org.br/exibicao/feira-sabor-nacional-2025-edicao-de-natal-dezembro-2026/"
+   },
+   "origens": [
+    {
+     "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67886",
+     "coletado_em": "2026-11-30T16:26:00-03:00",
+     "fonte": "cinemateca",
+     "url": "https://cinemateca.org.br/exibicao/feira-sabor-nacional-2025-edicao-de-natal-dezembro-2026/"
+    }
+   ],
+   "sessoes": [
+    {
+     "fim": {
+      "o": 0,
+      "v": "2026-12-06T18:00"
+     },
+     "inicio": {
+      "o": 0,
+      "v": "2026-12-05T10:00"
+     },
+     "link": {
+      "o": 0,
+      "v": "https://cinemateca.org.br/exibicao/feira-sabor-nacional-2025-edicao-de-natal-dezembro-2026/"
+     },
+     "lugar": "cinemateca-brasileira",
+     "sala": {
+      "o": 0,
+      "v": "Espaço Alberto Cavalcanti / Área Externa"
+     }
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "FEIRA SABOR NACIONAL 2025 – EDIÇÃO DE NATAL – DEZEMBRO 2026"
+   },
+   "trecho": {
+    "o": 0,
+    "v": "Feira Sabor Nacional celebra as festas de final de ano com delícias para a ceia, presentes, encontros e experiências gastronômicas imperdíveis. Consolidada como um dos principais eventos gastronômicos da capital, a…"
+   }
+  },
+  {
+   "area": {
+    "o": 0,
+    "v": "cinema"
+   },
+   "categoria": {
+    "o": 0,
+    "v": "Sessão"
+   },
+   "id": "cinemateca-o-silencio-das-ostras",
+   "imagem": {
+    "credito": "Divulgação / Cinemateca Brasileira",
+    "o": 0,
+    "v": "https://cinemateca.org.br/wp-content/uploads/2025/09/longa-e-protagonizado-pelas-atrizes-barbara-colen-e-lavinia-castelari-em-tres-diferentes-tempos-cred-olhar-filmes-2-768x512.webp"
+   },
+   "link_fonte": {
+    "o": 0,
+    "v": "https://cinemateca.org.br/exibicao/o-silencio-das-ostras-2/"
+   },
+   "origens": [
+    {
+     "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67883",
+     "coletado_em": "2026-11-30T16:26:00-03:00",
+     "fonte": "cinemateca",
+     "url": "https://cinemateca.org.br/exibicao/o-silencio-das-ostras-2/"
+    }
+   ],
+   "sessoes": [
+    {
+     "inicio": {
+      "o": 0,
+      "v": "2026-12-05T15:00"
+     },
+     "link": {
+      "o": 0,
+      "v": "https://cinemateca.org.br/exibicao/o-silencio-das-ostras-2/"
+     },
+     "lugar": "cinemateca-brasileira",
+     "sala": {
+      "o": 0,
+      "v": "Sala Grande Otelo"
+     }
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "O SILÊNCIO DAS OSTRAS"
+   }
+  },
+  {
+   "area": {
+    "o": 0,
+    "v": "cinema"
+   },
+   "categoria": {
+    "o": 0,
     "v": "Sessão"
    },
    "id": "cinemateca-pre-estreia-terra-fertil",
@@ -740,7 +702,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67861",
-     "coletado_em": "2026-11-27T13:47:44-03:00",
+     "coletado_em": "2026-11-30T16:26:00-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/pre-estreia-terra-fertil/"
     }
@@ -784,7 +746,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67748",
-     "coletado_em": "2026-11-27T13:47:44-03:00",
+     "coletado_em": "2026-11-30T16:26:00-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/painel-retrospectiva-das-metodologias-de-restauro-na-obra-de-glauber-rocha/"
     }
@@ -833,7 +795,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67750",
-     "coletado_em": "2026-11-27T13:47:44-03:00",
+     "coletado_em": "2026-11-30T16:26:00-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/deus-e-o-diabo-na-terra-do-sol-2/"
     }
@@ -882,7 +844,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67637",
-     "coletado_em": "2026-11-27T13:47:44-03:00",
+     "coletado_em": "2026-11-30T16:26:00-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/mais-pesado-e-o-ceu/"
     }
@@ -931,7 +893,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67752",
-     "coletado_em": "2026-11-27T13:47:44-03:00",
+     "coletado_em": "2026-11-30T16:26:00-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/o-dragao-da-maldade-contra-o-santo-guerreiro-3/"
     }
@@ -980,7 +942,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67754",
-     "coletado_em": "2026-11-27T13:47:44-03:00",
+     "coletado_em": "2026-11-30T16:26:00-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/a-idade-da-terra-2/"
     }
@@ -1029,7 +991,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67781",
-     "coletado_em": "2026-11-27T13:47:44-03:00",
+     "coletado_em": "2026-11-30T16:26:00-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/pre-estreia-tripoli-a-tale-of-three-cities/"
     }
@@ -1078,7 +1040,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67369",
-     "coletado_em": "2026-11-27T13:47:44-03:00",
+     "coletado_em": "2026-11-30T16:26:00-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/revisao-critica-do-cinema-brasileiro-canal-100-processos-de-restauro-na-cinemateca-brasileira/"
     }
@@ -1127,7 +1089,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67371",
-     "coletado_em": "2026-11-27T13:47:44-03:00",
+     "coletado_em": "2026-11-30T16:26:00-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/a-paixao-de-joana-darc/"
     }
@@ -1168,7 +1130,7 @@
    },
    "origens": [
     {
-     "coletado_em": "2026-11-27T13:47:44-03:00",
+     "coletado_em": "2026-11-30T16:26:00-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br"
     }
@@ -1179,7 +1141,7 @@
    }
   }
  ],
- "nota": "24 sessões nos próximos 45 dias",
- "ok": false,
- "rodou_em": "2026-11-29T12:41:13-03:00"
+ "nota": "23 sessões nos próximos 45 dias",
+ "ok": true,
+ "rodou_em": "2026-11-30T16:26:00-03:00"
 }
