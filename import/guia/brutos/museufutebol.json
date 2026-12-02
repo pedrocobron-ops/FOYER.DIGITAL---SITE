@@ -1,5 +1,5 @@
 {
- "coletado_em": "2026-11-30T16:26:26-03:00",
+ "coletado_em": "2026-12-01T23:53:45-03:00",
  "fonte": "museufutebol",
  "itens": [
   {
@@ -20,7 +20,7 @@
    "origens": [
     {
      "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23086",
-     "coletado_em": "2026-11-30T16:26:26-03:00",
+     "coletado_em": "2026-12-01T23:53:45-03:00",
      "fonte": "museufutebol",
      "url": "https://museudofutebol.org.br/evento/super-terca-17/"
     }
@@ -73,7 +73,7 @@
    "origens": [
     {
      "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23078",
-     "coletado_em": "2026-11-30T16:26:26-03:00",
+     "coletado_em": "2026-12-01T23:53:45-03:00",
      "fonte": "museufutebol",
      "url": "https://museudofutebol.org.br/evento/192-encontro-memofut/"
     }
@@ -126,13 +126,13 @@
    "origens": [
     {
      "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/22861",
-     "coletado_em": "2026-11-30T16:26:26-03:00",
+     "coletado_em": "2026-12-01T23:53:45-03:00",
      "fonte": "museufutebol",
      "url": "https://museudofutebol.org.br/evento/espaco-dente-de-leite-73/"
     },
     {
      "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23080",
-     "coletado_em": "2026-11-30T16:26:26-03:00",
+     "coletado_em": "2026-12-01T23:53:45-03:00",
      "fonte": "museufutebol",
      "url": "https://museudofutebol.org.br/evento/espaco-dente-de-leite-74/"
     }
@@ -204,19 +204,19 @@
    "origens": [
     {
      "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23076",
-     "coletado_em": "2026-11-30T16:26:26-03:00",
+     "coletado_em": "2026-12-01T23:53:45-03:00",
      "fonte": "museufutebol",
      "url": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-360/"
     },
     {
      "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23084",
-     "coletado_em": "2026-11-30T16:26:26-03:00",
+     "coletado_em": "2026-12-01T23:53:45-03:00",
      "fonte": "museufutebol",
      "url": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-362/"
     },
     {
      "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23082",
-     "coletado_em": "2026-11-30T16:26:26-03:00",
+     "coletado_em": "2026-12-01T23:53:45-03:00",
      "fonte": "museufutebol",
      "url": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-361/"
     }
@@ -288,6 +288,63 @@
     "o": 0,
     "v": "Nos fins de semana e feriados, o Museu do Futebol oferece visitas acompanhadas pelo time educativo, com grupos de até 15 pessoas por ordem de chegada. A experiência dura cerca de 11h30, começa pela mostra temporária e…"
    }
+  },
+  {
+   "area": {
+    "o": 0,
+    "v": "eventos"
+   },
+   "id": "museufutebol-sonhar-o-mundo",
+   "imagem": {
+    "credito": "Divulgação / Museu do Futebol",
+    "o": 0,
+    "v": "https://museudofutebol.org.br/wp-content/uploads/2026/12/AS-PRIMEIRAS-768x481.png"
+   },
+   "link_fonte": {
+    "o": 0,
+    "v": "https://museudofutebol.org.br/evento/sonhar-o-mundo/"
+   },
+   "origens": [
+    {
+     "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23089",
+     "coletado_em": "2026-12-01T23:53:45-03:00",
+     "fonte": "museufutebol",
+     "url": "https://museudofutebol.org.br/evento/sonhar-o-mundo/"
+    }
+   ],
+   "sessoes": [
+    {
+     "fim": {
+      "o": 0,
+      "v": "2026-12-06T15:00"
+     },
+     "inicio": {
+      "o": 0,
+      "v": "2026-12-06T14:00"
+     },
+     "link": {
+      "o": 0,
+      "v": "https://museudofutebol.org.br/evento/sonhar-o-mundo/"
+     },
+     "lugar": "museu-do-futebol",
+     "preco": {
+      "o": 0,
+      "v": "Livre"
+     },
+     "sala": {
+      "o": 0,
+      "v": "Auditório do Museu do Futebol"
+     }
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "Sonhar o Mundo"
+   },
+   "trecho": {
+    "o": 0,
+    "v": "O Museu do Futebol integra a programação da iniciativa Sonhar o Mundo 2026 com a exibição do documentário Varzeanas: guardiãs de territórios em disputa , dirigido por Beatriz Calheta Silva. O filme apresenta histórias…"
+   }
   }
  ],
  "lugares": [
@@ -303,7 +360,7 @@
    },
    "origens": [
     {
-     "coletado_em": "2026-11-30T16:26:26-03:00",
+     "coletado_em": "2026-12-01T23:53:45-03:00",
      "fonte": "museufutebol",
      "url": "https://www.museudofutebol.org.br"
     }
@@ -314,7 +371,7 @@
    }
   }
  ],
- "nota": "7 sessões nos próximos 45 dias",
+ "nota": "8 sessões nos próximos 45 dias",
  "ok": true,
- "rodou_em": "2026-11-30T16:26:26-03:00"
+ "rodou_em": "2026-12-01T23:53:45-03:00"
 }
