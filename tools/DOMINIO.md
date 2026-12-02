@@ -149,6 +149,12 @@ tem nada a ver com o e-mail — o e-mail continua na Google, onde sempre esteve.
 
 ## 4. Google Search Console
 
+**Onde está (02/12/2026):** a propriedade de Domínio foyer.digital mora na
+conta Google pessoal do Pedro que termina em "cobron1" (não na conta do
+programa, que não tem acesso). Verificada pelo TXT da seção 00. O Search
+Console avisa de um token de verificação não usado: é o segundo TXT, e pode
+ficar.
+
 - Criar propriedade **Domínio** (`foyer.digital`) com verificação por DNS TXT.
 - Enviar `sitemap.xml` e `sitemap-news.xml`.
 - Em seguida (não precisa esperar indexar): Publisher Center.
