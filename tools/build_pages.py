@@ -53,6 +53,7 @@ if CDN and not CDN.startswith('https://'):
 # contato) e um ponto de contato. Sem data de fundação nem endereço: o site
 # diz 2023 num lugar e o canal é anterior, e o rodapé diz São Paulo enquanto a
 # privacidade diz Santos. Entram quando o Pedro decidir, não por chute.
+# 02/12/2026: o Pedro decidiu, 2023 e São Paulo (ver foundingDate e address).
 import json as _json_org
 try:
     _EMAIL_CASA = (_json_org.load(open(os.path.join(ROOT, 'import/site.json'))).get('emailContato') or '').strip()
@@ -68,6 +69,11 @@ ORG_LD = ('<script type="application/ld+json">' + _json_org.dumps({
         'contactPoint': [{'@type': 'ContactPoint', 'contactType': 'Redação', 'email': _EMAIL_CASA,
                           'url': f'{BASE}/contato.html', 'availableLanguage': 'pt-BR'}]} if _EMAIL_CASA else {}),
     'url': f'{BASE}/', 'logo': f'{BASE}/assets/logo/foyer-stacked-gold.png',
+    # fundação e sede pública decididas pelo Pedro em 02/12/2026: 2023 e São
+    # Paulo (a matriz da empresa, em Santos, segue na política de privacidade,
+    # que identifica o controlador dos dados pelo CNPJ)
+    'foundingDate': '2023',
+    'address': {'@type': 'PostalAddress', 'addressLocality': 'São Paulo', 'addressRegion': 'SP', 'addressCountry': 'BR'},
     'sameAs': ['https://www.youtube.com/@Foyer.digital', 'https://www.instagram.com/foyer.digital/',
                'https://open.spotify.com/show/4GBFkc9ZaHC09krfoguHbm'],
     'publishingPrinciples': f'{BASE}/principios.html',
