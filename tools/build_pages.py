@@ -2732,7 +2732,11 @@ index_body = TICKER + '''
 _manchete_capa = _capa_tipo(_p0, f"post-{_p0['slug']}.html", grande=True, classe='ph cover ph-tipo') if _sem_foto_op(_p0) else f'''<a class="ph cover" href="post-{_p0['slug']}.html" aria-hidden="true" tabindex="-1">
         <img src="{wiximg(_p0['img'], 1600)}"{_srcset_capa(_p0['img'])} alt=""{_title_cred(_p0)} loading="eager" fetchpriority="high" decoding="async" onerror="this.style.display='none'">
       </a>'''
+# O título principal da capa era a manchete do dia, que muda todo dia. Agora
+# é fixo, com a marca (auditoria de SEO de 21/11/2026); a manchete virou h2
+# com o mesmo desenho (.manchete-tit no CSS).
 index_main = f'''<main id="conteudo">
+<h1 class="sr-only">FOYER, o saguão do teatro brasileiro</h1>
 <section class="frontpage wrap">
   <div class="fp-grid">
     <article class="manchete">
@@ -2742,7 +2746,7 @@ index_main = f'''<main id="conteudo">
           <span class="tag wine">{_tipo_rotulo(_p0) if _eh_opiniao(_p0) else _e(_p0['cat'])}</span>
           <span class="tag">Manchete</span>
         </div>
-        {'' if _sem_foto_op(_p0) else f'<h1><a href="post-{_p0["slug"]}.html">{_e(_p0["title"])}</a></h1>'}
+        {'' if _sem_foto_op(_p0) else f'<h2 class="manchete-tit"><a href="post-{_p0["slug"]}.html">{_e(_p0["title"])}</a></h2>'}
         <p class="dek">{_p0['desc']}</p>
         <div class="share-row" role="group" aria-label="Compartilhar esta matéria">
           <button class="sbtn" data-share="whats" data-title="{safe(_p0['title'])}" data-url="{BASE}/post-{_p0['slug']}.html">WhatsApp</button>
@@ -5396,6 +5400,71 @@ def _em_cartaz_de(p):
             out.append((m, ev))
     return out[:3]
 
+# A ABERTURA DO VERBETE COM A VOZ DO FOYER (auditoria de SEO de 21/11/2026).
+# Quase todo verbete abria com a frase da Wikipédia, e 1.400 páginas com o
+# mesmo texto de outro site pesam na avaliação do site inteiro. Agora a
+# primeira coisa do verbete, a descrição da página e a do dado estruturado são
+# o que só o FOYER sabe: em quantas matérias a pessoa aparece, de quando a
+# quando, a mais recente, em que programa esteve. Tudo contado do acervo; o
+# resumo da Wikipédia continua abaixo, com a atribuição.
+_MESES_ABRE = ('janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho',
+               'agosto', 'setembro', 'outubro', 'novembro', 'dezembro')
+
+def _mes_ano(d):
+    try:
+        return f'{_MESES_ABRE[int(d[5:7]) - 1]} de {d[:4]}'
+    except Exception:
+        return d[:4]
+
+def _abertura_foyer(p):
+    aps = p.get('aparicoes') or []
+    nome = p['nome']
+    mats = {}
+    for a in aps:
+        if a['tipo'] == 'materia' and a.get('papel') != 'foto':
+            mats.setdefault(a['url'], a)
+    mats = sorted(mats.values(), key=lambda a: a.get('data', ''))
+    assina = sum(1 for a in mats if a.get('papel') == 'autor')
+    tema = sum(1 for a in mats if a.get('papel') == 'tema')
+    frases = []
+    _n = lambda x: f'{x:,}'.replace(',', '.')
+    if assina and assina * 2 >= len(mats):
+        # quem escreve na casa: conta o que assina, não as menções
+        frases.append(f'{nome} assina {_n(assina)} texto{"s" if assina != 1 else ""} no FOYER')
+    elif mats:
+        anos = sorted({a['data'][:4] for a in mats if a.get('data')})
+        quando = (f', entre {anos[0]} e {anos[-1]}' if len(anos) > 1 else (f', em {anos[0]}' if anos else ''))
+        f = f'{nome} aparece em {_n(len(mats))} matéria{"s" if len(mats) != 1 else ""} do FOYER{quando}'
+        if tema:
+            f += (f', e é o assunto principal de {tema} delas' if len(mats) > 1 and tema > 1
+                  else (', e é o assunto principal de uma delas' if len(mats) > 1 else ', como assunto principal'))
+        frases.append(f)
+        ult = mats[-1]
+        if len(mats) > 1 and ult.get('titulo'):
+            frases.append(f'A mais recente, de {_mes_ano(ult.get("data", ""))}, é “{ult["titulo"].strip()}”')
+    progs = {}
+    for a in aps:
+        if a['tipo'] != 'materia' and a.get('papel') in ('convidado', 'apresenta'):
+            prog = a['titulo'].partition(': ')[0].strip()
+            if prog:
+                progs.setdefault((a['papel'], prog), set()).add((a.get('data') or '')[:4])
+    apres = [k[1] for k in progs if k[0] == 'apresenta']
+    conv = [(k[1], sorted(x for x in v if x)) for k, v in progs.items() if k[0] == 'convidado' and k[1] not in apres]
+    if apres:
+        frases.append('Apresenta ' + ' e '.join(apres[:2]) + ' no canal do FOYER')
+    if conv:
+        partes = [prog + (f' ({", ".join(anos)})' if anos else '') for prog, anos in conv[:3]]
+        frases.append('Esteve no ' + ', no '.join(partes[:-1]) + (' e no ' if len(partes) > 1 else '') + partes[-1])
+    # em cartaz só como tema ou citado; quem assina a matéria não está no palco
+    _hj = datetime.now(timezone.utc).date().isoformat()
+    for a in aps:
+        if a['tipo'] == 'materia' and a.get('papel') in ('tema', 'citado'):
+            _ev = (_MAT_POR_SLUG.get(a['url'].replace('post-', '', 1).replace('.html', '')) or {}).get('evento') or {}
+            if _ev.get('inicio') and (_ev.get('fim') or _ev['inicio']) >= _hj:
+                frases.append('Está em cartaz agora, segundo as nossas matérias')
+                break
+    return '. '.join(frases) + '.' if frases else ''
+
 def pessoa_page(sp, p):
     aps = p['aparicoes']
     mats = [a for a in aps if a['tipo'] == 'materia']
@@ -5411,6 +5480,9 @@ def pessoa_page(sp, p):
                  f'<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br" target="_blank" rel="noopener license">CC BY-SA 4.0</a></span>'
                  if p.get('bioFonte') else '')
         bio = f'<p class="vb-bio">{safe(p["bio"])}{fonte}</p>'
+        _abre = _abertura_foyer(p)
+        if _abre:
+            bio = f'<p class="vb-abre">{safe(_abre)}</p>\n        ' + bio
     else:
         partes = []
         if n_mat: partes.append(f'{n_mat} matéria{"s" if n_mat != 1 else ""}')
@@ -5544,7 +5616,8 @@ def _ld_pessoa(sp, p):
     d = {'@context': 'https://schema.org', '@type': 'Person', 'name': p['nome'],
          'url': f'{BASE}/pessoa-{sp}.html'}
     if p.get('funcao'): d['jobTitle'] = p['funcao']
-    if p.get('bio'): d['description'] = p['bio'][:300]
+    _abre = _abertura_foyer(p)
+    if _abre or p.get('bio'): d['description'] = (_abre or p['bio'])[:300]
     if p.get('foto'):
         _im = _foto_og(p)
         d['image'] = _im if _im.startswith('http') else f'{BASE}/{_im}'
@@ -6511,8 +6584,11 @@ _SPLASH = '''<div id="abre" hidden>
 }catch(e){}})();</script>'''
 
 # capa tem ordem própria: ticker+masthead antes da nav
-capa_html = (head('FOYER — Teatro, Cultura & Arte',
-                  'FOYER — portal de teatro, música e cultura. Notícias, crítica, revista semanal, programas e a Enciclopédia do Teatro Musical Brasileiro.',
+# Título e descrição da capa com o que o FOYER é (auditoria de SEO de
+# 21/11/2026): "FOYER" sozinho é palavra comum (saguão) e marca de outras
+# empresas; o título precisa dizer teatro e teatro musical brasileiro.
+capa_html = (head('FOYER | Portal de teatro e teatro musical brasileiro',
+                  'O FOYER é o portal do teatro e do teatro musical brasileiro: notícias, crítica, o que está em cartaz, revista semanal, programas e a Enciclopédia do Teatro Musical Brasileiro.',
                   ld=BUSCA_LD, ads=True)
              + '\n' + _SPLASH + '\n' + DEFS + '\n' + '<header class="topo">\n' + index_body + '\n' + UTIL + '</header>\n' + nav('index.html')
              + '\n' + index_main + '\n' + ADS_CASA + FOOTER + '</body>\n</html>\n')
@@ -6528,12 +6604,48 @@ _tot = len(NOTICIAS)
 _pages = (_tot + POR_PAGINA - 1) // POR_PAGINA
 for _n in range(1, _pages + 1):
     _fname = 'noticias.html' if _n == 1 else f'noticias-p{_n}.html'
-    page(_fname, f'Notícias — página {_n} — FOYER',
-         'Todas as matérias do FOYER.' if _n == 1 else f'Todas as matérias do FOYER, página {_n} de {_pages}.', 'noticias.html',
+    page(_fname, 'Notícias de teatro e teatro musical | FOYER' if _n == 1 else f'Notícias de teatro e teatro musical, página {_n} | FOYER',
+         ('Notícias de teatro, teatro musical e cultura no Brasil: estreias, elencos, temporadas, prêmios e bastidores, atualizadas todos os dias pela redação do FOYER.'
+          if _n == 1 else f'Notícias de teatro e teatro musical do FOYER, página {_n} de {_pages}.'), 'noticias.html',
          listing_body(NOTICIAS, _n, _pages, 'noticias', 'Notícias',
                       f'{_tot} matérias no acervo — página {_n} de {_pages}'))
 
 _TITULO_CAT = {'Crítica': 'Críticas escritas do acervo'}
+# Título e descrição de cada editoria (auditoria de SEO de 21/11/2026): era
+# "Teatro — FOYER" e "Matérias de Teatro no FOYER.", que não dizem nada ao
+# Google. Editoria nova sem linha aqui fica com um texto genérico decente.
+_SEO_CAT = {
+    'Teatro': ('Notícias de teatro brasileiro',
+               'Estreias, temporadas, elencos, montagens e bastidores do teatro brasileiro, com cobertura diária do FOYER.'),
+    'Teatro Musical': ('Notícias de teatro musical no Brasil e na Broadway',
+                       'Musicais em cartaz, estreias, elencos, audições e bastidores do teatro musical brasileiro e internacional.'),
+    'Crítica': ('Críticas de teatro e teatro musical',
+                'Críticas escritas do FOYER sobre espetáculos de teatro e teatro musical, com o olhar da redação.'),
+    'Cinema': ('Cinema: notícias e estreias',
+               'Notícias de cinema, estreias, festivais e adaptações de teatro e musicais para as telas.'),
+    'Música': ('Música: notícias, shows e lançamentos',
+               'Shows, discos, turnês e a música que atravessa o teatro e o teatro musical.'),
+    'Dança': ('Dança: espetáculos e notícias',
+              'Espetáculos de dança, companhias, estreias e festivais no Brasil.'),
+    'Televisão': ('Televisão: notícias e bastidores',
+                  'Novelas, séries e programas de TV, e os artistas do teatro que passam pela televisão.'),
+    'Streaming': ('Streaming: séries, filmes e musicais',
+                  'O que estreia no streaming, com atenção a musicais, adaptações e artistas do teatro.'),
+    'Literatura': ('Literatura: livros, autores e dramaturgia',
+                   'Lançamentos, autores, dramaturgia publicada e os livros que viram palco.'),
+    'Exposições': ('Exposições em cartaz e arte',
+                   'Exposições, mostras e museus, com destaque para o que dialoga com as artes cênicas.'),
+    'Audições': ('Audições e testes para teatro e musicais',
+                 'Audições abertas, testes de elenco e oportunidades para artistas de teatro e teatro musical.'),
+    'Edital': ('Editais de cultura e teatro',
+               'Editais, leis de incentivo, prêmios e chamadas abertas para quem faz teatro e cultura no Brasil.'),
+    'Show': ('Shows: agenda e notícias',
+             'Shows, turnês e apresentações musicais no Brasil.'),
+    'Festa': ('Festas e eventos culturais', 'Festas, celebrações e eventos da cena cultural.'),
+    'Programa': ('Programas do FOYER', 'Os programas em vídeo e áudio do FOYER, com entrevistas e bastidores.'),
+    'Astrologia': ('Astrologia', 'A coluna de astrologia do FOYER.'),
+    'Notícia': ('Notícias de cultura', 'Notícias de cultura do FOYER.'),
+}
 for _c in _cats:
     _posts = [x for x in NOTICIAS if x['cat'] == _c or _c in x.get('cats', [])]
     _cp = (len(_posts) + POR_PAGINA - 1) // POR_PAGINA
@@ -6544,8 +6656,9 @@ for _c in _cats:
         # FOYER" (12/10/2026): a editoria de textos ganha nome próprio, e a
         # seção Crítica (com os vídeos) fica com o nome curto
         _tc = _TITULO_CAT.get(_c, _c)
-        page(_fname, f'{_tc} — FOYER' if _n == 1 else f'{_tc} — página {_n} de {_cp} — FOYER',
-             f'Matérias de {_c} no FOYER.' if _n == 1 else f'Matérias de {_c} no FOYER, página {_n} de {_cp}.', 'noticias.html',
+        _st, _sd = _SEO_CAT.get(_c, (_tc, f'Notícias e matérias de {_c} no FOYER, o portal do teatro e do teatro musical brasileiro.'))
+        page(_fname, f'{_st} | FOYER' if _n == 1 else f'{_st}, página {_n} | FOYER',
+             _sd if _n == 1 else f'{_sd.rstrip(".")}. Página {_n} de {_cp}.', 'noticias.html',
              listing_body(_posts, _n, _cp, _base, _c,
                           f'{len(_posts)} matérias — página {_n} de {_cp}', active=_c))
 
@@ -6553,7 +6666,7 @@ _ec_posts = [x for x in NOTICIAS if _em_cartaz(x)]
 _ec_pages = max(1, (len(_ec_posts) + POR_PAGINA - 1) // POR_PAGINA)
 for _n in range(1, _ec_pages + 1):
     _fname = 'cat-em-cartaz.html' if _n == 1 else f'cat-em-cartaz-p{_n}.html'
-    page(_fname, 'Em Cartaz — FOYER' if _n == 1 else f'Em Cartaz — página {_n} de {_ec_pages} — FOYER',
+    page(_fname, 'Em cartaz: peças e musicais em temporada | FOYER' if _n == 1 else f'Em cartaz, página {_n} | FOYER',
          'Peças em temporada agora, cobertas pelo FOYER.' if _n == 1 else f'Peças em temporada agora, cobertas pelo FOYER, página {_n} de {_ec_pages}.', 'noticias.html',
          listing_body(_ec_posts, _n, _ec_pages, 'cat-em-cartaz', 'Em Cartaz',
                       f'{len(_ec_posts)} espetáculo(s) em temporada agora — a página se atualiza sozinha',
@@ -9061,10 +9174,16 @@ for _sp, _pp in PESSOAS.items():
                and not any(a.get('tipo') == 'episodio' and a.get('papel') != 'mencionado'
                            for a in _pp.get('aparicoes', []))
                and len(_pp.get('aparicoes', [])) <= 2)
-              or not _pp.get('confirmada'))
+              or not _pp.get('confirmada')
+              # auditoria de SEO de 21/11/2026: menos de duas matérias ou
+              # programas de verdade (sem contar foto e citação no episódio)
+              # ainda não é conteúdo próprio do FOYER; fica fora do Google
+              # até ganhar a segunda aparição
+              or len({a['url'] for a in _pp.get('aparicoes', [])
+                      if a.get('papel') not in ('foto', 'mencionado')}) < 2)
     if _magro:
         _FORA_SITEMAP.add('pessoa-' + _sp + '.html')
-    _d = (_pp.get('bio') or '').split('. ')[0]
+    _d = _abertura_foyer(_pp) or (_pp.get('bio') or '').split('. ')[0]
     if len(_d) > 180:  # corta em palavra inteira e sem conectivo solto no fim ("a voz de Portugal e .")
         _d = _d[:180].rsplit(' ', 1)[0].rstrip(' ,;:')
         while _d.split(' ')[-1].lower() in ('e', 'de', 'da', 'do', 'das', 'dos', 'a', 'o', 'as', 'os', 'em', 'no', 'na', 'com', 'por', 'que', 'um', 'uma', 'ou', 'como', 'para', 'pelo', 'pela'):
@@ -9334,7 +9453,10 @@ urls = sorted(os.path.basename(f) for f in _g.glob(os.path.join(ROOT, '*.html'))
               and not os.path.basename(f).startswith('cat-em-cartaz')
               and os.path.basename(f) not in _FORA_SITEMAP
               and os.path.basename(f) not in _OP_VAZIAS
-              and not os.path.basename(f).startswith('revista-prova-'))
+              and not os.path.basename(f).startswith('revista-prova-')
+              # páginas 2, 3... das listas saem do sitemap (auditoria de SEO de
+              # 21/11/2026): continuam no ar e o Google as acha pelos links
+              and not _re.search(r'-p\d+\.html$', os.path.basename(f)))
 # apelidos e grafias juntadas (regras -> apelidos) entram na busca: quem digita
 # "Zé Celso" acha as matérias de José Celso Martinez Corrêa
 _ALIAS_DE = {}
