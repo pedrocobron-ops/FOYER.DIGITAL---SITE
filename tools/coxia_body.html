@@ -1711,6 +1711,8 @@ ingressos e divisor."></textarea>
           <div>
             <div class="sec-h"><h3>Palco de honra</h3><span>as matérias mais lidas e compartilhadas</span></div>
             <div class="rk-tg">
+              <!-- "Hoje" (03/12/2026, pedido do Pedro): desde a meia-noite de Brasília -->
+              <button type="button" data-rk="hoje">Hoje</button>
               <button type="button" class="on" data-rk="semana">Esta semana</button>
               <button type="button" data-rk="geral">Desde sempre</button>
             </div>
@@ -11891,14 +11893,16 @@ ingressos e divisor."></textarea>
       return titulos().then(function(map){
         (rows || []).forEach(function(r){
           // contagem vira número antes de ir para o HTML (12/10/2026)
-          r.v = Number(RK_MODO === 'semana' ? r.views_semana : r.views) || 0;
-          r.s = Number(RK_MODO === 'semana' ? r.shares_semana : r.shares) || 0;
+          r.v = Number(RK_MODO === 'hoje' ? r.views_hoje : RK_MODO === 'semana' ? r.views_semana : r.views) || 0;
+          r.s = Number(RK_MODO === 'hoje' ? r.shares_hoje : RK_MODO === 'semana' ? r.shares_semana : r.shares) || 0;
           r.pts = r.v + r.s * 3;
         });
-        rows = (rows || []).filter(function(r){ return r.pts > 0; })
+        rows = (rows || []).filter(function(r){ return r.slug && r.pts > 0; })
           .sort(function(a,b){ return b.pts - a.pts; }).slice(0, 10);
         if(!rows.length){
-          el.innerHTML = '<div class="vazio-box">O contador acabou de estrear — as primeiras leituras aparecem aqui em breve</div>';
+          el.innerHTML = RK_MODO === 'hoje'
+            ? '<div class="vazio-box">Ainda sem leituras hoje. O dia conta a partir da meia-noite de Brasília.</div>'
+            : '<div class="vazio-box">O contador acabou de estrear — as primeiras leituras aparecem aqui em breve</div>';
           return;
         }
         var porAutor = {};
