@@ -11887,7 +11887,11 @@ ingressos e divisor."></textarea>
   function carregarRanking(){
     var el = $('rank-list');
     el.innerHTML = '<div class="vazio-box">Carregando o ranking…</div>';
-    fetch(RKC.url + '/rest/v1/foyer_ranking?select=*', {
+    // O banco entrega no máximo 1.000 linhas por consulta e já há mais
+    // matérias que isso: sem ordem, a mais lida do dia podia ficar de fora
+    // (03/12/2026). Agora pede as 200 mais lidas da aba escolhida.
+    var _col = RK_MODO === 'hoje' ? 'views_hoje' : RK_MODO === 'semana' ? 'views_semana' : 'views';
+    fetch(RKC.url + '/rest/v1/foyer_ranking?select=*&slug=not.is.null&' + _col + '=gt.0&order=' + _col + '.desc&limit=200', {
       headers: { 'apikey': RKC.key, 'Authorization': 'Bearer ' + RKC.key }
     }).then(function(r){ if(!r.ok) throw 0; return r.json(); }).then(function(rows){
       return titulos().then(function(map){
