@@ -1,60 +1,7 @@
 {
- "coletado_em": "2026-12-01T23:53:45-03:00",
+ "coletado_em": "2026-12-03T04:43:29-03:00",
  "fonte": "museufutebol",
  "itens": [
-  {
-   "area": {
-    "o": 0,
-    "v": "eventos"
-   },
-   "id": "museufutebol-super-terca",
-   "imagem": {
-    "credito": "Divulgação / Museu do Futebol",
-    "o": 0,
-    "v": "https://museudofutebol.org.br/wp-content/uploads/2025/04/Museu_20240703_001_NiltonFukuda-768x410.jpg"
-   },
-   "link_fonte": {
-    "o": 0,
-    "v": "https://museudofutebol.org.br/evento/super-terca-17/"
-   },
-   "origens": [
-    {
-     "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23086",
-     "coletado_em": "2026-12-01T23:53:45-03:00",
-     "fonte": "museufutebol",
-     "url": "https://museudofutebol.org.br/evento/super-terca-17/"
-    }
-   ],
-   "sessoes": [
-    {
-     "fim": {
-      "o": 0,
-      "v": "2026-12-01T21:00"
-     },
-     "inicio": {
-      "o": 0,
-      "v": "2026-12-01T09:00"
-     },
-     "link": {
-      "o": 0,
-      "v": "https://museudofutebol.org.br/evento/super-terca-17/"
-     },
-     "lugar": "museu-do-futebol",
-     "sala": {
-      "o": 0,
-      "v": "Museu do Futebol"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "Super Terça"
-   },
-   "trecho": {
-    "o": 0,
-    "v": "Na primeira terça-feira de cada mês, o Museu do Futebol tem horário estendido até às 21h e entrada gratuita, com acesso permitido até às 20h."
-   }
-  },
   {
    "area": {
     "o": 0,
@@ -73,7 +20,7 @@
    "origens": [
     {
      "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23078",
-     "coletado_em": "2026-12-01T23:53:45-03:00",
+     "coletado_em": "2026-12-03T04:43:29-03:00",
      "fonte": "museufutebol",
      "url": "https://museudofutebol.org.br/evento/192-encontro-memofut/"
     }
@@ -126,13 +73,13 @@
    "origens": [
     {
      "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/22861",
-     "coletado_em": "2026-12-01T23:53:45-03:00",
+     "coletado_em": "2026-12-03T04:43:29-03:00",
      "fonte": "museufutebol",
      "url": "https://museudofutebol.org.br/evento/espaco-dente-de-leite-73/"
     },
     {
      "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23080",
-     "coletado_em": "2026-12-01T23:53:45-03:00",
+     "coletado_em": "2026-12-03T04:43:29-03:00",
      "fonte": "museufutebol",
      "url": "https://museudofutebol.org.br/evento/espaco-dente-de-leite-74/"
     }
@@ -204,21 +151,45 @@
    "origens": [
     {
      "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23076",
-     "coletado_em": "2026-12-01T23:53:45-03:00",
+     "coletado_em": "2026-12-03T04:43:29-03:00",
      "fonte": "museufutebol",
      "url": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-360/"
     },
     {
      "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23084",
-     "coletado_em": "2026-12-01T23:53:45-03:00",
+     "coletado_em": "2026-12-03T04:43:29-03:00",
      "fonte": "museufutebol",
      "url": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-362/"
     },
     {
      "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23082",
-     "coletado_em": "2026-12-01T23:53:45-03:00",
+     "coletado_em": "2026-12-03T04:43:29-03:00",
      "fonte": "museufutebol",
      "url": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-361/"
+    },
+    {
+     "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23094",
+     "coletado_em": "2026-12-03T04:43:29-03:00",
+     "fonte": "museufutebol",
+     "url": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-363/"
+    },
+    {
+     "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23098",
+     "coletado_em": "2026-12-03T04:43:29-03:00",
+     "fonte": "museufutebol",
+     "url": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-364/"
+    },
+    {
+     "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23104",
+     "coletado_em": "2026-12-03T04:43:29-03:00",
+     "fonte": "museufutebol",
+     "url": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-365/"
+    },
+    {
+     "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23108",
+     "coletado_em": "2026-12-03T04:43:29-03:00",
+     "fonte": "museufutebol",
+     "url": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-366/"
     }
    ],
    "sessoes": [
@@ -278,6 +249,82 @@
       "o": 2,
       "v": "Grande Área"
      }
+    },
+    {
+     "fim": {
+      "o": 3,
+      "v": "2026-12-12T12:30"
+     },
+     "inicio": {
+      "o": 3,
+      "v": "2026-12-12T11:00"
+     },
+     "link": {
+      "o": 3,
+      "v": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-363/"
+     },
+     "lugar": "museu-do-futebol",
+     "sala": {
+      "o": 3,
+      "v": "Grande Área"
+     }
+    },
+    {
+     "fim": {
+      "o": 4,
+      "v": "2026-12-12T15:30"
+     },
+     "inicio": {
+      "o": 4,
+      "v": "2026-12-12T14:00"
+     },
+     "link": {
+      "o": 4,
+      "v": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-364/"
+     },
+     "lugar": "museu-do-futebol",
+     "sala": {
+      "o": 4,
+      "v": "Grande Área"
+     }
+    },
+    {
+     "fim": {
+      "o": 5,
+      "v": "2026-12-13T12:30"
+     },
+     "inicio": {
+      "o": 5,
+      "v": "2026-12-13T11:00"
+     },
+     "link": {
+      "o": 5,
+      "v": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-365/"
+     },
+     "lugar": "museu-do-futebol",
+     "sala": {
+      "o": 5,
+      "v": "Grande Área"
+     }
+    },
+    {
+     "fim": {
+      "o": 6,
+      "v": "2026-12-13T15:30"
+     },
+     "inicio": {
+      "o": 6,
+      "v": "2026-12-13T14:00"
+     },
+     "link": {
+      "o": 6,
+      "v": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-366/"
+     },
+     "lugar": "museu-do-futebol",
+     "sala": {
+      "o": 6,
+      "v": "Grande Área"
+     }
     }
    ],
    "titulo": {
@@ -307,7 +354,7 @@
    "origens": [
     {
      "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23089",
-     "coletado_em": "2026-12-01T23:53:45-03:00",
+     "coletado_em": "2026-12-03T04:43:29-03:00",
      "fonte": "museufutebol",
      "url": "https://museudofutebol.org.br/evento/sonhar-o-mundo/"
     }
@@ -345,6 +392,219 @@
     "o": 0,
     "v": "O Museu do Futebol integra a programação da iniciativa Sonhar o Mundo 2026 com a exibição do documentário Varzeanas: guardiãs de territórios em disputa , dirigido por Beatriz Calheta Silva. O filme apresenta histórias…"
    }
+  },
+  {
+   "area": {
+    "o": 0,
+    "v": "eventos"
+   },
+   "id": "museufutebol-encontro-de-colecionadores-de-figurinhas",
+   "imagem": {
+    "credito": "Divulgação / Museu do Futebol",
+    "o": 0,
+    "v": "https://museudofutebol.org.br/wp-content/uploads/2025/03/WhatsApp-Image-2025-03-26-at-16.06.18-1-768x481.jpg"
+   },
+   "link_fonte": {
+    "o": 0,
+    "v": "https://museudofutebol.org.br/evento/encontro-de-colecionadores-de-figurinhas-134/"
+   },
+   "origens": [
+    {
+     "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23102",
+     "coletado_em": "2026-12-03T04:43:29-03:00",
+     "fonte": "museufutebol",
+     "url": "https://museudofutebol.org.br/evento/encontro-de-colecionadores-de-figurinhas-134/"
+    }
+   ],
+   "sessoes": [
+    {
+     "fim": {
+      "o": 0,
+      "v": "2026-12-12T13:00"
+     },
+     "inicio": {
+      "o": 0,
+      "v": "2026-12-12T09:00"
+     },
+     "link": {
+      "o": 0,
+      "v": "https://museudofutebol.org.br/evento/encontro-de-colecionadores-de-figurinhas-134/"
+     },
+     "lugar": "museu-do-futebol",
+     "preco": {
+      "o": 0,
+      "v": "Livre"
+     },
+     "sala": {
+      "o": 0,
+      "v": "Área externa do Museu do Futebol"
+     }
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "Encontro de Colecionadores de Figurinhas"
+   },
+   "trecho": {
+    "o": 0,
+    "v": "Neste sábado, ocorre o Encontro de Colecionadores de Figurinhas na área externa do Museu do Futebol, conhecida como foyer."
+   }
+  },
+  {
+   "area": {
+    "o": 0,
+    "v": "cursos"
+   },
+   "id": "museufutebol-atividade-educativa-artilheiro-adaptado",
+   "imagem": {
+    "credito": "Divulgação / Museu do Futebol",
+    "o": 0,
+    "v": "https://museudofutebol.org.br/wp-content/uploads/2024/08/artilheiro-adaptado_cortado-768x411.jpg"
+   },
+   "link_fonte": {
+    "o": 0,
+    "v": "https://museudofutebol.org.br/evento/atividade-educativa-artilheiro-adaptado-25/"
+   },
+   "origens": [
+    {
+     "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23096",
+     "coletado_em": "2026-12-03T04:43:29-03:00",
+     "fonte": "museufutebol",
+     "url": "https://museudofutebol.org.br/evento/atividade-educativa-artilheiro-adaptado-25/"
+    },
+    {
+     "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23100",
+     "coletado_em": "2026-12-03T04:43:29-03:00",
+     "fonte": "museufutebol",
+     "url": "https://museudofutebol.org.br/evento/atividade-educativa-artilheiro-adaptado-26/"
+    }
+   ],
+   "sessoes": [
+    {
+     "fim": {
+      "o": 0,
+      "v": "2026-12-12T12:00"
+     },
+     "inicio": {
+      "o": 0,
+      "v": "2026-12-12T11:00"
+     },
+     "link": {
+      "o": 0,
+      "v": "https://museudofutebol.org.br/evento/atividade-educativa-artilheiro-adaptado-25/"
+     },
+     "lugar": "museu-do-futebol",
+     "sala": {
+      "o": 0,
+      "v": "Área externa do Museu do Futebol"
+     }
+    },
+    {
+     "fim": {
+      "o": 1,
+      "v": "2026-12-12T15:30"
+     },
+     "inicio": {
+      "o": 1,
+      "v": "2026-12-12T14:00"
+     },
+     "link": {
+      "o": 1,
+      "v": "https://museudofutebol.org.br/evento/atividade-educativa-artilheiro-adaptado-26/"
+     },
+     "lugar": "museu-do-futebol",
+     "sala": {
+      "o": 1,
+      "v": "Área externa do Museu do Futebol"
+     }
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "Atividade Educativa | Artilheiro Adaptado"
+   },
+   "trecho": {
+    "o": 0,
+    "v": "Nessa atividade, você poderá conhecer mais sobre as adaptações do futebol para pessoas cegas! Você sabia que o Brasil é o maior campeão paralímpico da modalidade “Futebol de Cegos”?"
+   }
+  },
+  {
+   "area": {
+    "o": 0,
+    "v": "cursos"
+   },
+   "id": "museufutebol-atividade-educativa-fut-ao-alvo",
+   "imagem": {
+    "credito": "Divulgação / Museu do Futebol",
+    "o": 0,
+    "v": "https://museudofutebol.org.br/wp-content/uploads/2025/01/20241012_MF_0103-1536x1024-1-768x402.jpg"
+   },
+   "link_fonte": {
+    "o": 0,
+    "v": "https://museudofutebol.org.br/evento/atividade-educativa-fut-ao-alvo-23/"
+   },
+   "origens": [
+    {
+     "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23106",
+     "coletado_em": "2026-12-03T04:43:29-03:00",
+     "fonte": "museufutebol",
+     "url": "https://museudofutebol.org.br/evento/atividade-educativa-fut-ao-alvo-23/"
+    },
+    {
+     "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23110",
+     "coletado_em": "2026-12-03T04:43:29-03:00",
+     "fonte": "museufutebol",
+     "url": "https://museudofutebol.org.br/evento/atividade-educativa-fut-ao-alvo-24/"
+    }
+   ],
+   "sessoes": [
+    {
+     "fim": {
+      "o": 0,
+      "v": "2026-12-13T12:00"
+     },
+     "inicio": {
+      "o": 0,
+      "v": "2026-12-13T11:00"
+     },
+     "link": {
+      "o": 0,
+      "v": "https://museudofutebol.org.br/evento/atividade-educativa-fut-ao-alvo-23/"
+     },
+     "lugar": "museu-do-futebol",
+     "sala": {
+      "o": 0,
+      "v": "Área externa do Museu do Futebol"
+     }
+    },
+    {
+     "fim": {
+      "o": 1,
+      "v": "2026-12-13T15:00"
+     },
+     "inicio": {
+      "o": 1,
+      "v": "2026-12-13T14:00"
+     },
+     "link": {
+      "o": 1,
+      "v": "https://museudofutebol.org.br/evento/atividade-educativa-fut-ao-alvo-24/"
+     },
+     "lugar": "museu-do-futebol",
+     "sala": {
+      "o": 1,
+      "v": "Área externa do Museu do Futebol"
+     }
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "Atividade Educativa | Fut ao Alvo"
+   },
+   "trecho": {
+    "o": 0,
+    "v": "Nesta atividade, você poderá treinar a sua coordenação motora em um desafio que testa a precisão e o controle ao chutar bolas em alvos distribuídos em uma trave de futebol. Será que você consegue? Venha testar suas…"
+   }
   }
  ],
  "lugares": [
@@ -360,7 +620,7 @@
    },
    "origens": [
     {
-     "coletado_em": "2026-12-01T23:53:45-03:00",
+     "coletado_em": "2026-12-03T04:43:29-03:00",
      "fonte": "museufutebol",
      "url": "https://www.museudofutebol.org.br"
     }
@@ -371,7 +631,7 @@
    }
   }
  ],
- "nota": "8 sessões nos próximos 45 dias",
+ "nota": "16 sessões nos próximos 45 dias",
  "ok": true,
- "rodou_em": "2026-12-01T23:53:45-03:00"
+ "rodou_em": "2026-12-03T04:43:29-03:00"
 }

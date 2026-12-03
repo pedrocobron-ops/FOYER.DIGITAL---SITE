@@ -1,7 +1,63 @@
 {
- "coletado_em": "2026-12-01T23:54:15-03:00",
+ "coletado_em": "2026-12-03T04:44:17-03:00",
  "fonte": "itaucultural",
  "itens": [
+  {
+   "area": {
+    "o": 0,
+    "v": "exposicao"
+   },
+   "categoria": {
+    "o": 0,
+    "v": "exposição, inteligenciaartificial, artes visuais"
+   },
+   "id": "itaucultural-14578",
+   "imagem": {
+    "credito": "Divulgação / Itaú Cultural: foto Itaú Cultural",
+    "o": 0,
+    "v": "https://s3.sa-east-1.amazonaws.com/prd.editor.fundacaoitau.org.br/public/image/21000/file/optimized-f60b276a4be56a1564960faa2832c733.jpeg"
+   },
+   "link_fonte": {
+    "o": 0,
+    "v": "https://www.itaucultural.org.br/secoes/agenda/entrecodigos-coloca-arte-e-inteligencia-artificial-em-dialogo-no-itau-cultural"
+   },
+   "origens": [
+    {
+     "coletado_em": "2026-12-03T04:44:11-03:00",
+     "fonte": "itaucultural",
+     "url": "https://www.itaucultural.org.br/agenda"
+    }
+   ],
+   "sessoes": [
+    {
+     "ate": {
+      "o": 0,
+      "v": "2027-03-07"
+     },
+     "estreia": {
+      "o": 0,
+      "v": "2026-12-03"
+     },
+     "lugar": "itau-cultural",
+     "quando": {
+      "o": 0,
+      "v": "De 03/12/2026 a 07/03/2027"
+     },
+     "site": {
+      "o": 0,
+      "v": "https://www.itaucultural.org.br/secoes/agenda/entrecodigos-coloca-arte-e-inteligencia-artificial-em-dialogo-no-itau-cultural"
+     }
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "“Entrecódigos” coloca arte e inteligência artificial em diálogo no Itaú Cultural"
+   },
+   "trecho": {
+    "o": 0,
+    "v": "Com 27 obras de 30 artistas e um coletivo, exposição apresenta diferentes abordagens da inteligência artificial na arte"
+   }
+  },
   {
    "area": {
     "o": 0,
@@ -19,7 +75,7 @@
    },
    "origens": [
     {
-     "coletado_em": "2026-12-01T23:54:09-03:00",
+     "coletado_em": "2026-12-03T04:44:11-03:00",
      "fonte": "itaucultural",
      "url": "https://www.itaucultural.org.br/agenda"
     }
@@ -75,7 +131,7 @@
    },
    "origens": [
     {
-     "coletado_em": "2026-12-01T23:54:09-03:00",
+     "coletado_em": "2026-12-03T04:44:11-03:00",
      "fonte": "itaucultural",
      "url": "https://www.itaucultural.org.br/agenda"
     }
@@ -131,7 +187,7 @@
    },
    "origens": [
     {
-     "coletado_em": "2026-12-01T23:54:09-03:00",
+     "coletado_em": "2026-12-03T04:44:11-03:00",
      "fonte": "itaucultural",
      "url": "https://www.itaucultural.org.br/mostras-e-exposicoes/exposicoes"
     }
@@ -180,7 +236,7 @@
    },
    "origens": [
     {
-     "coletado_em": "2026-12-01T23:54:09-03:00",
+     "coletado_em": "2026-12-03T04:44:11-03:00",
      "fonte": "itaucultural",
      "url": "https://www.itaucultural.org.br"
     }
@@ -192,5 +248,5 @@
   }
  ],
  "ok": true,
- "rodou_em": "2026-12-01T23:54:15-03:00"
+ "rodou_em": "2026-12-03T04:44:17-03:00"
 }

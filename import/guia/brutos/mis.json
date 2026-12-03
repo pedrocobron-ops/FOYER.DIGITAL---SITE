@@ -1,5 +1,6 @@
 {
  "coletado_em": "2026-12-01T23:53:42-03:00",
+ "erro": "<urlopen error [Errno 104] Connection reset by peer>",
  "fonte": "mis",
  "itens": [
   {
@@ -938,6 +939,6 @@
   }
  ],
  "nota": "18 sessões nos próximos 45 dias",
- "ok": true,
- "rodou_em": "2026-12-01T23:53:42-03:00"
+ "ok": false,
+ "rodou_em": "2026-12-03T04:43:25-03:00"
 }

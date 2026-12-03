@@ -1,5 +1,6 @@
 {
  "coletado_em": "2026-12-01T23:56:03-03:00",
+ "erro": "<urlopen error [Errno 104] Connection reset by peer>",
  "fonte": "misexpo",
  "itens": [
   {
@@ -75,6 +76,6 @@
    }
   }
  ],
- "ok": true,
- "rodou_em": "2026-12-01T23:56:03-03:00"
+ "ok": false,
+ "rodou_em": "2026-12-03T04:47:27-03:00"
 }

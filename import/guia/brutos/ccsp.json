@@ -1,21 +1,30 @@
 {
- "coletado_em": "2026-12-01T23:54:51-03:00",
+ "coletado_em": "2026-12-03T04:44:56-03:00",
  "fonte": "ccsp",
  "itens": [
   {
    "area": {
     "o": 0,
-    "v": "eventos"
+    "v": "cinema"
    },
-   "id": "ccsp-afromix-02",
+   "categoria": {
+    "o": 0,
+    "v": "Cinema"
+   },
+   "id": "ccsp-great-films-x-great-books",
+   "imagem": {
+    "credito": "Divulgação / Centro Cultural São Paulo",
+    "o": 0,
+    "v": "https://centrocultural.sp.gov.br/wp-content/uploads/2026/12/POST-great-2-768x485.jpg"
+   },
    "link_fonte": {
     "o": 0,
-    "v": "https://centrocultural.sp.gov.br/agenda/"
+    "v": "https://centrocultural.sp.gov.br/great-films-x-great-books/"
    },
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-01T23:54:15-03:00",
+     "coletado_em": "2026-12-03T04:44:17-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -24,18 +33,116 @@
     {
      "inicio": {
       "o": 0,
-      "v": "2026-12-02T18:00"
+      "v": "2026-12-09T19:30"
      },
      "lugar": "centro-cultural-sao-paulo",
      "sala": {
       "o": 0,
-      "v": "Sala de Ensaio 2"
+      "v": "Praça das Bibliotecas"
      }
     }
    ],
    "titulo": {
     "o": 0,
-    "v": "Afromix 02"
+    "v": "Great Films x Great Books"
+   },
+   "trecho": {
+    "o": 0,
+    "v": "Na edição de dezembro do Great Films x Great Books, no dia 09/12, os filmes de Julie Dash e Ayoka Chenzira encontram *Ritmo louco*, de **Zadie Smith**. No romance, duas meninas se conhecem na infância e estabelecem,…"
+   }
+  },
+  {
+   "area": {
+    "o": 0,
+    "v": "eventos"
+   },
+   "id": "ccsp-bale-da-cidade-adeus",
+   "link_fonte": {
+    "o": 0,
+    "v": "https://centrocultural.sp.gov.br/agenda/"
+   },
+   "origens": [
+    {
+     "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
+     "coletado_em": "2026-12-03T04:44:17-03:00",
+     "fonte": "ccsp",
+     "url": "https://centrocultural.sp.gov.br/agenda/"
+    }
+   ],
+   "sessoes": [
+    {
+     "inicio": {
+      "o": 0,
+      "v": "2026-12-19T17:00"
+     },
+     "lugar": "centro-cultural-sao-paulo",
+     "sala": {
+      "o": 0,
+      "v": "Sala Jardel Filho"
+     }
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "Balé da Cidade – Adeus"
+   }
+  },
+  {
+   "area": {
+    "o": 0,
+    "v": "danca"
+   },
+   "categoria": {
+    "o": 0,
+    "v": "Dança"
+   },
+   "id": "ccsp-bale-da-cidade-adeus-deus",
+   "imagem": {
+    "credito": "Divulgação / Centro Cultural São Paulo",
+    "o": 0,
+    "v": "https://centrocultural.sp.gov.br/wp-content/uploads/2026/12/POST-bale-da-cidade-3-768x485.jpg"
+   },
+   "link_fonte": {
+    "o": 0,
+    "v": "https://centrocultural.sp.gov.br/bale-da-cidade-adeus-deus/"
+   },
+   "origens": [
+    {
+     "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
+     "coletado_em": "2026-12-03T04:44:17-03:00",
+     "fonte": "ccsp",
+     "url": "https://centrocultural.sp.gov.br/agenda/"
+    }
+   ],
+   "sessoes": [
+    {
+     "ate": {
+      "o": 0,
+      "v": "2026-12-18"
+     },
+     "estreia": {
+      "o": 0,
+      "v": "2026-12-17"
+     },
+     "lugar": "centro-cultural-sao-paulo",
+     "quando": {
+      "o": 0,
+      "obs": "recorrência \"diário\" como o site registra",
+      "v": "Todos os dias, 20:30, de 17/12/2026 a 18/12/2026"
+     },
+     "sala": {
+      "o": 0,
+      "v": "Sala Jardel Filho"
+     }
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "Balé da Cidade – Adeus, deus"
+   },
+   "trecho": {
+    "o": 0,
+    "v": "Praças (Im)possíveis são bicicletas de carga adaptadas com bancos, guarda-sóis e floreiras. Ora se configuram como veículos, ora se transformam em pequenas praças articuladas, territórios temporais de encontro,…"
    }
   },
   {
@@ -60,7 +167,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-01T23:54:15-03:00",
+     "coletado_em": "2026-12-03T04:44:17-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -118,7 +225,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-01T23:54:15-03:00",
+     "coletado_em": "2026-12-03T04:44:17-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -167,7 +274,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-01T23:54:15-03:00",
+     "coletado_em": "2026-12-03T04:44:17-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -216,7 +323,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-01T23:54:15-03:00",
+     "coletado_em": "2026-12-03T04:44:17-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -265,7 +372,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-01T23:54:15-03:00",
+     "coletado_em": "2026-12-03T04:44:17-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -314,7 +421,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-01T23:54:15-03:00",
+     "coletado_em": "2026-12-03T04:44:17-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -363,7 +470,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-01T23:54:15-03:00",
+     "coletado_em": "2026-12-03T04:44:17-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -403,7 +510,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-01T23:54:15-03:00",
+     "coletado_em": "2026-12-03T04:44:17-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -448,7 +555,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-01T23:54:15-03:00",
+     "coletado_em": "2026-12-03T04:44:17-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -506,7 +613,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-01T23:54:15-03:00",
+     "coletado_em": "2026-12-03T04:44:17-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -564,7 +671,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-01T23:54:15-03:00",
+     "coletado_em": "2026-12-03T04:44:17-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -613,7 +720,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-01T23:54:15-03:00",
+     "coletado_em": "2026-12-03T04:44:17-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -662,7 +769,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-01T23:54:15-03:00",
+     "coletado_em": "2026-12-03T04:44:17-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -722,7 +829,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-01T23:54:15-03:00",
+     "coletado_em": "2026-12-03T04:44:17-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -771,7 +878,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-01T23:54:15-03:00",
+     "coletado_em": "2026-12-03T04:44:17-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -807,7 +914,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-01T23:54:15-03:00",
+     "coletado_em": "2026-12-03T04:44:17-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -852,7 +959,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-01T23:54:15-03:00",
+     "coletado_em": "2026-12-03T04:44:17-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -897,7 +1004,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-01T23:54:15-03:00",
+     "coletado_em": "2026-12-03T04:44:17-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -955,7 +1062,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-01T23:54:15-03:00",
+     "coletado_em": "2026-12-03T04:44:17-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -995,7 +1102,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-01T23:54:15-03:00",
+     "coletado_em": "2026-12-03T04:44:17-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1040,7 +1147,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-01T23:54:15-03:00",
+     "coletado_em": "2026-12-03T04:44:17-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1094,7 +1201,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-01T23:54:15-03:00",
+     "coletado_em": "2026-12-03T04:44:17-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1143,7 +1250,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-01T23:54:15-03:00",
+     "coletado_em": "2026-12-03T04:44:17-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1221,7 +1328,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-01T23:54:15-03:00",
+     "coletado_em": "2026-12-03T04:44:17-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1270,7 +1377,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-01T23:54:15-03:00",
+     "coletado_em": "2026-12-03T04:44:17-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1319,7 +1426,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-01T23:54:15-03:00",
+     "coletado_em": "2026-12-03T04:44:17-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1360,55 +1467,6 @@
   {
    "area": {
     "o": 0,
-    "v": "eventos"
-   },
-   "categoria": {
-    "o": 0,
-    "v": "Ação Cultural"
-   },
-   "id": "ccsp-voz-e-protagonismo-paratodaspessoas",
-   "imagem": {
-    "credito": "Divulgação / Centro Cultural São Paulo",
-    "o": 0,
-    "v": "https://centrocultural.sp.gov.br/wp-content/uploads/2026/11/POST-voz-e-protagonismo-2-768x485.jpg"
-   },
-   "link_fonte": {
-    "o": 0,
-    "v": "https://centrocultural.sp.gov.br/voz-e-protagonismo-para-todas-as-pessoas/"
-   },
-   "origens": [
-    {
-     "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-01T23:54:15-03:00",
-     "fonte": "ccsp",
-     "url": "https://centrocultural.sp.gov.br/agenda/"
-    }
-   ],
-   "sessoes": [
-    {
-     "inicio": {
-      "o": 0,
-      "v": "2026-12-02T18:00"
-     },
-     "lugar": "centro-cultural-sao-paulo",
-     "sala": {
-      "o": 0,
-      "v": "Praça das Bibliotecas"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "Voz e Protagonismo #ParaTodAsPessoas"
-   },
-   "trecho": {
-    "o": 0,
-    "v": "O evento “Voz e Protagonismo #ParaTodAsPessoas” acontecerá dia 2/12/2026 em homenagem ao Dia Internacional da Pessoa com Deficiência. Com o objetivo de promover o Centro Cultural de São Paulo como um espaço inclusivo e…"
-   }
-  },
-  {
-   "area": {
-    "o": 0,
     "v": "cursos"
    },
    "categoria": {
@@ -1428,7 +1486,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-01T23:54:15-03:00",
+     "coletado_em": "2026-12-03T04:44:17-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1477,7 +1535,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-01T23:54:15-03:00",
+     "coletado_em": "2026-12-03T04:44:17-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1522,7 +1580,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-01T23:54:15-03:00",
+     "coletado_em": "2026-12-03T04:44:17-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1567,7 +1625,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-01T23:54:15-03:00",
+     "coletado_em": "2026-12-03T04:44:17-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1608,7 +1666,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-01T23:54:15-03:00",
+     "coletado_em": "2026-12-03T04:44:17-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1653,7 +1711,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-01T23:54:15-03:00",
+     "coletado_em": "2026-12-03T04:44:17-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1699,7 +1757,7 @@
    },
    "origens": [
     {
-     "coletado_em": "2026-12-01T23:54:15-03:00",
+     "coletado_em": "2026-12-03T04:44:17-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br"
     }
@@ -1710,7 +1768,7 @@
    }
   }
  ],
- "nota": "460 sessões conferidas",
+ "nota": "463 sessões conferidas",
  "ok": true,
- "rodou_em": "2026-12-01T23:54:51-03:00"
+ "rodou_em": "2026-12-03T04:44:56-03:00"
 }
