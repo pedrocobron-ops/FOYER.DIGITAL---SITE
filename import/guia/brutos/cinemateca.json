@@ -1,202 +1,7 @@
 {
- "coletado_em": "2026-12-03T04:41:18-03:00",
+ "coletado_em": "2026-12-04T11:59:02-03:00",
  "fonte": "cinemateca",
  "itens": [
-  {
-   "area": {
-    "o": 0,
-    "v": "cinema"
-   },
-   "categoria": {
-    "o": 0,
-    "v": "Cursos e debates"
-   },
-   "id": "cinemateca-oficina-mediacao-cultural-e-memoria-audiovisual-conhecendo-o-acervo-da-bibliotec",
-   "imagem": {
-    "credito": "Divulgação / Cinemateca Brasileira",
-    "o": 0,
-    "v": "https://cinemateca.org.br/wp-content/uploads/2024/07/cb_20240729105137_4330_cb-768x512.jpg"
-   },
-   "link_fonte": {
-    "o": 0,
-    "v": "https://cinemateca.org.br/exibicao/oficina-mediacao-cultural-e-memoria-audiovisual-conhecendo-o-acervo-da-biblioteca-da-cinemateca-brasileira/"
-   },
-   "origens": [
-    {
-     "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67868",
-     "coletado_em": "2026-12-03T04:41:18-03:00",
-     "fonte": "cinemateca",
-     "url": "https://cinemateca.org.br/exibicao/oficina-mediacao-cultural-e-memoria-audiovisual-conhecendo-o-acervo-da-biblioteca-da-cinemateca-brasileira/"
-    }
-   ],
-   "sessoes": [
-    {
-     "inicio": {
-      "o": 0,
-      "v": "2026-12-03T15:00"
-     },
-     "link": {
-      "o": 0,
-      "v": "https://cinemateca.org.br/exibicao/oficina-mediacao-cultural-e-memoria-audiovisual-conhecendo-o-acervo-da-biblioteca-da-cinemateca-brasileira/"
-     },
-     "lugar": "cinemateca-brasileira",
-     "sala": {
-      "o": 0,
-      "v": "Biblioteca do Centro de Documentação e Pesquisa Paulo Emilio Sales Gomes"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "OFICINA | MEDIAÇÃO CULTURAL E MEMÓRIA AUDIOVISUAL: CONHECENDO O ACERVO DA BIBLIOTECA DA CINEMATECA BRASILEIRA"
-   },
-   "trecho": {
-    "o": 0,
-    "v": "No dia 3 de dezembro (quinta-feira), a Cinemateca Brasileira promove a oficina MEDIAÇÃO CULTURAL E MEMÓRIA AUDIOVISUAL: CONHECENDO O ACERVO DA BIBLIOTECA DA CINEMATECA BRASILEIRA, com Renato Noviello (Cinemateca…"
-   }
-  },
-  {
-   "area": {
-    "o": 0,
-    "v": "cinema"
-   },
-   "categoria": {
-    "o": 0,
-    "v": "Sessão"
-   },
-   "id": "cinemateca-sessao-dupla-patio-e-barravento",
-   "imagem": {
-    "credito": "Divulgação / Cinemateca Brasileira",
-    "o": 0,
-    "v": "https://cinemateca.org.br/wp-content/uploads/2023/09/cbs_id_barravento-768x432.jpg"
-   },
-   "link_fonte": {
-    "o": 0,
-    "v": "https://cinemateca.org.br/exibicao/sessao-dupla-patio-e-barravento/"
-   },
-   "origens": [
-    {
-     "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67723",
-     "coletado_em": "2026-12-03T04:41:18-03:00",
-     "fonte": "cinemateca",
-     "url": "https://cinemateca.org.br/exibicao/sessao-dupla-patio-e-barravento/"
-    }
-   ],
-   "sessoes": [
-    {
-     "inicio": {
-      "o": 0,
-      "v": "2026-12-03T17:00"
-     },
-     "link": {
-      "o": 0,
-      "v": "https://cinemateca.org.br/exibicao/sessao-dupla-patio-e-barravento/"
-     },
-     "lugar": "cinemateca-brasileira",
-     "sala": {
-      "o": 0,
-      "v": "Sala Grande Otelo"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "SESSÃO DUPLA | PÁTIO E BARRAVENTO"
-   }
-  },
-  {
-   "area": {
-    "o": 0,
-    "v": "cinema"
-   },
-   "categoria": {
-    "o": 0,
-    "v": "Evento, Cursos e debates"
-   },
-   "id": "cinemateca-painel-cinema-negro-na-obra-de-glauber-rocha",
-   "link_fonte": {
-    "o": 0,
-    "v": "https://cinemateca.org.br/exibicao/painel-cinema-negro-na-obra-de-glauber-rocha/"
-   },
-   "origens": [
-    {
-     "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67725",
-     "coletado_em": "2026-12-03T04:41:18-03:00",
-     "fonte": "cinemateca",
-     "url": "https://cinemateca.org.br/exibicao/painel-cinema-negro-na-obra-de-glauber-rocha/"
-    }
-   ],
-   "sessoes": [
-    {
-     "inicio": {
-      "o": 0,
-      "v": "2026-12-03T19:00"
-     },
-     "link": {
-      "o": 0,
-      "v": "https://cinemateca.org.br/exibicao/painel-cinema-negro-na-obra-de-glauber-rocha/"
-     },
-     "lugar": "cinemateca-brasileira",
-     "sala": {
-      "o": 0,
-      "v": "Sala Grande Otelo"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "PAINEL | CINEMA NEGRO NA OBRA DE GLAUBER ROCHA"
-   }
-  },
-  {
-   "area": {
-    "o": 0,
-    "v": "cinema"
-   },
-   "categoria": {
-    "o": 0,
-    "v": "Sessão"
-   },
-   "id": "cinemateca-o-leao-de-sete-cabecas",
-   "imagem": {
-    "credito": "Divulgação / Cinemateca Brasileira",
-    "o": 0,
-    "v": "https://cinemateca.org.br/wp-content/uploads/2024/07/cbs_id_o_leao_de_sete_cabecas-768x432.jpg"
-   },
-   "link_fonte": {
-    "o": 0,
-    "v": "https://cinemateca.org.br/exibicao/o-leao-de-sete-cabecas-2/"
-   },
-   "origens": [
-    {
-     "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67727",
-     "coletado_em": "2026-12-03T04:41:18-03:00",
-     "fonte": "cinemateca",
-     "url": "https://cinemateca.org.br/exibicao/o-leao-de-sete-cabecas-2/"
-    }
-   ],
-   "sessoes": [
-    {
-     "inicio": {
-      "o": 0,
-      "v": "2026-12-03T20:00"
-     },
-     "link": {
-      "o": 0,
-      "v": "https://cinemateca.org.br/exibicao/o-leao-de-sete-cabecas-2/"
-     },
-     "lugar": "cinemateca-brasileira",
-     "sala": {
-      "o": 0,
-      "v": "Sala Grande Otelo"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "O LEÃO DE SETE CABEÇAS"
-   }
-  },
   {
    "area": {
     "o": 0,
@@ -219,7 +24,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67746",
-     "coletado_em": "2026-12-03T04:41:18-03:00",
+     "coletado_em": "2026-12-04T11:59:02-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/pre-estreia-historia-do-brasil-restaurado-em-4k/"
     }
@@ -268,7 +73,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67886",
-     "coletado_em": "2026-12-03T04:41:18-03:00",
+     "coletado_em": "2026-12-04T11:59:02-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/feira-sabor-nacional-2025-edicao-de-natal-dezembro-2026/"
     }
@@ -325,7 +130,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67883",
-     "coletado_em": "2026-12-03T04:41:18-03:00",
+     "coletado_em": "2026-12-04T11:59:02-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/o-silencio-das-ostras-2/"
     }
@@ -374,7 +179,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67861",
-     "coletado_em": "2026-12-03T04:41:18-03:00",
+     "coletado_em": "2026-12-04T11:59:02-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/pre-estreia-terra-fertil/"
     }
@@ -418,7 +223,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67748",
-     "coletado_em": "2026-12-03T04:41:18-03:00",
+     "coletado_em": "2026-12-04T11:59:02-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/painel-retrospectiva-das-metodologias-de-restauro-na-obra-de-glauber-rocha/"
     }
@@ -467,7 +272,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67750",
-     "coletado_em": "2026-12-03T04:41:18-03:00",
+     "coletado_em": "2026-12-04T11:59:02-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/deus-e-o-diabo-na-terra-do-sol-2/"
     }
@@ -516,7 +321,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67637",
-     "coletado_em": "2026-12-03T04:41:18-03:00",
+     "coletado_em": "2026-12-04T11:59:02-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/mais-pesado-e-o-ceu/"
     }
@@ -565,7 +370,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67752",
-     "coletado_em": "2026-12-03T04:41:18-03:00",
+     "coletado_em": "2026-12-04T11:59:02-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/o-dragao-da-maldade-contra-o-santo-guerreiro-3/"
     }
@@ -614,7 +419,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67754",
-     "coletado_em": "2026-12-03T04:41:18-03:00",
+     "coletado_em": "2026-12-04T11:59:02-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/a-idade-da-terra-2/"
     }
@@ -663,7 +468,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67781",
-     "coletado_em": "2026-12-03T04:41:18-03:00",
+     "coletado_em": "2026-12-04T11:59:02-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/pre-estreia-tripoli-a-tale-of-three-cities/"
     }
@@ -712,7 +517,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67369",
-     "coletado_em": "2026-12-03T04:41:18-03:00",
+     "coletado_em": "2026-12-04T11:59:02-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/revisao-critica-do-cinema-brasileiro-canal-100-processos-de-restauro-na-cinemateca-brasileira/"
     }
@@ -761,7 +566,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67371",
-     "coletado_em": "2026-12-03T04:41:18-03:00",
+     "coletado_em": "2026-12-04T11:59:02-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/a-paixao-de-joana-darc/"
     }
@@ -802,7 +607,7 @@
    },
    "origens": [
     {
-     "coletado_em": "2026-12-03T04:41:18-03:00",
+     "coletado_em": "2026-12-04T11:59:02-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br"
     }
@@ -813,7 +618,7 @@
    }
   }
  ],
- "nota": "16 sessões nos próximos 45 dias",
+ "nota": "12 sessões nos próximos 45 dias",
  "ok": true,
- "rodou_em": "2026-12-03T04:41:18-03:00"
+ "rodou_em": "2026-12-04T11:59:02-03:00"
 }

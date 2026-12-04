@@ -1,6 +1,5 @@
 {
- "coletado_em": "2026-12-01T23:56:03-03:00",
- "erro": "<urlopen error [Errno 104] Connection reset by peer>",
+ "coletado_em": "2026-12-04T12:03:28-03:00",
  "fonte": "misexpo",
  "itens": [
   {
@@ -65,7 +64,7 @@
    },
    "origens": [
     {
-     "coletado_em": "2026-12-01T23:55:14-03:00",
+     "coletado_em": "2026-12-04T12:02:14-03:00",
      "fonte": "misexpo",
      "url": "https://www.mis-sp.org.br"
     }
@@ -76,6 +75,6 @@
    }
   }
  ],
- "ok": false,
- "rodou_em": "2026-12-03T04:47:27-03:00"
+ "ok": true,
+ "rodou_em": "2026-12-04T12:03:28-03:00"
 }
