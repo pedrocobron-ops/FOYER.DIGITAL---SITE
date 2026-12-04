@@ -52,7 +52,7 @@ BASE_URL = 'https://foyer.digital'
 AUTOR = 'Pedro Amaral'
 ORIGEM = 'mesa-pedro'
 MESA = 'import/mesa-pedro'           # os rascunhos aguardando o Pedro (nunca vão ao site)
-ESPACO_MIN = 60                      # minutos mínimos entre duas matérias dele
+ESPACO_MIN = 30                      # minutos mínimos entre duas matérias dele (Pedro, 04/12/2026: era 60)
 RELOGIO = (7, 9, 12, 15, 18, 20)     # as horas cheias da casa, em Brasília
 UA = ('Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) '
       'Chrome/128.0 Safari/537.36 FOYER-mesa/1.0 (+https://www.foyer.digital)')

@@ -30,7 +30,7 @@ sempre deve ter tempo entre as materias."*
 3. **O que não vale como autorização:** silêncio, "gostei", "ficou boa", a
    aprovação de outra matéria, o texto de uma rotina, a sugestão de horário
    que a própria mesa fez. Na dúvida, pergunta e espera.
-4. **Nunca duas juntas.** Mínimo de **60 minutos** entre duas matérias dele,
+4. **Nunca duas juntas.** Mínimo de **30 minutos** entre duas matérias dele (ordem do Pedro, 04/12/2026; antes eram 60),
    no ar ou agendadas. O script recusa hora que fira isso. Quando ele aprova
    várias sem dizer a hora de cada uma, a mesa propõe horários do relógio da
    casa (7h, 9h, 12h, 15h, 18h, 20h) com esse espaço e **espera a confirmação**.
@@ -599,7 +599,7 @@ sobrevive à reciclagem deste ambiente. O relatório mostra os horários livres.
    (worktree) e a atualiza com `fetch` + `rebase` antes de escrever.
 2. **Converte a hora** como o Pedro escreve ("15/10 09:00", "09:00", ISO),
    em Brasília quando não há fuso, e recusa hora já passada.
-3. **Confere o espaço**: a menos de 60 minutos de outra matéria dele, no ar
+3. **Confere o espaço**: a menos de 30 minutos de outra matéria dele, no ar
    ou agendada, recusa e manda olhar `horarios`. `--espaco 0` só se ele mandar.
 4. **Move o rascunho** da mesa para `import/novas/`, carimba `publishAt`,
    roda o portão (reprovou, não publica), commit e push com a mensagem
@@ -638,7 +638,7 @@ Tudo nesta seção é pedido do Pedro, nunca iniciativa da mesa.
 
 ## 9. O portão (`confere`): o que reprova e o que avisa
 
-Reprova (não publica): hora a menos de 60 minutos de outra matéria dele;
+Reprova (não publica): hora a menos de 30 minutos de outra matéria dele;
 `publica` sem `--ok` ou sem hora; campo obrigatório faltando (`publishAt`
 só no `publica`: o rascunho ainda não tem hora); `author` diferente de
 Pedro Amaral; `cat` fora da lista ou `cats` com mais de 2; `fontes` ou
@@ -679,7 +679,7 @@ rodada sai vazia, o relatório diz as candidatas e por que nenhuma passou.
 
 Quando ele responde, a mesa faz o que ele disse e devolve uma linha por
 matéria: publicada (ou agendada), a hora e o endereço. Hora que fira o
-espaço de 60 minutos: a mesa diz qual matéria está perto e propõe a hora
+espaço de 30 minutos: a mesa diz qual matéria está perto e propõe a hora
 livre mais próxima, sem publicar.
 
 ## 11. Pontas soltas: o que fazer quando
@@ -689,8 +689,8 @@ livre mais próxima, sem publicar.
 | A rodada terminou e o Pedro não respondeu | Nada sai. Os rascunhos ficam na mesa; quente com mais de 24 h é descartado com uma linha no relatório seguinte |
 | O Pedro aprova sem dizer a hora | A mesa propõe horários livres do relógio da casa, um por matéria, e espera a confirmação |
 | O Pedro aprova duas para a mesma hora | A mesa publica a primeira e devolve a segunda com a hora livre mais próxima; só publica a segunda quando ele confirmar |
-| O Pedro diz "agora" | `publica --ok --agora`; se houver matéria dele a menos de 60 min, a mesa avisa e pergunta antes |
-| O Pedro diz "pode soltar todas" | Uma por horário do relógio da casa, com o espaço de 60 min; a mesa lista as horas e só então publica |
+| O Pedro diz "agora" | `publica --ok --agora`; se houver matéria dele a menos de 30 min, a mesa avisa e pergunta antes |
+| O Pedro diz "pode soltar todas" | Uma por horário do relógio da casa, com o espaço de 30 min; a mesa lista as horas e só então publica |
 | Este ambiente foi reciclado entre a rodada e a aprovação | Os rascunhos estão em `import/mesa-pedro/` na branch de produção: `git fetch` e `publica <slug> --ok --em ...` funcionam de qualquer sessão |
 | Nenhuma pauta passa nos quatro testes | Rodada vazia, com relatório das candidatas. Não se inventa quente |
 | O fato central tem duas fontes com números diferentes | Vale a fonte oficial (produção, estúdio, bilheteria, órgão). Sem oficial, o número sai do texto |
