@@ -1,7 +1,54 @@
 {
- "coletado_em": "2026-12-04T12:00:51-03:00",
+ "coletado_em": "2026-12-05T12:44:43-03:00",
  "fonte": "municipal",
  "itens": [
+  {
+   "area": {
+    "o": 0,
+    "v": "musica"
+   },
+   "categoria": {
+    "o": 0,
+    "v": "Música"
+   },
+   "id": "municipal-28004",
+   "imagem": {
+    "credito": "Divulgação / Theatro Municipal",
+    "o": 0,
+    "v": "https://theatromunicipal.org.br/wp-content/uploads/2026/12/larissapaz-2-4-scaled.jpg"
+   },
+   "link_fonte": {
+    "o": 0,
+    "v": "https://theatromunicipal.org.br/eventos/quarteto-na-biblioteca-brasiliana/"
+   },
+   "origens": [
+    {
+     "coletado_em": "2026-12-05T12:44:40-03:00",
+     "fonte": "municipal",
+     "url": "https://theatromunicipal.org.br/eventos/quarteto-na-biblioteca-brasiliana/"
+    }
+   ],
+   "sessoes": [
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "Livre para todos os públicos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 60
+     },
+     "inicio": {
+      "o": 0,
+      "v": "2026-12-11T12:00"
+     }
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "Quarteto na Biblioteca Brasiliana"
+   }
+  },
   {
    "area": {
     "o": 0,
@@ -285,25 +332,6 @@
      },
      "inicio": {
       "o": 0,
-      "v": "2026-12-04T20:00"
-     },
-     "lugar": "theatro-municipal"
-    },
-    {
-     "classificacao": {
-      "o": 0,
-      "v": "Acima de 12 anos"
-     },
-     "duracao_min": {
-      "o": 0,
-      "v": 150
-     },
-     "ingresso": {
-      "o": 0,
-      "v": "https://theatromunicipalsp.byinti.com/#/event/opera-pescadores-de-perolas-ctmsp"
-     },
-     "inicio": {
-      "o": 0,
       "v": "2026-12-05T17:00"
      },
      "lugar": "theatro-municipal"
@@ -566,7 +594,7 @@
    ]
   }
  ],
- "nota": "68 páginas de evento conferidas",
+ "nota": "69 páginas de evento conferidas",
  "ok": true,
- "rodou_em": "2026-12-04T12:00:51-03:00"
+ "rodou_em": "2026-12-05T12:44:43-03:00"
 }

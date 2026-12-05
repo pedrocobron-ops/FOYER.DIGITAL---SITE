@@ -1,7 +1,207 @@
 {
- "coletado_em": "2026-12-04T12:01:51-03:00",
+ "coletado_em": "2026-12-05T12:45:42-03:00",
  "fonte": "ccsp",
  "itens": [
+  {
+   "area": {
+    "o": 0,
+    "v": "literatura"
+   },
+   "categoria": {
+    "o": 0,
+    "v": "Bibliotecas, Literatura"
+   },
+   "id": "ccsp-entre-peles-e-memorias-a-pediatra-de-andrea-del-fuego",
+   "imagem": {
+    "credito": "Divulgação / Centro Cultural São Paulo",
+    "o": 0,
+    "v": "https://centrocultural.sp.gov.br/wp-content/uploads/2026/12/POST-peles-memoria1-768x485.jpg"
+   },
+   "link_fonte": {
+    "o": 0,
+    "v": "https://centrocultural.sp.gov.br/entre-peles-e-memorias-a-pediatra-de-andrea-del-fuego/"
+   },
+   "origens": [
+    {
+     "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
+     "coletado_em": "2026-12-05T12:45:05-03:00",
+     "fonte": "ccsp",
+     "url": "https://centrocultural.sp.gov.br/agenda/"
+    }
+   ],
+   "sessoes": [
+    {
+     "inicio": {
+      "o": 0,
+      "v": "2026-12-12T15:00"
+     },
+     "lugar": "centro-cultural-sao-paulo",
+     "sala": {
+      "o": 0,
+      "v": "Sala de Debates"
+     }
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "Entre Peles e Memórias A Pediatra de Andréa Del Fuego"
+   },
+   "trecho": {
+    "o": 0,
+    "v": "Em A Pediatra, romance de Andréa Del Fuego, acompanhamos Cecília, uma médica pediatra bem-sucedida, mas que mantém uma relação pouco afetuosa com crianças e questiona os modelos tradicionais de maternidade e cuidado."
+   }
+  },
+  {
+   "area": {
+    "o": 0,
+    "v": "danca"
+   },
+   "categoria": {
+    "o": 0,
+    "v": "Dança"
+   },
+   "id": "ccsp-sextou-samba-rock",
+   "link_fonte": {
+    "o": 0,
+    "v": "https://centrocultural.sp.gov.br/sextou-samba-rock/"
+   },
+   "origens": [
+    {
+     "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
+     "coletado_em": "2026-12-05T12:45:05-03:00",
+     "fonte": "ccsp",
+     "url": "https://centrocultural.sp.gov.br/agenda/"
+    }
+   ],
+   "sessoes": [
+    {
+     "ate": {
+      "o": 0,
+      "v": "2026-12-11"
+     },
+     "estreia": {
+      "o": 0,
+      "v": "2026-12-04"
+     },
+     "lugar": "centro-cultural-sao-paulo",
+     "quando": {
+      "o": 0,
+      "obs": "recorrência \"diário\" como o site registra",
+      "v": "Todos os dias, 19:00, de 04/12/2026 a 11/12/2026"
+     },
+     "sala": {
+      "o": 0,
+      "v": "Jardim Sul"
+     }
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "Sextou Samba Rock"
+   },
+   "trecho": {
+    "o": 0,
+    "v": "Por meio de exercícios práticos e orientações conduzidas por Bruno Magnata, o workshop Sextou Samba Rock apresenta ao público os movimentos, a musicalidade e os fundamentos dessa dança."
+   }
+  },
+  {
+   "area": {
+    "o": 0,
+    "v": "musica"
+   },
+   "categoria": {
+    "o": 0,
+    "v": "Forró CCSP, Música"
+   },
+   "id": "ccsp-daniel-gonzaga-forro-de-gonzaga",
+   "imagem": {
+    "credito": "Divulgação / Centro Cultural São Paulo",
+    "o": 0,
+    "v": "https://centrocultural.sp.gov.br/wp-content/uploads/2026/12/POST-Daniel-Gonzaga-2-768x485.jpg"
+   },
+   "link_fonte": {
+    "o": 0,
+    "v": "https://centrocultural.sp.gov.br/daniel-gonzaga-forro-de-gonzaga/"
+   },
+   "origens": [
+    {
+     "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
+     "coletado_em": "2026-12-05T12:45:05-03:00",
+     "fonte": "ccsp",
+     "url": "https://centrocultural.sp.gov.br/agenda/"
+    }
+   ],
+   "sessoes": [
+    {
+     "inicio": {
+      "o": 0,
+      "v": "2026-12-13T16:00"
+     },
+     "lugar": "centro-cultural-sao-paulo",
+     "sala": {
+      "o": 0,
+      "v": "Sala Adoniran Barbosa"
+     }
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "Daniel Gonzaga – Forró de Gonzaga"
+   },
+   "trecho": {
+    "o": 0,
+    "v": "Daniel Gonzaga celebra o Patrimônio Imaterial brasileiro no espetáculo Forró de Gonzaga. Unindo ancestralidade e MPB contemporânea, o show revisita clássicos de Luiz Gonzaga a Marinês, além de temas do novo álbum…"
+   }
+  },
+  {
+   "area": {
+    "o": 0,
+    "v": "musica"
+   },
+   "categoria": {
+    "o": 0,
+    "v": "Forró CCSP, Música"
+   },
+   "id": "ccsp-trio-juazeiro-55-anos-de-forro",
+   "imagem": {
+    "credito": "Divulgação / Centro Cultural São Paulo",
+    "o": 0,
+    "v": "https://centrocultural.sp.gov.br/wp-content/uploads/2026/12/POST-trio-juazeiro3-768x485.jpg"
+   },
+   "link_fonte": {
+    "o": 0,
+    "v": "https://centrocultural.sp.gov.br/trio-juazeiro-55-anos-de-forro/"
+   },
+   "origens": [
+    {
+     "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
+     "coletado_em": "2026-12-05T12:45:05-03:00",
+     "fonte": "ccsp",
+     "url": "https://centrocultural.sp.gov.br/agenda/"
+    }
+   ],
+   "sessoes": [
+    {
+     "inicio": {
+      "o": 0,
+      "v": "2026-12-13T17:30"
+     },
+     "lugar": "centro-cultural-sao-paulo",
+     "sala": {
+      "o": 0,
+      "v": "Jardim Sul"
+     }
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "Trio Juazeiro – 55 anos de Forró"
+   },
+   "trecho": {
+    "o": 0,
+    "v": "Com mais de seis décadas de trajetória, o Trio Juazeiro celebra a história e a tradição do forró em um espetáculo que reúne clássicos e composições autorais marcantes de seu repertório, como “Tem Quem Reze por Mim”,…"
+   }
+  },
   {
    "area": {
     "o": 0,
@@ -19,17 +219,28 @@
    },
    "link_fonte": {
     "o": 0,
-    "v": "https://centrocultural.sp.gov.br/sublab-3/"
+    "v": "https://centrocultural.sp.gov.br/sublab-4/"
    },
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-04T12:01:12-03:00",
+     "coletado_em": "2026-12-05T12:45:05-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
    ],
    "sessoes": [
+    {
+     "inicio": {
+      "o": 0,
+      "v": "2026-12-12T21:00"
+     },
+     "lugar": "centro-cultural-sao-paulo",
+     "sala": {
+      "o": 0,
+      "v": "Espaço Ademar Guerra"
+     }
+    },
     {
      "inicio": {
       "o": 0,
@@ -44,11 +255,89 @@
    ],
    "titulo": {
     "o": 0,
-    "v": "SubLab"
+    "v": "SubLAB"
    },
    "trecho": {
     "o": 0,
     "v": "A Sala Ademar Guerra e suas adjacências se convertem em território da cena independente, das 21h às 5h, com entrada pela rampa João Julião. O projeto responde a uma urgência concreta: enquanto festivais internacionais…"
+   }
+  },
+  {
+   "area": {
+    "o": 0,
+    "v": "musica"
+   },
+   "categoria": {
+    "o": 0,
+    "v": "Música, Yoga"
+   },
+   "id": "ccsp-yoga-com-sitar",
+   "imagem": {
+    "credito": "Divulgação / Centro Cultural São Paulo",
+    "o": 0,
+    "v": "https://centrocultural.sp.gov.br/wp-content/uploads/2026/07/Fotos_Yoga_2-e1785201383623-768x516.jpeg"
+   },
+   "link_fonte": {
+    "o": 0,
+    "v": "https://centrocultural.sp.gov.br/yoga-com-sitar-4/"
+   },
+   "origens": [
+    {
+     "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
+     "coletado_em": "2026-12-05T12:45:05-03:00",
+     "fonte": "ccsp",
+     "url": "https://centrocultural.sp.gov.br/agenda/"
+    }
+   ],
+   "sessoes": [
+    {
+     "ate": {
+      "o": 0,
+      "v": "2026-12-17"
+     },
+     "estreia": {
+      "o": 0,
+      "v": "2026-12-03"
+     },
+     "lugar": "centro-cultural-sao-paulo",
+     "quando": {
+      "o": 0,
+      "obs": "recorrência \"diário\" como o site registra",
+      "v": "Todos os dias, 18:00, de 03/12/2026 a 17/12/2026"
+     },
+     "sala": {
+      "o": 0,
+      "v": "Jardim Suspenso"
+     }
+    },
+    {
+     "ate": {
+      "o": 0,
+      "v": "2027-01-28"
+     },
+     "estreia": {
+      "o": 0,
+      "v": "2027-01-14"
+     },
+     "lugar": "centro-cultural-sao-paulo",
+     "quando": {
+      "o": 0,
+      "obs": "recorrência \"diário\" como o site registra",
+      "v": "Todos os dias, 18:00, de 14/01/2027 a 28/01/2027"
+     },
+     "sala": {
+      "o": 0,
+      "v": "Jardim Suspenso"
+     }
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "Yoga com Sitar"
+   },
+   "trecho": {
+    "o": 0,
+    "v": "Yoga com Sitar, é um projeto que traz a música com sitar junto a vivência corporal com yoga e meditação. Com as e yoguinis Mariana Tavares, Daniele Santos, Natalia Solom, Laura Ciasca e o músico Luciano Sallun."
    }
   },
   {
@@ -73,7 +362,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-04T12:01:12-03:00",
+     "coletado_em": "2026-12-05T12:45:05-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -122,7 +411,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-04T12:01:12-03:00",
+     "coletado_em": "2026-12-05T12:45:05-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -180,7 +469,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-04T12:01:12-03:00",
+     "coletado_em": "2026-12-05T12:45:05-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -229,7 +518,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-04T12:01:12-03:00",
+     "coletado_em": "2026-12-05T12:45:05-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -287,7 +576,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-04T12:01:12-03:00",
+     "coletado_em": "2026-12-05T12:45:05-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -345,7 +634,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-04T12:01:12-03:00",
+     "coletado_em": "2026-12-05T12:45:05-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -385,7 +674,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-04T12:01:12-03:00",
+     "coletado_em": "2026-12-05T12:45:05-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -430,7 +719,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-04T12:01:12-03:00",
+     "coletado_em": "2026-12-05T12:45:05-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -469,64 +758,6 @@
   {
    "area": {
     "o": 0,
-    "v": "teatro"
-   },
-   "categoria": {
-    "o": 0,
-    "v": "Teatro"
-   },
-   "id": "ccsp-para-impulsionar-processos-criativos-com-volmir-cordeiro",
-   "imagem": {
-    "credito": "Divulgação / Centro Cultural São Paulo",
-    "o": 0,
-    "v": "https://centrocultural.sp.gov.br/wp-content/uploads/2026/11/POST-proc-criativo-3.jpg"
-   },
-   "link_fonte": {
-    "o": 0,
-    "v": "https://centrocultural.sp.gov.br/para-impulsionar-processos-criativos-com-volmir-cordeiro/"
-   },
-   "origens": [
-    {
-     "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-04T12:01:12-03:00",
-     "fonte": "ccsp",
-     "url": "https://centrocultural.sp.gov.br/agenda/"
-    }
-   ],
-   "sessoes": [
-    {
-     "ate": {
-      "o": 0,
-      "v": "2026-12-04"
-     },
-     "estreia": {
-      "o": 0,
-      "v": "2026-12-02"
-     },
-     "lugar": "centro-cultural-sao-paulo",
-     "quando": {
-      "o": 0,
-      "obs": "recorrência \"diário\" como o site registra",
-      "v": "Todos os dias, 14:00, de 02/12/2026 a 04/12/2026"
-     },
-     "sala": {
-      "o": 0,
-      "v": "Espaço Ademar Guerra"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "Para Impulsionar Processos Criativos com Volmir Cordeiro"
-   },
-   "trecho": {
-    "o": 0,
-    "v": "O workshop conduzido por Volmir Cordeiro propõe uma experiência prática de investigação e criação coreográfica, tendo como ponto de partida as relações entre corpo, movimento, escrita e alteridade. Por meio de…"
-   }
-  },
-  {
-   "area": {
-    "o": 0,
     "v": "musica"
    },
    "categoria": {
@@ -546,7 +777,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-04T12:01:12-03:00",
+     "coletado_em": "2026-12-05T12:45:05-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -580,7 +811,7 @@
    },
    "categoria": {
     "o": 0,
-    "v": "Música"
+    "v": "Forró CCSP, Música"
    },
    "id": "ccsp-forro-ccsp-convida-digo-ferreira-lancamento-do-album-baiao-de-cordas",
    "imagem": {
@@ -595,7 +826,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-04T12:01:12-03:00",
+     "coletado_em": "2026-12-05T12:45:05-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -629,7 +860,7 @@
    },
    "categoria": {
     "o": 0,
-    "v": "Música"
+    "v": "Forró CCSP, Música"
    },
    "id": "ccsp-forro-ccsp-convida-nando-do-acordeon",
    "imagem": {
@@ -644,7 +875,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-04T12:01:12-03:00",
+     "coletado_em": "2026-12-05T12:45:05-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -693,7 +924,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-04T12:01:12-03:00",
+     "coletado_em": "2026-12-05T12:45:05-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -733,7 +964,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-04T12:01:12-03:00",
+     "coletado_em": "2026-12-05T12:45:05-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -778,7 +1009,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-04T12:01:12-03:00",
+     "coletado_em": "2026-12-05T12:45:05-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -836,7 +1067,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-04T12:01:12-03:00",
+     "coletado_em": "2026-12-05T12:45:05-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -885,7 +1116,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-04T12:01:12-03:00",
+     "coletado_em": "2026-12-05T12:45:05-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -934,7 +1165,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-04T12:01:12-03:00",
+     "coletado_em": "2026-12-05T12:45:05-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -975,64 +1206,6 @@
   {
    "area": {
     "o": 0,
-    "v": "musica"
-   },
-   "categoria": {
-    "o": 0,
-    "v": "Música"
-   },
-   "id": "ccsp-yoga-com-sitar",
-   "imagem": {
-    "credito": "Divulgação / Centro Cultural São Paulo",
-    "o": 0,
-    "v": "https://centrocultural.sp.gov.br/wp-content/uploads/2026/07/Fotos_Yoga_2-e1785201383623-768x516.jpeg"
-   },
-   "link_fonte": {
-    "o": 0,
-    "v": "https://centrocultural.sp.gov.br/yoga-com-sitar-4/"
-   },
-   "origens": [
-    {
-     "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-04T12:01:12-03:00",
-     "fonte": "ccsp",
-     "url": "https://centrocultural.sp.gov.br/agenda/"
-    }
-   ],
-   "sessoes": [
-    {
-     "ate": {
-      "o": 0,
-      "v": "2026-12-17"
-     },
-     "estreia": {
-      "o": 0,
-      "v": "2026-12-03"
-     },
-     "lugar": "centro-cultural-sao-paulo",
-     "quando": {
-      "o": 0,
-      "obs": "recorrência \"diário\" como o site registra",
-      "v": "Todos os dias, 18:00, de 03/12/2026 a 17/12/2026"
-     },
-     "sala": {
-      "o": 0,
-      "v": "Jardim Suspenso"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "Yoga com Sitar"
-   },
-   "trecho": {
-    "o": 0,
-    "v": "Yoga com Sitar, é um projeto que traz a música com sitar junto a vivência corporal com yoga e meditação. Com as e yoguinis Mariana Tavares, Daniele Santos, Natalia Solom, Laura Ciasca e o músico Luciano Sallun."
-   }
-  },
-  {
-   "area": {
-    "o": 0,
     "v": "eventos"
    },
    "id": "ccsp-o-julgamento-de-socrates-13",
@@ -1043,7 +1216,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-04T12:01:12-03:00",
+     "coletado_em": "2026-12-05T12:45:05-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1079,7 +1252,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-04T12:01:12-03:00",
+     "coletado_em": "2026-12-05T12:45:05-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1124,7 +1297,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-04T12:01:12-03:00",
+     "coletado_em": "2026-12-05T12:45:05-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1169,7 +1342,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-04T12:01:12-03:00",
+     "coletado_em": "2026-12-05T12:45:05-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1227,7 +1400,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-04T12:01:12-03:00",
+     "coletado_em": "2026-12-05T12:45:05-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1267,7 +1440,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-04T12:01:12-03:00",
+     "coletado_em": "2026-12-05T12:45:05-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1312,7 +1485,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-04T12:01:12-03:00",
+     "coletado_em": "2026-12-05T12:45:05-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1366,7 +1539,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-04T12:01:12-03:00",
+     "coletado_em": "2026-12-05T12:45:05-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1415,7 +1588,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-04T12:01:12-03:00",
+     "coletado_em": "2026-12-05T12:45:05-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1493,7 +1666,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-04T12:01:12-03:00",
+     "coletado_em": "2026-12-05T12:45:05-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1542,7 +1715,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-04T12:01:12-03:00",
+     "coletado_em": "2026-12-05T12:45:05-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1591,7 +1764,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-04T12:01:12-03:00",
+     "coletado_em": "2026-12-05T12:45:05-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1651,7 +1824,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-04T12:01:12-03:00",
+     "coletado_em": "2026-12-05T12:45:05-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1700,7 +1873,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-04T12:01:12-03:00",
+     "coletado_em": "2026-12-05T12:45:05-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1745,7 +1918,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-04T12:01:12-03:00",
+     "coletado_em": "2026-12-05T12:45:05-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1790,7 +1963,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-04T12:01:12-03:00",
+     "coletado_em": "2026-12-05T12:45:05-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1831,7 +2004,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-04T12:01:12-03:00",
+     "coletado_em": "2026-12-05T12:45:05-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1876,7 +2049,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-04T12:01:12-03:00",
+     "coletado_em": "2026-12-05T12:45:05-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1922,7 +2095,7 @@
    },
    "origens": [
     {
-     "coletado_em": "2026-12-04T12:01:12-03:00",
+     "coletado_em": "2026-12-05T12:45:05-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br"
     }
@@ -1933,7 +2106,7 @@
    }
   }
  ],
- "nota": "468 sessões conferidas",
+ "nota": "474 sessões conferidas",
  "ok": true,
- "rodou_em": "2026-12-04T12:01:51-03:00"
+ "rodou_em": "2026-12-05T12:45:42-03:00"
 }
