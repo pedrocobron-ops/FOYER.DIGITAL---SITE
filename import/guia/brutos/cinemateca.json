@@ -1,255 +1,7 @@
 {
- "coletado_em": "2026-12-05T12:44:25-03:00",
+ "coletado_em": "2026-12-06T12:46:12-03:00",
  "fonte": "cinemateca",
  "itens": [
-  {
-   "area": {
-    "o": 0,
-    "v": "cinema"
-   },
-   "categoria": {
-    "o": 0,
-    "v": "Evento"
-   },
-   "id": "cinemateca-feira-sabor-nacional-2025-edicao-de-natal-dezembro-2026",
-   "imagem": {
-    "credito": "Divulgação / Cinemateca Brasileira",
-    "o": 0,
-    "v": "https://cinemateca.org.br/wp-content/uploads/2025/09/az_2432-768x512.jpg"
-   },
-   "link_fonte": {
-    "o": 0,
-    "v": "https://cinemateca.org.br/exibicao/feira-sabor-nacional-2025-edicao-de-natal-dezembro-2026/"
-   },
-   "origens": [
-    {
-     "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67886",
-     "coletado_em": "2026-12-05T12:44:25-03:00",
-     "fonte": "cinemateca",
-     "url": "https://cinemateca.org.br/exibicao/feira-sabor-nacional-2025-edicao-de-natal-dezembro-2026/"
-    }
-   ],
-   "sessoes": [
-    {
-     "fim": {
-      "o": 0,
-      "v": "2026-12-06T18:00"
-     },
-     "inicio": {
-      "o": 0,
-      "v": "2026-12-05T10:00"
-     },
-     "link": {
-      "o": 0,
-      "v": "https://cinemateca.org.br/exibicao/feira-sabor-nacional-2025-edicao-de-natal-dezembro-2026/"
-     },
-     "lugar": "cinemateca-brasileira",
-     "sala": {
-      "o": 0,
-      "v": "Espaço Alberto Cavalcanti / Área Externa"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "FEIRA SABOR NACIONAL 2025 – EDIÇÃO DE NATAL – DEZEMBRO 2026"
-   },
-   "trecho": {
-    "o": 0,
-    "v": "Feira Sabor Nacional celebra as festas de final de ano com delícias para a ceia, presentes, encontros e experiências gastronômicas imperdíveis. Consolidada como um dos principais eventos gastronômicos da capital, a…"
-   }
-  },
-  {
-   "area": {
-    "o": 0,
-    "v": "cinema"
-   },
-   "categoria": {
-    "o": 0,
-    "v": "Sessão"
-   },
-   "id": "cinemateca-o-silencio-das-ostras",
-   "imagem": {
-    "credito": "Divulgação / Cinemateca Brasileira",
-    "o": 0,
-    "v": "https://cinemateca.org.br/wp-content/uploads/2025/09/longa-e-protagonizado-pelas-atrizes-barbara-colen-e-lavinia-castelari-em-tres-diferentes-tempos-cred-olhar-filmes-2-768x512.webp"
-   },
-   "link_fonte": {
-    "o": 0,
-    "v": "https://cinemateca.org.br/exibicao/o-silencio-das-ostras-2/"
-   },
-   "origens": [
-    {
-     "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67883",
-     "coletado_em": "2026-12-05T12:44:25-03:00",
-     "fonte": "cinemateca",
-     "url": "https://cinemateca.org.br/exibicao/o-silencio-das-ostras-2/"
-    }
-   ],
-   "sessoes": [
-    {
-     "inicio": {
-      "o": 0,
-      "v": "2026-12-05T15:00"
-     },
-     "link": {
-      "o": 0,
-      "v": "https://cinemateca.org.br/exibicao/o-silencio-das-ostras-2/"
-     },
-     "lugar": "cinemateca-brasileira",
-     "sala": {
-      "o": 0,
-      "v": "Sala Grande Otelo"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "O SILÊNCIO DAS OSTRAS"
-   }
-  },
-  {
-   "area": {
-    "o": 0,
-    "v": "cinema"
-   },
-   "categoria": {
-    "o": 0,
-    "v": "Sessão"
-   },
-   "id": "cinemateca-pre-estreia-terra-fertil",
-   "imagem": {
-    "credito": "Divulgação / Cinemateca Brasileira",
-    "o": 0,
-    "v": "https://cinemateca.org.br/wp-content/uploads/2026/11/cbs_id_terra_fertil-768x432.png"
-   },
-   "link_fonte": {
-    "o": 0,
-    "v": "https://cinemateca.org.br/exibicao/pre-estreia-terra-fertil/"
-   },
-   "origens": [
-    {
-     "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67861",
-     "coletado_em": "2026-12-05T12:44:25-03:00",
-     "fonte": "cinemateca",
-     "url": "https://cinemateca.org.br/exibicao/pre-estreia-terra-fertil/"
-    }
-   ],
-   "sessoes": [
-    {
-     "inicio": {
-      "o": 0,
-      "v": "2026-12-05T17:00"
-     },
-     "link": {
-      "o": 0,
-      "v": "https://cinemateca.org.br/exibicao/pre-estreia-terra-fertil/"
-     },
-     "lugar": "cinemateca-brasileira",
-     "sala": {
-      "o": 0,
-      "v": "Sala Oscarito"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "PRÉ-ESTREIA | TERRA FÉRTIL"
-   }
-  },
-  {
-   "area": {
-    "o": 0,
-    "v": "cinema"
-   },
-   "categoria": {
-    "o": 0,
-    "v": "Evento, Cursos e debates"
-   },
-   "id": "cinemateca-painel-retrospectiva-das-metodologias-de-restauro-na-obra-de-glauber-rocha",
-   "link_fonte": {
-    "o": 0,
-    "v": "https://cinemateca.org.br/exibicao/painel-retrospectiva-das-metodologias-de-restauro-na-obra-de-glauber-rocha/"
-   },
-   "origens": [
-    {
-     "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67748",
-     "coletado_em": "2026-12-05T12:44:25-03:00",
-     "fonte": "cinemateca",
-     "url": "https://cinemateca.org.br/exibicao/painel-retrospectiva-das-metodologias-de-restauro-na-obra-de-glauber-rocha/"
-    }
-   ],
-   "sessoes": [
-    {
-     "inicio": {
-      "o": 0,
-      "v": "2026-12-05T19:30"
-     },
-     "link": {
-      "o": 0,
-      "v": "https://cinemateca.org.br/exibicao/painel-retrospectiva-das-metodologias-de-restauro-na-obra-de-glauber-rocha/"
-     },
-     "lugar": "cinemateca-brasileira",
-     "sala": {
-      "o": 0,
-      "v": "Sala Grande Otelo"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "PAINEL | RETROSPECTIVA DAS METODOLOGIAS DE RESTAURO NA OBRA DE GLAUBER ROCHA"
-   }
-  },
-  {
-   "area": {
-    "o": 0,
-    "v": "cinema"
-   },
-   "categoria": {
-    "o": 0,
-    "v": "Sessão"
-   },
-   "id": "cinemateca-deus-e-o-diabo-na-terra-do-sol",
-   "imagem": {
-    "credito": "Divulgação / Cinemateca Brasileira",
-    "o": 0,
-    "v": "https://cinemateca.org.br/wp-content/uploads/2023/10/cbs_id_deus_e_o_diabo_na_terra_do_sol-768x432.jpg"
-   },
-   "link_fonte": {
-    "o": 0,
-    "v": "https://cinemateca.org.br/exibicao/deus-e-o-diabo-na-terra-do-sol-2/"
-   },
-   "origens": [
-    {
-     "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67750",
-     "coletado_em": "2026-12-05T12:44:25-03:00",
-     "fonte": "cinemateca",
-     "url": "https://cinemateca.org.br/exibicao/deus-e-o-diabo-na-terra-do-sol-2/"
-    }
-   ],
-   "sessoes": [
-    {
-     "inicio": {
-      "o": 0,
-      "v": "2026-12-05T20:30"
-     },
-     "link": {
-      "o": 0,
-      "v": "https://cinemateca.org.br/exibicao/deus-e-o-diabo-na-terra-do-sol-2/"
-     },
-     "lugar": "cinemateca-brasileira",
-     "sala": {
-      "o": 0,
-      "v": "Sala Grande Otelo"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "DEUS E O DIABO NA TERRA DO SOL"
-   }
-  },
   {
    "area": {
     "o": 0,
@@ -272,7 +24,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67637",
-     "coletado_em": "2026-12-05T12:44:25-03:00",
+     "coletado_em": "2026-12-06T12:46:12-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/mais-pesado-e-o-ceu/"
     }
@@ -321,7 +73,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67752",
-     "coletado_em": "2026-12-05T12:44:25-03:00",
+     "coletado_em": "2026-12-06T12:46:12-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/o-dragao-da-maldade-contra-o-santo-guerreiro-3/"
     }
@@ -370,7 +122,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67754",
-     "coletado_em": "2026-12-05T12:44:25-03:00",
+     "coletado_em": "2026-12-06T12:46:12-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/a-idade-da-terra-2/"
     }
@@ -419,7 +171,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67781",
-     "coletado_em": "2026-12-05T12:44:25-03:00",
+     "coletado_em": "2026-12-06T12:46:12-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/pre-estreia-tripoli-a-tale-of-three-cities/"
     }
@@ -428,7 +180,7 @@
     {
      "inicio": {
       "o": 0,
-      "v": "2026-12-06T19:00"
+      "v": "2026-12-06T19:30"
      },
      "link": {
       "o": 0,
@@ -463,13 +215,13 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67505",
-     "coletado_em": "2026-12-05T12:44:25-03:00",
+     "coletado_em": "2026-12-06T12:46:12-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/sessao-dupla-esta-rua-tao-augusta-e-lilian-m-confissoes-amorosas-relatorio-confidencial/"
     },
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67577",
-     "coletado_em": "2026-12-05T12:44:25-03:00",
+     "coletado_em": "2026-12-06T12:46:12-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/sessao-dupla-esta-rua-tao-augusta-e-lilian-m-confissoes-amorosas-relatorio-confidencial-2/"
     }
@@ -528,13 +280,13 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67507",
-     "coletado_em": "2026-12-05T12:44:25-03:00",
+     "coletado_em": "2026-12-06T12:46:12-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/sessao-dupla-sangue-corsario-e-alma-corsaria/"
     },
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67579",
-     "coletado_em": "2026-12-05T12:44:25-03:00",
+     "coletado_em": "2026-12-06T12:46:12-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/sessao-dupla-sangue-corsario-e-alma-corsaria-2/"
     }
@@ -589,13 +341,13 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67509",
-     "coletado_em": "2026-12-05T12:44:25-03:00",
+     "coletado_em": "2026-12-06T12:46:12-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/sessao-dupla-olhar-e-sensacao-e-filme-demencia/"
     },
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67581",
-     "coletado_em": "2026-12-05T12:44:25-03:00",
+     "coletado_em": "2026-12-06T12:46:12-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/sessao-dupla-olhar-e-sensacao-e-filme-demencia-2/"
     }
@@ -654,7 +406,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67511",
-     "coletado_em": "2026-12-05T12:44:25-03:00",
+     "coletado_em": "2026-12-06T12:46:12-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/garotas-do-abc-2/"
     }
@@ -698,13 +450,13 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67513",
-     "coletado_em": "2026-12-05T12:44:25-03:00",
+     "coletado_em": "2026-12-06T12:46:12-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/sessao-dupla-equilibrio-e-graca-e-bens-confiscados/"
     },
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67583",
-     "coletado_em": "2026-12-05T12:44:25-03:00",
+     "coletado_em": "2026-12-06T12:46:12-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/sessao-dupla-equilibrio-e-graca-e-bens-confiscados-2/"
     }
@@ -768,7 +520,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67369",
-     "coletado_em": "2026-12-05T12:44:25-03:00",
+     "coletado_em": "2026-12-06T12:46:12-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/revisao-critica-do-cinema-brasileiro-canal-100-processos-de-restauro-na-cinemateca-brasileira/"
     }
@@ -812,7 +564,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67515",
-     "coletado_em": "2026-12-05T12:44:25-03:00",
+     "coletado_em": "2026-12-06T12:46:12-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/sessao-dupla-equilibrio-e-graca-e-falsa-loura/"
     }
@@ -856,7 +608,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67517",
-     "coletado_em": "2026-12-05T12:44:25-03:00",
+     "coletado_em": "2026-12-06T12:46:12-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/o-imperio-do-desejo/"
     }
@@ -905,7 +657,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67952",
-     "coletado_em": "2026-12-05T12:44:25-03:00",
+     "coletado_em": "2026-12-06T12:46:12-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/amor-palavra-prostituta/"
     }
@@ -949,7 +701,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67519",
-     "coletado_em": "2026-12-05T12:44:25-03:00",
+     "coletado_em": "2026-12-06T12:46:12-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/o-paraiso-proibido/"
     }
@@ -998,7 +750,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67371",
-     "coletado_em": "2026-12-05T12:44:25-03:00",
+     "coletado_em": "2026-12-06T12:46:12-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/a-paixao-de-joana-darc/"
     }
@@ -1047,7 +799,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67954",
-     "coletado_em": "2026-12-05T12:44:25-03:00",
+     "coletado_em": "2026-12-06T12:46:12-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/sede-de-amar-capuzes-negros/"
     }
@@ -1091,7 +843,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67573",
-     "coletado_em": "2026-12-05T12:44:25-03:00",
+     "coletado_em": "2026-12-06T12:46:12-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/sessao-dupla-esta-rua-tao-augusta-e-audacia/"
     }
@@ -1135,7 +887,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67575",
-     "coletado_em": "2026-12-05T12:44:25-03:00",
+     "coletado_em": "2026-12-06T12:46:12-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/as-libertinas/"
     }
@@ -1179,7 +931,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67585",
-     "coletado_em": "2026-12-05T12:44:25-03:00",
+     "coletado_em": "2026-12-06T12:46:12-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/dois-corregos-verdades-submersas-no-tempo/"
     }
@@ -1220,7 +972,7 @@
    },
    "origens": [
     {
-     "coletado_em": "2026-12-05T12:44:25-03:00",
+     "coletado_em": "2026-12-06T12:46:12-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br"
     }
@@ -1231,7 +983,7 @@
    }
   }
  ],
- "nota": "28 sessões nos próximos 45 dias",
+ "nota": "23 sessões nos próximos 45 dias",
  "ok": true,
- "rodou_em": "2026-12-05T12:44:25-03:00"
+ "rodou_em": "2026-12-06T12:46:12-03:00"
 }
