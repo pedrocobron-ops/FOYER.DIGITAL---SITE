@@ -1,7 +1,134 @@
 {
- "coletado_em": "2026-12-07T16:53:26-03:00",
+ "coletado_em": "2026-12-08T15:43:11-03:00",
  "fonte": "ccsp",
  "itens": [
+  {
+   "area": {
+    "o": 0,
+    "v": "cinema"
+   },
+   "categoria": {
+    "o": 0,
+    "v": "Cinema"
+   },
+   "id": "ccsp-1o-animalia-fest",
+   "imagem": {
+    "credito": "Divulgação / Centro Cultural São Paulo",
+    "o": 0,
+    "v": "https://centrocultural.sp.gov.br/wp-content/uploads/2026/12/POST-animalia-2-768x485.jpg"
+   },
+   "link_fonte": {
+    "o": 0,
+    "v": "https://centrocultural.sp.gov.br/1o-animalia-fest/"
+   },
+   "origens": [
+    {
+     "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
+     "coletado_em": "2026-12-08T15:42:33-03:00",
+     "fonte": "ccsp",
+     "url": "https://centrocultural.sp.gov.br/agenda/"
+    }
+   ],
+   "sessoes": [
+    {
+     "ate": {
+      "o": 0,
+      "v": "2026-12-13"
+     },
+     "estreia": {
+      "o": 0,
+      "v": "2026-12-08"
+     },
+     "lugar": "centro-cultural-sao-paulo",
+     "quando": {
+      "o": 0,
+      "obs": "recorrência \"diário\" como o site registra",
+      "v": "Todos os dias, de 08/12/2026 a 13/12/2026"
+     },
+     "sala": {
+      "o": 0,
+      "v": "Sala Paulo Emílio"
+     }
+    },
+    {
+     "ate": {
+      "o": 0,
+      "v": "2026-12-16"
+     },
+     "estreia": {
+      "o": 0,
+      "v": "2026-12-15"
+     },
+     "lugar": "centro-cultural-sao-paulo",
+     "quando": {
+      "o": 0,
+      "obs": "recorrência \"diário\" como o site registra",
+      "v": "Todos os dias, de 15/12/2026 a 16/12/2026"
+     },
+     "sala": {
+      "o": 0,
+      "v": "Sala Paulo Emílio"
+     }
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "1º ANIMALIA FEST"
+   },
+   "trecho": {
+    "o": 0,
+    "v": "Cachorros e gatos, ursos e lobos, antas e capivaras. Nas telas do Animalia Fest, diferentes espécies compartilham a cena e nos convidam a repensar as relações entre humanos e outros animais."
+   }
+  },
+  {
+   "area": {
+    "o": 0,
+    "v": "literatura"
+   },
+   "categoria": {
+    "o": 0,
+    "v": "Bibliotecas, Literatura"
+   },
+   "id": "ccsp-lancamento-do-livro-a-insolita-face-da-terra-celso-de-alencar",
+   "imagem": {
+    "credito": "Divulgação / Centro Cultural São Paulo",
+    "o": 0,
+    "v": "https://centrocultural.sp.gov.br/wp-content/uploads/2026/12/POST-INSOLITA-3-768x485.jpg"
+   },
+   "link_fonte": {
+    "o": 0,
+    "v": "https://centrocultural.sp.gov.br/lancamento-do-livro-a-insolita-face-da-terra-celso-de-alencar/"
+   },
+   "origens": [
+    {
+     "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
+     "coletado_em": "2026-12-08T15:42:33-03:00",
+     "fonte": "ccsp",
+     "url": "https://centrocultural.sp.gov.br/agenda/"
+    }
+   ],
+   "sessoes": [
+    {
+     "inicio": {
+      "o": 0,
+      "v": "2026-12-13T17:00"
+     },
+     "lugar": "centro-cultural-sao-paulo",
+     "sala": {
+      "o": 0,
+      "v": "Praça das Bibliotecas"
+     }
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "Lançamento do Livro – A Insólita Face da Terra – Celso de Alencar"
+   },
+   "trecho": {
+    "o": 0,
+    "v": "O poeta Celso de Alencar lança seu novo livro, A Insólita Face da Terra, com capa do artista plástico Valdir Rocha, Prefácio da professora, ensaísta, tradutora, Aurora Bernardini, Orelha da poeta, tradutora, Leila…"
+   }
+  },
   {
    "area": {
     "o": 0,
@@ -24,7 +151,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-07T16:52:41-03:00",
+     "coletado_em": "2026-12-08T15:42:33-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -82,7 +209,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-07T16:52:41-03:00",
+     "coletado_em": "2026-12-08T15:42:33-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -126,7 +253,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-07T16:52:41-03:00",
+     "coletado_em": "2026-12-08T15:42:33-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -184,7 +311,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-07T16:52:41-03:00",
+     "coletado_em": "2026-12-08T15:42:33-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -233,7 +360,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-07T16:52:41-03:00",
+     "coletado_em": "2026-12-08T15:42:33-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -282,7 +409,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-07T16:52:41-03:00",
+     "coletado_em": "2026-12-08T15:42:33-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -342,7 +469,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-07T16:52:41-03:00",
+     "coletado_em": "2026-12-08T15:42:33-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -420,7 +547,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-07T16:52:41-03:00",
+     "coletado_em": "2026-12-08T15:42:33-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -469,7 +596,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-07T16:52:41-03:00",
+     "coletado_em": "2026-12-08T15:42:33-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -527,7 +654,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-07T16:52:41-03:00",
+     "coletado_em": "2026-12-08T15:42:33-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -576,7 +703,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-07T16:52:41-03:00",
+     "coletado_em": "2026-12-08T15:42:33-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -634,7 +761,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-07T16:52:41-03:00",
+     "coletado_em": "2026-12-08T15:42:33-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -692,7 +819,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-07T16:52:41-03:00",
+     "coletado_em": "2026-12-08T15:42:33-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -732,7 +859,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-07T16:52:41-03:00",
+     "coletado_em": "2026-12-08T15:42:33-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -777,7 +904,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-07T16:52:41-03:00",
+     "coletado_em": "2026-12-08T15:42:33-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -835,7 +962,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-07T16:52:41-03:00",
+     "coletado_em": "2026-12-08T15:42:33-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -884,7 +1011,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-07T16:52:41-03:00",
+     "coletado_em": "2026-12-08T15:42:33-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -933,7 +1060,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-07T16:52:41-03:00",
+     "coletado_em": "2026-12-08T15:42:33-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -973,7 +1100,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-07T16:52:41-03:00",
+     "coletado_em": "2026-12-08T15:42:33-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1018,7 +1145,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-07T16:52:41-03:00",
+     "coletado_em": "2026-12-08T15:42:33-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1076,7 +1203,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-07T16:52:41-03:00",
+     "coletado_em": "2026-12-08T15:42:33-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1125,7 +1252,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-07T16:52:41-03:00",
+     "coletado_em": "2026-12-08T15:42:33-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1165,7 +1292,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-07T16:52:41-03:00",
+     "coletado_em": "2026-12-08T15:42:33-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1201,7 +1328,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-07T16:52:41-03:00",
+     "coletado_em": "2026-12-08T15:42:33-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1255,7 +1382,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-07T16:52:41-03:00",
+     "coletado_em": "2026-12-08T15:42:33-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1295,7 +1422,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-07T16:52:41-03:00",
+     "coletado_em": "2026-12-08T15:42:33-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1340,7 +1467,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-07T16:52:41-03:00",
+     "coletado_em": "2026-12-08T15:42:33-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1394,7 +1521,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-07T16:52:41-03:00",
+     "coletado_em": "2026-12-08T15:42:33-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1472,7 +1599,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-07T16:52:41-03:00",
+     "coletado_em": "2026-12-08T15:42:33-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1521,7 +1648,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-07T16:52:41-03:00",
+     "coletado_em": "2026-12-08T15:42:33-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1570,7 +1697,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-07T16:52:41-03:00",
+     "coletado_em": "2026-12-08T15:42:33-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1615,7 +1742,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-07T16:52:41-03:00",
+     "coletado_em": "2026-12-08T15:42:33-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1656,7 +1783,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-07T16:52:41-03:00",
+     "coletado_em": "2026-12-08T15:42:33-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1702,7 +1829,7 @@
    },
    "origens": [
     {
-     "coletado_em": "2026-12-07T16:52:41-03:00",
+     "coletado_em": "2026-12-08T15:42:33-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br"
     }
@@ -1713,7 +1840,7 @@
    }
   }
  ],
- "nota": "475 sessões conferidas",
+ "nota": "478 sessões conferidas",
  "ok": true,
- "rodou_em": "2026-12-07T16:53:26-03:00"
+ "rodou_em": "2026-12-08T15:43:11-03:00"
 }
