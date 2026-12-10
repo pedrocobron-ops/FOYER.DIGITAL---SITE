@@ -1,7 +1,55 @@
 {
- "coletado_em": "2026-12-09T18:18:26-03:00",
+ "coletado_em": "2026-12-10T20:06:53-03:00",
  "fonte": "tomieohtake",
  "itens": [
+  {
+   "area": {
+    "o": 0,
+    "v": "exposicao"
+   },
+   "id": "tomieohtake-10850",
+   "imagem": {
+    "credito": "Divulgação / Instituto Tomie Ohtake",
+    "o": 0,
+    "v": "https://www.institutotomieohtake.org.br/wp-content/uploads/2026/11/P-82-08-1x1.jpg"
+   },
+   "link_fonte": {
+    "o": 0,
+    "v": "https://www.institutotomieohtake.org.br/exposicoes/tomie-ohtake-o-sol-daqui/"
+   },
+   "origens": [
+    {
+     "coletado_em": "2026-12-10T20:06:53-03:00",
+     "fonte": "tomieohtake",
+     "url": "https://www.institutotomieohtake.org.br/exposicoes/tomie-ohtake-o-sol-daqui/"
+    }
+   ],
+   "sessoes": [
+    {
+     "ate": {
+      "o": 0,
+      "v": "2027-02-21"
+     },
+     "classificacao": {
+      "o": 0,
+      "v": "Livre"
+     },
+     "estreia": {
+      "o": 0,
+      "v": "2026-11-18"
+     },
+     "lugar": "instituto-tomie-ohtake",
+     "sala": {
+      "o": 0,
+      "v": "Instituto Tomie Ohtake"
+     }
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "Tomie Ohtake – O sol daqui"
+   }
+  },
   {
    "area": {
     "o": 0,
@@ -149,54 +197,6 @@
     "o": 0,
     "v": "Matéria impressa"
    }
-  },
-  {
-   "area": {
-    "o": 0,
-    "v": "exposicao"
-   },
-   "id": "tomieohtake-10850",
-   "imagem": {
-    "credito": "Divulgação / Instituto Tomie Ohtake",
-    "o": 0,
-    "v": "https://www.institutotomieohtake.org.br/wp-content/uploads/2026/11/P-82-08-1x1.jpg"
-   },
-   "link_fonte": {
-    "o": 0,
-    "v": "https://www.institutotomieohtake.org.br/exposicoes/tomie-ohtake-o-sol-daqui/"
-   },
-   "origens": [
-    {
-     "coletado_em": "2026-11-24T15:00:00-03:00",
-     "fonte": "tomieohtake",
-     "url": "https://www.institutotomieohtake.org.br/exposicoes/tomie-ohtake-o-sol-daqui/"
-    }
-   ],
-   "sessoes": [
-    {
-     "ate": {
-      "o": 0,
-      "v": "2027-02-21"
-     },
-     "classificacao": {
-      "o": 0,
-      "v": "Livre"
-     },
-     "estreia": {
-      "o": 0,
-      "v": "2026-11-18"
-     },
-     "lugar": "instituto-tomie-ohtake",
-     "sala": {
-      "o": 0,
-      "v": "Instituto Tomie Ohtake"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "Tomie Ohtake – O sol daqui"
-   }
   }
  ],
  "lugares": [
@@ -212,7 +212,7 @@
    },
    "origens": [
     {
-     "coletado_em": "2026-12-09T18:18:16-03:00",
+     "coletado_em": "2026-12-10T20:06:42-03:00",
      "fonte": "tomieohtake",
      "url": "https://www.institutotomieohtake.org.br"
     }
@@ -224,5 +224,5 @@
   }
  ],
  "ok": true,
- "rodou_em": "2026-12-09T18:18:26-03:00"
+ "rodou_em": "2026-12-10T20:06:53-03:00"
 }
