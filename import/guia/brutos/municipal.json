@@ -1,5 +1,6 @@
 {
  "coletado_em": "2026-12-11T20:41:48-03:00",
+ "erro": "Expecting value: line 1 column 1 (char 0)",
  "fonte": "municipal",
  "itens": [
   {
@@ -527,6 +528,6 @@
   }
  ],
  "nota": "67 páginas de evento conferidas",
- "ok": true,
- "rodou_em": "2026-12-11T20:41:48-03:00"
+ "ok": false,
+ "rodou_em": "2026-12-12T19:28:02-03:00"
 }
