@@ -1,405 +1,7 @@
 {
- "coletado_em": "2026-12-11T20:41:32-03:00",
- "erro": "Expecting value: line 1 column 1 (char 0)",
+ "coletado_em": "2026-12-13T18:52:10-03:00",
  "fonte": "cinemateca",
  "itens": [
-  {
-   "area": {
-    "o": 0,
-    "v": "cinema"
-   },
-   "categoria": {
-    "o": 0,
-    "v": "Sessão"
-   },
-   "id": "cinemateca-sessao-dupla-esta-rua-tao-augusta-e-lilian-m-confissoes-amorosas-relatorio-confi",
-   "link_fonte": {
-    "o": 0,
-    "v": "https://cinemateca.org.br/exibicao/sessao-dupla-esta-rua-tao-augusta-e-lilian-m-confissoes-amorosas-relatorio-confidencial/"
-   },
-   "origens": [
-    {
-     "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67505",
-     "coletado_em": "2026-12-11T20:41:32-03:00",
-     "fonte": "cinemateca",
-     "url": "https://cinemateca.org.br/exibicao/sessao-dupla-esta-rua-tao-augusta-e-lilian-m-confissoes-amorosas-relatorio-confidencial/"
-    },
-    {
-     "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67577",
-     "coletado_em": "2026-12-11T20:41:32-03:00",
-     "fonte": "cinemateca",
-     "url": "https://cinemateca.org.br/exibicao/sessao-dupla-esta-rua-tao-augusta-e-lilian-m-confissoes-amorosas-relatorio-confidencial-2/"
-    }
-   ],
-   "sessoes": [
-    {
-     "inicio": {
-      "o": 0,
-      "v": "2026-12-11T14:30"
-     },
-     "link": {
-      "o": 0,
-      "v": "https://cinemateca.org.br/exibicao/sessao-dupla-esta-rua-tao-augusta-e-lilian-m-confissoes-amorosas-relatorio-confidencial/"
-     },
-     "lugar": "cinemateca-brasileira",
-     "sala": {
-      "o": 0,
-      "v": "Sala Grande Otelo"
-     }
-    },
-    {
-     "inicio": {
-      "o": 1,
-      "v": "2026-12-19T14:30"
-     },
-     "link": {
-      "o": 1,
-      "v": "https://cinemateca.org.br/exibicao/sessao-dupla-esta-rua-tao-augusta-e-lilian-m-confissoes-amorosas-relatorio-confidencial-2/"
-     },
-     "lugar": "cinemateca-brasileira",
-     "sala": {
-      "o": 1,
-      "v": "Sala Grande Otelo"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "SESSÃO DUPLA | ESTA RUA TÃO AUGUSTA e LILIAN M: CONFISSÕES AMOROSAS (RELATÓRIO CONFIDENCIAL)"
-   }
-  },
-  {
-   "area": {
-    "o": 0,
-    "v": "cinema"
-   },
-   "categoria": {
-    "o": 0,
-    "v": "Sessão"
-   },
-   "id": "cinemateca-sessao-dupla-sangue-corsario-e-alma-corsaria",
-   "link_fonte": {
-    "o": 0,
-    "v": "https://cinemateca.org.br/exibicao/sessao-dupla-sangue-corsario-e-alma-corsaria/"
-   },
-   "origens": [
-    {
-     "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67507",
-     "coletado_em": "2026-12-11T20:41:32-03:00",
-     "fonte": "cinemateca",
-     "url": "https://cinemateca.org.br/exibicao/sessao-dupla-sangue-corsario-e-alma-corsaria/"
-    },
-    {
-     "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67579",
-     "coletado_em": "2026-12-11T20:41:32-03:00",
-     "fonte": "cinemateca",
-     "url": "https://cinemateca.org.br/exibicao/sessao-dupla-sangue-corsario-e-alma-corsaria-2/"
-    }
-   ],
-   "sessoes": [
-    {
-     "inicio": {
-      "o": 0,
-      "v": "2026-12-11T17:00"
-     },
-     "link": {
-      "o": 0,
-      "v": "https://cinemateca.org.br/exibicao/sessao-dupla-sangue-corsario-e-alma-corsaria/"
-     },
-     "lugar": "cinemateca-brasileira",
-     "sala": {
-      "o": 0,
-      "v": "Sala Grande Otelo"
-     }
-    },
-    {
-     "inicio": {
-      "o": 1,
-      "v": "2026-12-19T17:00"
-     },
-     "link": {
-      "o": 1,
-      "v": "https://cinemateca.org.br/exibicao/sessao-dupla-sangue-corsario-e-alma-corsaria-2/"
-     },
-     "lugar": "cinemateca-brasileira",
-     "sala": {
-      "o": 1,
-      "v": "Sala Grande Otelo"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "SESSÃO DUPLA | SANGUE CORSÁRIO e ALMA CORSÁRIA"
-   }
-  },
-  {
-   "area": {
-    "o": 0,
-    "v": "cinema"
-   },
-   "categoria": {
-    "o": 0,
-    "v": "Sessão"
-   },
-   "id": "cinemateca-sessao-dupla-olhar-e-sensacao-e-filme-demencia",
-   "link_fonte": {
-    "o": 0,
-    "v": "https://cinemateca.org.br/exibicao/sessao-dupla-olhar-e-sensacao-e-filme-demencia/"
-   },
-   "origens": [
-    {
-     "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67509",
-     "coletado_em": "2026-12-11T20:41:32-03:00",
-     "fonte": "cinemateca",
-     "url": "https://cinemateca.org.br/exibicao/sessao-dupla-olhar-e-sensacao-e-filme-demencia/"
-    },
-    {
-     "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67581",
-     "coletado_em": "2026-12-11T20:41:32-03:00",
-     "fonte": "cinemateca",
-     "url": "https://cinemateca.org.br/exibicao/sessao-dupla-olhar-e-sensacao-e-filme-demencia-2/"
-    }
-   ],
-   "sessoes": [
-    {
-     "inicio": {
-      "o": 0,
-      "v": "2026-12-11T19:30"
-     },
-     "link": {
-      "o": 0,
-      "v": "https://cinemateca.org.br/exibicao/sessao-dupla-olhar-e-sensacao-e-filme-demencia/"
-     },
-     "lugar": "cinemateca-brasileira",
-     "sala": {
-      "o": 0,
-      "v": "Sala Grande Otelo"
-     }
-    },
-    {
-     "inicio": {
-      "o": 1,
-      "v": "2026-12-19T19:30"
-     },
-     "link": {
-      "o": 1,
-      "v": "https://cinemateca.org.br/exibicao/sessao-dupla-olhar-e-sensacao-e-filme-demencia-2/"
-     },
-     "lugar": "cinemateca-brasileira",
-     "sala": {
-      "o": 1,
-      "v": "Sala Grande Otelo"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "SESSÃO DUPLA | OLHAR E SENSAÇÃO e FILME DEMÊNCIA"
-   }
-  },
-  {
-   "area": {
-    "o": 0,
-    "v": "cinema"
-   },
-   "categoria": {
-    "o": 0,
-    "v": "Sessão"
-   },
-   "id": "cinemateca-garotas-do-abc",
-   "link_fonte": {
-    "o": 0,
-    "v": "https://cinemateca.org.br/exibicao/garotas-do-abc-2/"
-   },
-   "origens": [
-    {
-     "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67511",
-     "coletado_em": "2026-12-11T20:41:32-03:00",
-     "fonte": "cinemateca",
-     "url": "https://cinemateca.org.br/exibicao/garotas-do-abc-2/"
-    }
-   ],
-   "sessoes": [
-    {
-     "inicio": {
-      "o": 0,
-      "v": "2026-12-12T14:30"
-     },
-     "link": {
-      "o": 0,
-      "v": "https://cinemateca.org.br/exibicao/garotas-do-abc-2/"
-     },
-     "lugar": "cinemateca-brasileira",
-     "sala": {
-      "o": 0,
-      "v": "Sala Grande Otelo"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "GAROTAS DO ABC"
-   }
-  },
-  {
-   "area": {
-    "o": 0,
-    "v": "cinema"
-   },
-   "categoria": {
-    "o": 0,
-    "v": "Sessão"
-   },
-   "id": "cinemateca-sessao-dupla-equilibrio-e-graca-e-bens-confiscados",
-   "link_fonte": {
-    "o": 0,
-    "v": "https://cinemateca.org.br/exibicao/sessao-dupla-equilibrio-e-graca-e-bens-confiscados/"
-   },
-   "origens": [
-    {
-     "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67513",
-     "coletado_em": "2026-12-11T20:41:32-03:00",
-     "fonte": "cinemateca",
-     "url": "https://cinemateca.org.br/exibicao/sessao-dupla-equilibrio-e-graca-e-bens-confiscados/"
-    },
-    {
-     "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67583",
-     "coletado_em": "2026-12-11T20:41:32-03:00",
-     "fonte": "cinemateca",
-     "url": "https://cinemateca.org.br/exibicao/sessao-dupla-equilibrio-e-graca-e-bens-confiscados-2/"
-    }
-   ],
-   "sessoes": [
-    {
-     "inicio": {
-      "o": 0,
-      "v": "2026-12-12T17:00"
-     },
-     "link": {
-      "o": 0,
-      "v": "https://cinemateca.org.br/exibicao/sessao-dupla-equilibrio-e-graca-e-bens-confiscados/"
-     },
-     "lugar": "cinemateca-brasileira",
-     "sala": {
-      "o": 0,
-      "v": "Sala Grande Otelo"
-     }
-    },
-    {
-     "inicio": {
-      "o": 1,
-      "v": "2026-12-20T14:30"
-     },
-     "link": {
-      "o": 1,
-      "v": "https://cinemateca.org.br/exibicao/sessao-dupla-equilibrio-e-graca-e-bens-confiscados-2/"
-     },
-     "lugar": "cinemateca-brasileira",
-     "sala": {
-      "o": 1,
-      "v": "Sala Grande Otelo"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "SESSÃO DUPLA | EQUILÍBRIO E GRAÇA e BENS CONFISCADOS"
-   }
-  },
-  {
-   "area": {
-    "o": 0,
-    "v": "cinema"
-   },
-   "categoria": {
-    "o": 0,
-    "v": "Evento"
-   },
-   "id": "cinemateca-sesc-santos-revisao-critica-do-cinema-brasileiro-canal-100-processos-de-restauro",
-   "imagem": {
-    "credito": "Divulgação / Cinemateca Brasileira",
-    "o": 0,
-    "v": "https://cinemateca.org.br/wp-content/uploads/2024/11/cbs_bnn_projeto_canal_100-768x432.png"
-   },
-   "link_fonte": {
-    "o": 0,
-    "v": "https://cinemateca.org.br/exibicao/revisao-critica-do-cinema-brasileiro-canal-100-processos-de-restauro-na-cinemateca-brasileira/"
-   },
-   "origens": [
-    {
-     "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67369",
-     "coletado_em": "2026-12-11T20:41:32-03:00",
-     "fonte": "cinemateca",
-     "url": "https://cinemateca.org.br/exibicao/revisao-critica-do-cinema-brasileiro-canal-100-processos-de-restauro-na-cinemateca-brasileira/"
-    }
-   ],
-   "sessoes": [
-    {
-     "inicio": {
-      "o": 0,
-      "v": "2026-12-12T19:00"
-     },
-     "link": {
-      "o": 0,
-      "v": "https://cinemateca.org.br/exibicao/revisao-critica-do-cinema-brasileiro-canal-100-processos-de-restauro-na-cinemateca-brasileira/"
-     },
-     "lugar": "cinemateca-brasileira",
-     "sala": {
-      "o": 0,
-      "v": "Sesc Santos"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "SESC SANTOS | REVISÃO CRÍTICA DO CINEMA BRASILEIRO | CANAL 100 – PROCESSOS DE RESTAURO NA CINEMATECA BRASILEIRA"
-   }
-  },
-  {
-   "area": {
-    "o": 0,
-    "v": "cinema"
-   },
-   "categoria": {
-    "o": 0,
-    "v": "Sessão"
-   },
-   "id": "cinemateca-sessao-dupla-equilibrio-e-graca-e-falsa-loura",
-   "link_fonte": {
-    "o": 0,
-    "v": "https://cinemateca.org.br/exibicao/sessao-dupla-equilibrio-e-graca-e-falsa-loura/"
-   },
-   "origens": [
-    {
-     "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67515",
-     "coletado_em": "2026-12-11T20:41:32-03:00",
-     "fonte": "cinemateca",
-     "url": "https://cinemateca.org.br/exibicao/sessao-dupla-equilibrio-e-graca-e-falsa-loura/"
-    }
-   ],
-   "sessoes": [
-    {
-     "inicio": {
-      "o": 0,
-      "v": "2026-12-12T19:30"
-     },
-     "link": {
-      "o": 0,
-      "v": "https://cinemateca.org.br/exibicao/sessao-dupla-equilibrio-e-graca-e-falsa-loura/"
-     },
-     "lugar": "cinemateca-brasileira",
-     "sala": {
-      "o": 0,
-      "v": "Sala Grande Otelo"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "SESSÃO DUPLA | EQUILÍBRIO E GRAÇA e FALSA LOURA"
-   }
-  },
   {
    "area": {
     "o": 0,
@@ -417,7 +19,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67517",
-     "coletado_em": "2026-12-11T20:41:32-03:00",
+     "coletado_em": "2026-12-13T18:52:10-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/o-imperio-do-desejo/"
     }
@@ -466,7 +68,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67952",
-     "coletado_em": "2026-12-11T20:41:32-03:00",
+     "coletado_em": "2026-12-13T18:52:10-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/amor-palavra-prostituta/"
     }
@@ -510,7 +112,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67519",
-     "coletado_em": "2026-12-11T20:41:32-03:00",
+     "coletado_em": "2026-12-13T18:52:10-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/o-paraiso-proibido/"
     }
@@ -559,7 +161,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67371",
-     "coletado_em": "2026-12-11T20:41:32-03:00",
+     "coletado_em": "2026-12-13T18:52:10-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/a-paixao-de-joana-darc/"
     }
@@ -608,7 +210,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67954",
-     "coletado_em": "2026-12-11T20:41:32-03:00",
+     "coletado_em": "2026-12-13T18:52:10-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/sede-de-amar-capuzes-negros/"
     }
@@ -652,7 +254,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67573",
-     "coletado_em": "2026-12-11T20:41:32-03:00",
+     "coletado_em": "2026-12-13T18:52:10-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/sessao-dupla-esta-rua-tao-augusta-e-audacia/"
     }
@@ -696,7 +298,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67575",
-     "coletado_em": "2026-12-11T20:41:32-03:00",
+     "coletado_em": "2026-12-13T18:52:10-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/as-libertinas/"
     }
@@ -732,6 +334,182 @@
     "o": 0,
     "v": "Sessão"
    },
+   "id": "cinemateca-sessao-dupla-esta-rua-tao-augusta-e-lilian-m-confissoes-amorosas-relatorio-confi",
+   "link_fonte": {
+    "o": 0,
+    "v": "https://cinemateca.org.br/exibicao/sessao-dupla-esta-rua-tao-augusta-e-lilian-m-confissoes-amorosas-relatorio-confidencial-2/"
+   },
+   "origens": [
+    {
+     "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67577",
+     "coletado_em": "2026-12-13T18:52:10-03:00",
+     "fonte": "cinemateca",
+     "url": "https://cinemateca.org.br/exibicao/sessao-dupla-esta-rua-tao-augusta-e-lilian-m-confissoes-amorosas-relatorio-confidencial-2/"
+    }
+   ],
+   "sessoes": [
+    {
+     "inicio": {
+      "o": 0,
+      "v": "2026-12-19T14:30"
+     },
+     "link": {
+      "o": 0,
+      "v": "https://cinemateca.org.br/exibicao/sessao-dupla-esta-rua-tao-augusta-e-lilian-m-confissoes-amorosas-relatorio-confidencial-2/"
+     },
+     "lugar": "cinemateca-brasileira",
+     "sala": {
+      "o": 0,
+      "v": "Sala Grande Otelo"
+     }
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "SESSÃO DUPLA | ESTA RUA TÃO AUGUSTA e LILIAN M: CONFISSÕES AMOROSAS (RELATÓRIO CONFIDENCIAL)"
+   }
+  },
+  {
+   "area": {
+    "o": 0,
+    "v": "cinema"
+   },
+   "categoria": {
+    "o": 0,
+    "v": "Sessão"
+   },
+   "id": "cinemateca-sessao-dupla-sangue-corsario-e-alma-corsaria",
+   "link_fonte": {
+    "o": 0,
+    "v": "https://cinemateca.org.br/exibicao/sessao-dupla-sangue-corsario-e-alma-corsaria-2/"
+   },
+   "origens": [
+    {
+     "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67579",
+     "coletado_em": "2026-12-13T18:52:10-03:00",
+     "fonte": "cinemateca",
+     "url": "https://cinemateca.org.br/exibicao/sessao-dupla-sangue-corsario-e-alma-corsaria-2/"
+    }
+   ],
+   "sessoes": [
+    {
+     "inicio": {
+      "o": 0,
+      "v": "2026-12-19T17:00"
+     },
+     "link": {
+      "o": 0,
+      "v": "https://cinemateca.org.br/exibicao/sessao-dupla-sangue-corsario-e-alma-corsaria-2/"
+     },
+     "lugar": "cinemateca-brasileira",
+     "sala": {
+      "o": 0,
+      "v": "Sala Grande Otelo"
+     }
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "SESSÃO DUPLA | SANGUE CORSÁRIO e ALMA CORSÁRIA"
+   }
+  },
+  {
+   "area": {
+    "o": 0,
+    "v": "cinema"
+   },
+   "categoria": {
+    "o": 0,
+    "v": "Sessão"
+   },
+   "id": "cinemateca-sessao-dupla-olhar-e-sensacao-e-filme-demencia",
+   "link_fonte": {
+    "o": 0,
+    "v": "https://cinemateca.org.br/exibicao/sessao-dupla-olhar-e-sensacao-e-filme-demencia-2/"
+   },
+   "origens": [
+    {
+     "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67581",
+     "coletado_em": "2026-12-13T18:52:10-03:00",
+     "fonte": "cinemateca",
+     "url": "https://cinemateca.org.br/exibicao/sessao-dupla-olhar-e-sensacao-e-filme-demencia-2/"
+    }
+   ],
+   "sessoes": [
+    {
+     "inicio": {
+      "o": 0,
+      "v": "2026-12-19T19:30"
+     },
+     "link": {
+      "o": 0,
+      "v": "https://cinemateca.org.br/exibicao/sessao-dupla-olhar-e-sensacao-e-filme-demencia-2/"
+     },
+     "lugar": "cinemateca-brasileira",
+     "sala": {
+      "o": 0,
+      "v": "Sala Grande Otelo"
+     }
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "SESSAO DUPLA | OLHAR E SENSAÇÃO e FILME DEMÊNCIA"
+   }
+  },
+  {
+   "area": {
+    "o": 0,
+    "v": "cinema"
+   },
+   "categoria": {
+    "o": 0,
+    "v": "Sessão"
+   },
+   "id": "cinemateca-sessao-dupla-equilibrio-e-graca-e-bens-confiscados",
+   "link_fonte": {
+    "o": 0,
+    "v": "https://cinemateca.org.br/exibicao/sessao-dupla-equilibrio-e-graca-e-bens-confiscados-2/"
+   },
+   "origens": [
+    {
+     "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67583",
+     "coletado_em": "2026-12-13T18:52:10-03:00",
+     "fonte": "cinemateca",
+     "url": "https://cinemateca.org.br/exibicao/sessao-dupla-equilibrio-e-graca-e-bens-confiscados-2/"
+    }
+   ],
+   "sessoes": [
+    {
+     "inicio": {
+      "o": 0,
+      "v": "2026-12-20T14:30"
+     },
+     "link": {
+      "o": 0,
+      "v": "https://cinemateca.org.br/exibicao/sessao-dupla-equilibrio-e-graca-e-bens-confiscados-2/"
+     },
+     "lugar": "cinemateca-brasileira",
+     "sala": {
+      "o": 0,
+      "v": "Sala Grande Otelo"
+     }
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "SESSÃO DUPLA | EQUILÍBRIO E GRAÇA e BENS CONFISCADOS"
+   }
+  },
+  {
+   "area": {
+    "o": 0,
+    "v": "cinema"
+   },
+   "categoria": {
+    "o": 0,
+    "v": "Sessão"
+   },
    "id": "cinemateca-dois-corregos-verdades-submersas-no-tempo",
    "link_fonte": {
     "o": 0,
@@ -740,7 +518,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67585",
-     "coletado_em": "2026-12-11T20:41:32-03:00",
+     "coletado_em": "2026-12-13T18:52:10-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/dois-corregos-verdades-submersas-no-tempo/"
     }
@@ -781,7 +559,7 @@
    },
    "origens": [
     {
-     "coletado_em": "2026-12-11T20:41:32-03:00",
+     "coletado_em": "2026-12-13T18:52:10-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br"
     }
@@ -792,7 +570,7 @@
    }
   }
  ],
- "nota": "19 sessões nos próximos 45 dias",
- "ok": false,
- "rodou_em": "2026-12-12T19:23:23-03:00"
+ "nota": "12 sessões nos próximos 45 dias",
+ "ok": true,
+ "rodou_em": "2026-12-13T18:52:10-03:00"
 }

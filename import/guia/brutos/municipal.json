@@ -1,6 +1,5 @@
 {
- "coletado_em": "2026-12-11T20:41:48-03:00",
- "erro": "Expecting value: line 1 column 1 (char 0)",
+ "coletado_em": "2026-12-13T18:53:44-03:00",
  "fonte": "municipal",
  "itens": [
   {
@@ -152,53 +151,6 @@
     "o": 0,
     "v": "Música"
    },
-   "id": "municipal-28004",
-   "imagem": {
-    "credito": "Divulgação / Theatro Municipal",
-    "o": 0,
-    "v": "https://theatromunicipal.org.br/wp-content/uploads/2026/12/larissapaz-2-4-scaled.jpg"
-   },
-   "link_fonte": {
-    "o": 0,
-    "v": "https://theatromunicipal.org.br/eventos/quarteto-na-biblioteca-brasiliana/"
-   },
-   "origens": [
-    {
-     "coletado_em": "2026-12-08T15:42:08-03:00",
-     "fonte": "municipal",
-     "url": "https://theatromunicipal.org.br/eventos/quarteto-na-biblioteca-brasiliana/"
-    }
-   ],
-   "sessoes": [
-    {
-     "classificacao": {
-      "o": 0,
-      "v": "Livre para todos os públicos"
-     },
-     "duracao_min": {
-      "o": 0,
-      "v": 60
-     },
-     "inicio": {
-      "o": 0,
-      "v": "2026-12-11T12:00"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "Quarteto na Biblioteca Brasiliana"
-   }
-  },
-  {
-   "area": {
-    "o": 0,
-    "v": "musica"
-   },
-   "categoria": {
-    "o": 0,
-    "v": "Música"
-   },
    "id": "municipal-21966",
    "imagem": {
     "credito": "Divulgação / Theatro Municipal",
@@ -269,63 +221,6 @@
     }
    ],
    "sessoes": [
-    {
-     "classificacao": {
-      "o": 0,
-      "v": "Acima de 10 anos"
-     },
-     "duracao_min": {
-      "o": 0,
-      "v": 150
-     },
-     "ingresso": {
-      "o": 0,
-      "v": "https://theatromunicipalsp.byinti.com/#/ticket/futureEvent/tarsila-a-brasileira"
-     },
-     "inicio": {
-      "o": 0,
-      "v": "2026-12-11T20:00"
-     },
-     "lugar": "theatro-municipal"
-    },
-    {
-     "classificacao": {
-      "o": 0,
-      "v": "Acima de 10 anos"
-     },
-     "duracao_min": {
-      "o": 0,
-      "v": 150
-     },
-     "ingresso": {
-      "o": 0,
-      "v": "https://theatromunicipalsp.byinti.com/#/ticket/futureEvent/tarsila-a-brasileira"
-     },
-     "inicio": {
-      "o": 0,
-      "v": "2026-12-12T15:00"
-     },
-     "lugar": "theatro-municipal"
-    },
-    {
-     "classificacao": {
-      "o": 0,
-      "v": "Acima de 10 anos"
-     },
-     "duracao_min": {
-      "o": 0,
-      "v": 150
-     },
-     "ingresso": {
-      "o": 0,
-      "v": "https://theatromunicipalsp.byinti.com/#/ticket/futureEvent/tarsila-a-brasileira"
-     },
-     "inicio": {
-      "o": 0,
-      "v": "2026-12-12T20:00"
-     },
-     "lugar": "theatro-municipal"
-    },
     {
      "classificacao": {
       "o": 0,
@@ -528,6 +423,6 @@
   }
  ],
  "nota": "67 páginas de evento conferidas",
- "ok": false,
- "rodou_em": "2026-12-12T19:28:02-03:00"
+ "ok": true,
+ "rodou_em": "2026-12-13T18:53:44-03:00"
 }
