@@ -1,144 +1,7 @@
 {
- "coletado_em": "2026-12-13T18:52:10-03:00",
+ "coletado_em": "2026-12-14T23:00:39-03:00",
  "fonte": "cinemateca",
  "itens": [
-  {
-   "area": {
-    "o": 0,
-    "v": "cinema"
-   },
-   "categoria": {
-    "o": 0,
-    "v": "Sessão"
-   },
-   "id": "cinemateca-o-imperio-do-desejo",
-   "link_fonte": {
-    "o": 0,
-    "v": "https://cinemateca.org.br/exibicao/o-imperio-do-desejo/"
-   },
-   "origens": [
-    {
-     "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67517",
-     "coletado_em": "2026-12-13T18:52:10-03:00",
-     "fonte": "cinemateca",
-     "url": "https://cinemateca.org.br/exibicao/o-imperio-do-desejo/"
-    }
-   ],
-   "sessoes": [
-    {
-     "inicio": {
-      "o": 0,
-      "v": "2026-12-13T14:30"
-     },
-     "link": {
-      "o": 0,
-      "v": "https://cinemateca.org.br/exibicao/o-imperio-do-desejo/"
-     },
-     "lugar": "cinemateca-brasileira",
-     "sala": {
-      "o": 0,
-      "v": "Sala Grande Otelo"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "O IMPÉRIO DO DESEJO"
-   }
-  },
-  {
-   "area": {
-    "o": 0,
-    "v": "cinema"
-   },
-   "categoria": {
-    "o": 0,
-    "v": "Sessão"
-   },
-   "id": "cinemateca-amor-palavra-prostituta",
-   "imagem": {
-    "credito": "Divulgação / Cinemateca Brasileira",
-    "o": 0,
-    "v": "https://cinemateca.org.br/wp-content/uploads/2026/11/cbs_id_amor_palavra_prostituta-768x432.webp"
-   },
-   "link_fonte": {
-    "o": 0,
-    "v": "https://cinemateca.org.br/exibicao/amor-palavra-prostituta/"
-   },
-   "origens": [
-    {
-     "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67952",
-     "coletado_em": "2026-12-13T18:52:10-03:00",
-     "fonte": "cinemateca",
-     "url": "https://cinemateca.org.br/exibicao/amor-palavra-prostituta/"
-    }
-   ],
-   "sessoes": [
-    {
-     "inicio": {
-      "o": 0,
-      "v": "2026-12-13T17:00"
-     },
-     "link": {
-      "o": 0,
-      "v": "https://cinemateca.org.br/exibicao/amor-palavra-prostituta/"
-     },
-     "lugar": "cinemateca-brasileira",
-     "sala": {
-      "o": 0,
-      "v": "Sala Grande Otelo"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "AMOR, PALAVRA PROSTITUTA"
-   }
-  },
-  {
-   "area": {
-    "o": 0,
-    "v": "cinema"
-   },
-   "categoria": {
-    "o": 0,
-    "v": "Sessão"
-   },
-   "id": "cinemateca-o-paraiso-proibido",
-   "link_fonte": {
-    "o": 0,
-    "v": "https://cinemateca.org.br/exibicao/o-paraiso-proibido/"
-   },
-   "origens": [
-    {
-     "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67519",
-     "coletado_em": "2026-12-13T18:52:10-03:00",
-     "fonte": "cinemateca",
-     "url": "https://cinemateca.org.br/exibicao/o-paraiso-proibido/"
-    }
-   ],
-   "sessoes": [
-    {
-     "inicio": {
-      "o": 0,
-      "v": "2026-12-13T19:30"
-     },
-     "link": {
-      "o": 0,
-      "v": "https://cinemateca.org.br/exibicao/o-paraiso-proibido/"
-     },
-     "lugar": "cinemateca-brasileira",
-     "sala": {
-      "o": 0,
-      "v": "Sala Grande Otelo"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "O PARAÍSO PROIBIDO"
-   }
-  },
   {
    "area": {
     "o": 0,
@@ -161,7 +24,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67371",
-     "coletado_em": "2026-12-13T18:52:10-03:00",
+     "coletado_em": "2026-12-14T23:00:39-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/a-paixao-de-joana-darc/"
     }
@@ -210,7 +73,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67954",
-     "coletado_em": "2026-12-13T18:52:10-03:00",
+     "coletado_em": "2026-12-14T23:00:39-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/sede-de-amar-capuzes-negros/"
     }
@@ -254,7 +117,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67573",
-     "coletado_em": "2026-12-13T18:52:10-03:00",
+     "coletado_em": "2026-12-14T23:00:39-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/sessao-dupla-esta-rua-tao-augusta-e-audacia/"
     }
@@ -298,7 +161,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67575",
-     "coletado_em": "2026-12-13T18:52:10-03:00",
+     "coletado_em": "2026-12-14T23:00:39-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/as-libertinas/"
     }
@@ -342,7 +205,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67577",
-     "coletado_em": "2026-12-13T18:52:10-03:00",
+     "coletado_em": "2026-12-14T23:00:39-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/sessao-dupla-esta-rua-tao-augusta-e-lilian-m-confissoes-amorosas-relatorio-confidencial-2/"
     }
@@ -386,7 +249,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67579",
-     "coletado_em": "2026-12-13T18:52:10-03:00",
+     "coletado_em": "2026-12-14T23:00:39-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/sessao-dupla-sangue-corsario-e-alma-corsaria-2/"
     }
@@ -430,7 +293,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67581",
-     "coletado_em": "2026-12-13T18:52:10-03:00",
+     "coletado_em": "2026-12-14T23:00:39-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/sessao-dupla-olhar-e-sensacao-e-filme-demencia-2/"
     }
@@ -474,7 +337,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67583",
-     "coletado_em": "2026-12-13T18:52:10-03:00",
+     "coletado_em": "2026-12-14T23:00:39-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/sessao-dupla-equilibrio-e-graca-e-bens-confiscados-2/"
     }
@@ -518,7 +381,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67585",
-     "coletado_em": "2026-12-13T18:52:10-03:00",
+     "coletado_em": "2026-12-14T23:00:39-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/dois-corregos-verdades-submersas-no-tempo/"
     }
@@ -559,7 +422,7 @@
    },
    "origens": [
     {
-     "coletado_em": "2026-12-13T18:52:10-03:00",
+     "coletado_em": "2026-12-14T23:00:39-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br"
     }
@@ -570,7 +433,7 @@
    }
   }
  ],
- "nota": "12 sessões nos próximos 45 dias",
+ "nota": "9 sessões nos próximos 45 dias",
  "ok": true,
- "rodou_em": "2026-12-13T18:52:10-03:00"
+ "rodou_em": "2026-12-14T23:00:39-03:00"
 }

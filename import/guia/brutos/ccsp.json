@@ -1,7 +1,105 @@
 {
- "coletado_em": "2026-12-13T18:54:50-03:00",
+ "coletado_em": "2026-12-14T23:02:42-03:00",
  "fonte": "ccsp",
  "itens": [
+  {
+   "area": {
+    "o": 0,
+    "v": "musica"
+   },
+   "categoria": {
+    "o": 0,
+    "v": "Música"
+   },
+   "id": "ccsp-cortejo-dos-pernaltas",
+   "imagem": {
+    "credito": "Divulgação / Centro Cultural São Paulo",
+    "o": 0,
+    "v": "https://centrocultural.sp.gov.br/wp-content/uploads/2025/12/POST-cortejo-2-768x485.jpg"
+   },
+   "link_fonte": {
+    "o": 0,
+    "v": "https://centrocultural.sp.gov.br/cortejo-dos-pernaltas/"
+   },
+   "origens": [
+    {
+     "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
+     "coletado_em": "2026-12-14T23:01:59-03:00",
+     "fonte": "ccsp",
+     "url": "https://centrocultural.sp.gov.br/agenda/"
+    }
+   ],
+   "sessoes": [
+    {
+     "inicio": {
+      "o": 0,
+      "v": "2026-12-19T18:00"
+     },
+     "lugar": "centro-cultural-sao-paulo",
+     "sala": {
+      "o": 0,
+      "v": "Área de Convivência"
+     }
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "Cortejo dos Pernaltas"
+   },
+   "trecho": {
+    "o": 0,
+    "v": "Apresentação musical itinerante onde músicos em Perna de Pau tocam ritmos tradicionais brasileiros, entre eles Maracatu de Baque Virado, Afoxés, Samba de Roda, e…"
+   }
+  },
+  {
+   "area": {
+    "o": 0,
+    "v": "musica"
+   },
+   "categoria": {
+    "o": 0,
+    "v": "Música"
+   },
+   "id": "ccsp-folias-natalinas",
+   "imagem": {
+    "credito": "Divulgação / Centro Cultural São Paulo",
+    "o": 0,
+    "v": "https://centrocultural.sp.gov.br/wp-content/uploads/2026/12/POST-folias-natalinas-1-768x485.jpg"
+   },
+   "link_fonte": {
+    "o": 0,
+    "v": "https://centrocultural.sp.gov.br/folias-natalinas/"
+   },
+   "origens": [
+    {
+     "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
+     "coletado_em": "2026-12-14T23:01:59-03:00",
+     "fonte": "ccsp",
+     "url": "https://centrocultural.sp.gov.br/agenda/"
+    }
+   ],
+   "sessoes": [
+    {
+     "inicio": {
+      "o": 0,
+      "v": "2026-12-17T18:00"
+     },
+     "lugar": "centro-cultural-sao-paulo",
+     "sala": {
+      "o": 0,
+      "v": "Área de Convivência"
+     }
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "Folias Natalinas"
+   },
+   "trecho": {
+    "o": 0,
+    "v": "O artista Inimar dos Reis apresenta musical do ciclo natalino com espetáculo interativo Folias Natalinas que contempla as ricas manifestações deste ciclo, que se destacam nas Folias de Reis,"
+   }
+  },
   {
    "area": {
     "o": 0,
@@ -15,7 +113,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-13T18:54:07-03:00",
+     "coletado_em": "2026-12-14T23:01:59-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -60,7 +158,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-13T18:54:07-03:00",
+     "coletado_em": "2026-12-14T23:01:59-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -105,7 +203,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-13T18:54:07-03:00",
+     "coletado_em": "2026-12-14T23:01:59-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -150,7 +248,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-13T18:54:07-03:00",
+     "coletado_em": "2026-12-14T23:01:59-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -195,7 +293,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-13T18:54:07-03:00",
+     "coletado_em": "2026-12-14T23:01:59-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -234,153 +332,6 @@
    },
    "categoria": {
     "o": 0,
-    "v": "Dia nacional do forró no ccsp, Forró CCSP, Música"
-   },
-   "id": "ccsp-show-anastacia",
-   "imagem": {
-    "credito": "Divulgação / Centro Cultural São Paulo",
-    "o": 0,
-    "v": "https://centrocultural.sp.gov.br/wp-content/uploads/2025/12/POST-anastacia1-768x485.jpg"
-   },
-   "link_fonte": {
-    "o": 0,
-    "v": "https://centrocultural.sp.gov.br/show-anastacia/"
-   },
-   "origens": [
-    {
-     "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-13T18:54:07-03:00",
-     "fonte": "ccsp",
-     "url": "https://centrocultural.sp.gov.br/agenda/"
-    }
-   ],
-   "sessoes": [
-    {
-     "inicio": {
-      "o": 0,
-      "v": "2026-12-13T19:00"
-     },
-     "lugar": "centro-cultural-sao-paulo",
-     "sala": {
-      "o": 0,
-      "v": "Sala Adoniran Barbosa"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "Show – Anastácia"
-   },
-   "trecho": {
-    "o": 0,
-    "v": "Com mais de seis décadas de carreira, Anastácia apresenta um espetáculo dedicado à tradição do forró e à música nordestina."
-   }
-  },
-  {
-   "area": {
-    "o": 0,
-    "v": "musica"
-   },
-   "categoria": {
-    "o": 0,
-    "v": "Dia nacional do forró no ccsp, Forró CCSP, Música"
-   },
-   "id": "ccsp-trio-da-lua",
-   "imagem": {
-    "credito": "Divulgação / Centro Cultural São Paulo",
-    "o": 0,
-    "v": "https://centrocultural.sp.gov.br/wp-content/uploads/2025/12/POST-trio-lua-2-768x485.jpg"
-   },
-   "link_fonte": {
-    "o": 0,
-    "v": "https://centrocultural.sp.gov.br/trio-da-lua/"
-   },
-   "origens": [
-    {
-     "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-13T18:54:07-03:00",
-     "fonte": "ccsp",
-     "url": "https://centrocultural.sp.gov.br/agenda/"
-    }
-   ],
-   "sessoes": [
-    {
-     "inicio": {
-      "o": 0,
-      "v": "2026-12-13T15:00"
-     },
-     "lugar": "centro-cultural-sao-paulo",
-     "sala": {
-      "o": 0,
-      "v": "Anexo Adoniran"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "Trio da lua"
-   },
-   "trecho": {
-    "o": 0,
-    "v": "Prepare-se para uma incrível celebração da cultura popular nordestina com o Trio da Lua! O espetáculo traz ritmos autênticos como baião, xote, forró, arrasta-pé, xaxado, coco e cortejo, acompanhado da atuação brincante…"
-   }
-  },
-  {
-   "area": {
-    "o": 0,
-    "v": "musica"
-   },
-   "categoria": {
-    "o": 0,
-    "v": "Dia nacional do forró no ccsp, Forró CCSP, Música"
-   },
-   "id": "ccsp-trio-juazeiro-55-anos-de-forro",
-   "imagem": {
-    "credito": "Divulgação / Centro Cultural São Paulo",
-    "o": 0,
-    "v": "https://centrocultural.sp.gov.br/wp-content/uploads/2026/12/POST-trio-juazeiro3-768x485.jpg"
-   },
-   "link_fonte": {
-    "o": 0,
-    "v": "https://centrocultural.sp.gov.br/trio-juazeiro-55-anos-de-forro/"
-   },
-   "origens": [
-    {
-     "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-13T18:54:07-03:00",
-     "fonte": "ccsp",
-     "url": "https://centrocultural.sp.gov.br/agenda/"
-    }
-   ],
-   "sessoes": [
-    {
-     "inicio": {
-      "o": 0,
-      "v": "2026-12-13T17:30"
-     },
-     "lugar": "centro-cultural-sao-paulo",
-     "sala": {
-      "o": 0,
-      "v": "Anexo Adoniran"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "Trio Juazeiro – 55 anos de Forró"
-   },
-   "trecho": {
-    "o": 0,
-    "v": "Com mais de seis décadas de trajetória, o Trio Juazeiro celebra a história e a tradição do forró em um espetáculo que reúne clássicos e composições autorais marcantes de seu repertório, como “Tem Quem Reze por Mim”,…"
-   }
-  },
-  {
-   "area": {
-    "o": 0,
-    "v": "musica"
-   },
-   "categoria": {
-    "o": 0,
     "v": "Música"
    },
    "id": "ccsp-historia-do-ska-ritmo-resistencia-e-cultura",
@@ -396,7 +347,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-13T18:54:07-03:00",
+     "coletado_em": "2026-12-14T23:01:59-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -445,32 +396,12 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-13T18:54:07-03:00",
+     "coletado_em": "2026-12-14T23:01:59-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
    ],
    "sessoes": [
-    {
-     "ate": {
-      "o": 0,
-      "v": "2026-12-13"
-     },
-     "estreia": {
-      "o": 0,
-      "v": "2026-12-08"
-     },
-     "lugar": "centro-cultural-sao-paulo",
-     "quando": {
-      "o": 0,
-      "obs": "recorrência \"diário\" como o site registra",
-      "v": "Todos os dias, de 08/12/2026 a 13/12/2026"
-     },
-     "sala": {
-      "o": 0,
-      "v": "Sala Paulo Emílio"
-     }
-    },
     {
      "ate": {
       "o": 0,
@@ -504,55 +435,6 @@
   {
    "area": {
     "o": 0,
-    "v": "literatura"
-   },
-   "categoria": {
-    "o": 0,
-    "v": "Bibliotecas, Literatura"
-   },
-   "id": "ccsp-lancamento-do-livro-a-insolita-face-da-terra-celso-de-alencar",
-   "imagem": {
-    "credito": "Divulgação / Centro Cultural São Paulo",
-    "o": 0,
-    "v": "https://centrocultural.sp.gov.br/wp-content/uploads/2026/12/POST-INSOLITA-3-768x485.jpg"
-   },
-   "link_fonte": {
-    "o": 0,
-    "v": "https://centrocultural.sp.gov.br/lancamento-do-livro-a-insolita-face-da-terra-celso-de-alencar/"
-   },
-   "origens": [
-    {
-     "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-13T18:54:07-03:00",
-     "fonte": "ccsp",
-     "url": "https://centrocultural.sp.gov.br/agenda/"
-    }
-   ],
-   "sessoes": [
-    {
-     "inicio": {
-      "o": 0,
-      "v": "2026-12-13T17:00"
-     },
-     "lugar": "centro-cultural-sao-paulo",
-     "sala": {
-      "o": 0,
-      "v": "Praça das Bibliotecas"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "Lançamento do Livro – A Insólita Face da Terra – Celso de Alencar"
-   },
-   "trecho": {
-    "o": 0,
-    "v": "O poeta Celso de Alencar lança seu novo livro, A Insólita Face da Terra, com capa do artista plástico Valdir Rocha, Prefácio da professora, ensaísta, tradutora, Aurora Bernardini, Orelha da poeta, tradutora, Leila…"
-   }
-  },
-  {
-   "area": {
-    "o": 0,
     "v": "danca"
    },
    "categoria": {
@@ -572,7 +454,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-13T18:54:07-03:00",
+     "coletado_em": "2026-12-14T23:01:59-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -615,55 +497,6 @@
    },
    "categoria": {
     "o": 0,
-    "v": "Dia nacional do forró no ccsp, Forró CCSP, Música"
-   },
-   "id": "ccsp-daniel-gonzaga-forro-de-gonzaga",
-   "imagem": {
-    "credito": "Divulgação / Centro Cultural São Paulo",
-    "o": 0,
-    "v": "https://centrocultural.sp.gov.br/wp-content/uploads/2026/12/POST-Daniel-Gonzaga-2-768x485.jpg"
-   },
-   "link_fonte": {
-    "o": 0,
-    "v": "https://centrocultural.sp.gov.br/daniel-gonzaga-forro-de-gonzaga/"
-   },
-   "origens": [
-    {
-     "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-13T18:54:07-03:00",
-     "fonte": "ccsp",
-     "url": "https://centrocultural.sp.gov.br/agenda/"
-    }
-   ],
-   "sessoes": [
-    {
-     "inicio": {
-      "o": 0,
-      "v": "2026-12-13T16:00"
-     },
-     "lugar": "centro-cultural-sao-paulo",
-     "sala": {
-      "o": 0,
-      "v": "Sala Adoniran Barbosa"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "Daniel Gonzaga – Forró de Gonzaga"
-   },
-   "trecho": {
-    "o": 0,
-    "v": "Daniel Gonzaga celebra o Patrimônio Imaterial brasileiro no espetáculo Forró de Gonzaga. Unindo ancestralidade e MPB contemporânea, o show revisita clássicos de Luiz Gonzaga a Marinês, além de temas do novo álbum…"
-   }
-  },
-  {
-   "area": {
-    "o": 0,
-    "v": "musica"
-   },
-   "categoria": {
-    "o": 0,
     "v": "Música, Yoga"
    },
    "id": "ccsp-yoga-com-sitar",
@@ -679,7 +512,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-13T18:54:07-03:00",
+     "coletado_em": "2026-12-14T23:01:59-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -757,7 +590,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-13T18:54:07-03:00",
+     "coletado_em": "2026-12-14T23:01:59-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -806,7 +639,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-13T18:54:07-03:00",
+     "coletado_em": "2026-12-14T23:01:59-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -864,7 +697,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-13T18:54:07-03:00",
+     "coletado_em": "2026-12-14T23:01:59-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -913,7 +746,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-13T18:54:07-03:00",
+     "coletado_em": "2026-12-14T23:01:59-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -971,7 +804,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-13T18:54:07-03:00",
+     "coletado_em": "2026-12-14T23:01:59-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1020,7 +853,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-13T18:54:07-03:00",
+     "coletado_em": "2026-12-14T23:01:59-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1065,7 +898,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-13T18:54:07-03:00",
+     "coletado_em": "2026-12-14T23:01:59-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1123,7 +956,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-13T18:54:07-03:00",
+     "coletado_em": "2026-12-14T23:01:59-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1172,7 +1005,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-13T18:54:07-03:00",
+     "coletado_em": "2026-12-14T23:01:59-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1202,172 +1035,6 @@
   {
    "area": {
     "o": 0,
-    "v": "danca"
-   },
-   "id": "ccsp-sentidos-urbanos-danca-sem-fronteiras-13",
-   "link_fonte": {
-    "o": 0,
-    "v": "https://centrocultural.sp.gov.br/agenda/"
-   },
-   "origens": [
-    {
-     "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-13T18:54:07-03:00",
-     "fonte": "ccsp",
-     "url": "https://centrocultural.sp.gov.br/agenda/"
-    }
-   ],
-   "sessoes": [
-    {
-     "inicio": {
-      "o": 0,
-      "v": "2026-12-13T19:00"
-     },
-     "lugar": "centro-cultural-sao-paulo",
-     "sala": {
-      "o": 0,
-      "v": "Praça das Bibliotecas"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "Sentidos Urbanos – Dança sem Fronteiras 13"
-   }
-  },
-  {
-   "area": {
-    "o": 0,
-    "v": "musica"
-   },
-   "categoria": {
-    "o": 0,
-    "v": "Música"
-   },
-   "id": "ccsp-projeto-entre-tons",
-   "imagem": {
-    "credito": "Divulgação / Centro Cultural São Paulo",
-    "o": 0,
-    "v": "https://centrocultural.sp.gov.br/wp-content/uploads/2026/11/POST-Sexteto-Aurum2-768x485.jpg"
-   },
-   "link_fonte": {
-    "o": 0,
-    "v": "https://centrocultural.sp.gov.br/projeto-entre-tons-5/"
-   },
-   "origens": [
-    {
-     "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-13T18:54:07-03:00",
-     "fonte": "ccsp",
-     "url": "https://centrocultural.sp.gov.br/agenda/"
-    }
-   ],
-   "sessoes": [
-    {
-     "inicio": {
-      "o": 0,
-      "v": "2026-12-13T11:00"
-     },
-     "lugar": "centro-cultural-sao-paulo",
-     "sala": {
-      "o": 0,
-      "v": "Sala Jardel Filho"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "Projeto Entre Tons"
-   },
-   "trecho": {
-    "o": 0,
-    "v": "No show Entrando na Roda, o Bruna Cassou Trio convida o público a mergulhar em um ambiente sonoro sensível e vibrante, tendo como ponto de partida o repertório autoral do disco homônimo lançado em junho de 2025."
-   }
-  },
-  {
-   "area": {
-    "o": 0,
-    "v": "eventos"
-   },
-   "id": "ccsp-o-julgamento-de-socrates-13",
-   "link_fonte": {
-    "o": 0,
-    "v": "https://centrocultural.sp.gov.br/agenda/"
-   },
-   "origens": [
-    {
-     "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-13T18:54:07-03:00",
-     "fonte": "ccsp",
-     "url": "https://centrocultural.sp.gov.br/agenda/"
-    }
-   ],
-   "sessoes": [
-    {
-     "inicio": {
-      "o": 0,
-      "v": "2026-12-13T19:00"
-     },
-     "lugar": "centro-cultural-sao-paulo",
-     "sala": {
-      "o": 0,
-      "v": "Sala Jardel Filho"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "O Julgamento de Sócrates 13"
-   }
-  },
-  {
-   "area": {
-    "o": 0,
-    "v": "eventos"
-   },
-   "id": "ccsp-phenomena-festival-2026-8-13",
-   "link_fonte": {
-    "o": 0,
-    "v": "https://centrocultural.sp.gov.br/agenda/"
-   },
-   "origens": [
-    {
-     "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-13T18:54:07-03:00",
-     "fonte": "ccsp",
-     "url": "https://centrocultural.sp.gov.br/agenda/"
-    }
-   ],
-   "sessoes": [
-    {
-     "ate": {
-      "o": 0,
-      "v": "2026-12-13"
-     },
-     "estreia": {
-      "o": 0,
-      "v": "2026-12-08"
-     },
-     "lugar": "centro-cultural-sao-paulo",
-     "quando": {
-      "o": 0,
-      "obs": "recorrência \"diário\" como o site registra",
-      "v": "Todos os dias, de 08/12/2026 a 13/12/2026"
-     },
-     "sala": {
-      "o": 0,
-      "v": "Sala Lima Barreto"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "Phenomena Festival 2026 – 8-13"
-   }
-  },
-  {
-   "area": {
-    "o": 0,
     "v": "eventos"
    },
    "id": "ccsp-phenomena-festival-2026-15-16",
@@ -1378,7 +1045,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-13T18:54:07-03:00",
+     "coletado_em": "2026-12-14T23:01:59-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1432,7 +1099,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-13T18:54:07-03:00",
+     "coletado_em": "2026-12-14T23:01:59-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1491,55 +1158,6 @@
   {
    "area": {
     "o": 0,
-    "v": "literatura"
-   },
-   "categoria": {
-    "o": 0,
-    "v": "Bibliotecas"
-   },
-   "id": "ccsp-52o-encontro-de-rpg-de-mesa-no-ccsp",
-   "imagem": {
-    "credito": "Divulgação / Centro Cultural São Paulo",
-    "o": 0,
-    "v": "https://centrocultural.sp.gov.br/wp-content/uploads/2026/11/POST-RPG_Biblioteca2-768x485.jpg"
-   },
-   "link_fonte": {
-    "o": 0,
-    "v": "https://centrocultural.sp.gov.br/52o-encontro-de-rpg-de-mesa-no-ccsp/"
-   },
-   "origens": [
-    {
-     "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-13T18:54:07-03:00",
-     "fonte": "ccsp",
-     "url": "https://centrocultural.sp.gov.br/agenda/"
-    }
-   ],
-   "sessoes": [
-    {
-     "inicio": {
-      "o": 0,
-      "v": "2026-12-13T14:00"
-     },
-     "lugar": "centro-cultural-sao-paulo",
-     "sala": {
-      "o": 0,
-      "v": "Gibiteca Henfil"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "52º Encontro de RPG de Mesa no CCSP"
-   },
-   "trecho": {
-    "o": 0,
-    "v": "O Encontro de RPG de Mesa no Centro Cultural São Paulo convida você a explorar a imaginação, a criação de narrativas coletivas e o convívio em comunidade."
-   }
-  },
-  {
-   "area": {
-    "o": 0,
     "v": "cursos"
    },
    "categoria": {
@@ -1559,7 +1177,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-13T18:54:07-03:00",
+     "coletado_em": "2026-12-14T23:01:59-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1598,51 +1216,6 @@
   {
    "area": {
     "o": 0,
-    "v": "eventos"
-   },
-   "id": "ccsp-1o-premio-cultural-de-arquitetura-corporativa-8-13",
-   "link_fonte": {
-    "o": 0,
-    "v": "https://centrocultural.sp.gov.br/agenda/"
-   },
-   "origens": [
-    {
-     "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-13T18:54:07-03:00",
-     "fonte": "ccsp",
-     "url": "https://centrocultural.sp.gov.br/agenda/"
-    }
-   ],
-   "sessoes": [
-    {
-     "ate": {
-      "o": 0,
-      "v": "2026-12-13"
-     },
-     "estreia": {
-      "o": 0,
-      "v": "2026-12-08"
-     },
-     "lugar": "centro-cultural-sao-paulo",
-     "quando": {
-      "o": 0,
-      "obs": "recorrência \"diário\" como o site registra",
-      "v": "Todos os dias, 10:00, de 08/12/2026 a 13/12/2026"
-     },
-     "sala": {
-      "o": 0,
-      "v": "Sala Tarsila do Amaral"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "1º Prêmio Cultural de Arquitetura Corporativa – 8 13"
-   }
-  },
-  {
-   "area": {
-    "o": 0,
     "v": "danca"
    },
    "id": "ccsp-narrativas-com-a-danca-sem-fronteiras-02-09-e-16-12",
@@ -1653,7 +1226,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-13T18:54:07-03:00",
+     "coletado_em": "2026-12-14T23:01:59-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1680,51 +1253,6 @@
     "o": 0,
     "v": "Narrativas com a Dança sem Fronteiras – 02, 09 e 16/12"
    }
-  },
-  {
-   "area": {
-    "o": 0,
-    "v": "exposicao"
-   },
-   "id": "ccsp-35o-programa-de-exposicoes-do-ccsp-8-13",
-   "link_fonte": {
-    "o": 0,
-    "v": "https://centrocultural.sp.gov.br/agenda/"
-   },
-   "origens": [
-    {
-     "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-13T18:54:07-03:00",
-     "fonte": "ccsp",
-     "url": "https://centrocultural.sp.gov.br/agenda/"
-    }
-   ],
-   "sessoes": [
-    {
-     "ate": {
-      "o": 0,
-      "v": "2026-12-13"
-     },
-     "estreia": {
-      "o": 0,
-      "v": "2026-12-08"
-     },
-     "lugar": "centro-cultural-sao-paulo",
-     "quando": {
-      "o": 0,
-      "obs": "recorrência \"diário\" como o site registra",
-      "v": "Todos os dias, 10:00, de 08/12/2026 a 13/12/2026"
-     },
-     "sala": {
-      "o": 0,
-      "v": "Piso Caio Graco e Piso Flávio de Carvalho"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "35º PROGRAMA DE EXPOSIÇÕES DO CCSP – 8 13"
-   }
   }
  ],
  "lugares": [
@@ -1740,7 +1268,7 @@
    },
    "origens": [
     {
-     "coletado_em": "2026-12-13T18:54:07-03:00",
+     "coletado_em": "2026-12-14T23:01:59-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br"
     }
@@ -1751,7 +1279,7 @@
    }
   }
  ],
- "nota": "486 sessões conferidas",
+ "nota": "488 sessões conferidas",
  "ok": true,
- "rodou_em": "2026-12-13T18:54:50-03:00"
+ "rodou_em": "2026-12-14T23:02:42-03:00"
 }
