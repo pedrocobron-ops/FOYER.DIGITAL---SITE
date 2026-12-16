@@ -1,5 +1,5 @@
 {
- "coletado_em": "2026-12-14T23:01:23-03:00",
+ "coletado_em": "2026-12-15T23:27:26-03:00",
  "fonte": "mis",
  "itens": [
   {
@@ -20,7 +20,7 @@
    "origens": [
     {
      "api": "https://mis-sp.org.br/wp-json/tribe/events/v1/events/99123",
-     "coletado_em": "2026-12-14T23:01:23-03:00",
+     "coletado_em": "2026-12-15T23:27:26-03:00",
      "fonte": "mis",
      "url": "https://mis-sp.org.br/evento/lancamento-do-documentario-dancando-com-o-tempo-e-do-livro-quando-a-morte-chegar-que-ela-te-encontre-vivo/"
     }
@@ -69,7 +69,7 @@
    "origens": [
     {
      "api": "https://mis-sp.org.br/wp-json/tribe/events/v1/events/99077",
-     "coletado_em": "2026-12-14T23:01:23-03:00",
+     "coletado_em": "2026-12-15T23:27:26-03:00",
      "fonte": "mis",
      "url": "https://mis-sp.org.br/evento/vozes-em-cena-fulvio-stefanini/"
     }
@@ -118,7 +118,7 @@
    "origens": [
     {
      "api": "https://mis-sp.org.br/wp-json/tribe/events/v1/events/99080",
-     "coletado_em": "2026-12-14T23:01:23-03:00",
+     "coletado_em": "2026-12-15T23:27:26-03:00",
      "fonte": "mis",
      "url": "https://mis-sp.org.br/evento/clube-do-filme-do-livro-a-filha-perdida/"
     }
@@ -167,7 +167,7 @@
    "origens": [
     {
      "api": "https://mis-sp.org.br/wp-json/tribe/events/v1/events/99253",
-     "coletado_em": "2026-12-14T23:01:23-03:00",
+     "coletado_em": "2026-12-15T23:27:26-03:00",
      "fonte": "mis",
      "url": "https://mis-sp.org.br/evento/feira-das-ideias-9/"
     }
@@ -216,7 +216,7 @@
    "origens": [
     {
      "api": "https://mis-sp.org.br/wp-json/tribe/events/v1/events/99085",
-     "coletado_em": "2026-12-14T23:01:23-03:00",
+     "coletado_em": "2026-12-15T23:27:26-03:00",
      "fonte": "mis",
      "url": "https://mis-sp.org.br/evento/exibicao-bate-papo-ambar-o-valor-de-lembrar/"
     }
@@ -265,7 +265,7 @@
    "origens": [
     {
      "api": "https://mis-sp.org.br/wp-json/tribe/events/v1/events/99206",
-     "coletado_em": "2026-12-14T23:01:23-03:00",
+     "coletado_em": "2026-12-15T23:27:26-03:00",
      "fonte": "mis",
      "url": "https://mis-sp.org.br/evento/pre-estreia-de-filme-tigre-de-papel/"
     }
@@ -299,6 +299,55 @@
   {
    "area": {
     "o": 0,
+    "v": "musica"
+   },
+   "id": "mis-show-da-banda-lets-bowie-cassiano-musicman-tributo-a-david-bowie",
+   "imagem": {
+    "credito": "Divulgação / MIS - Museu da Imagem e do Som",
+    "o": 0,
+    "v": "https://mis-sp.org.br/wp-content/uploads/2026/12/DIVULGACAO-768x470.jpg"
+   },
+   "link_fonte": {
+    "o": 0,
+    "v": "https://mis-sp.org.br/evento/show-da-banda-lets-bowie-cassiano-musicman-tributo-a-david-bowie/"
+   },
+   "origens": [
+    {
+     "api": "https://mis-sp.org.br/wp-json/tribe/events/v1/events/99292",
+     "coletado_em": "2026-12-15T23:27:26-03:00",
+     "fonte": "mis",
+     "url": "https://mis-sp.org.br/evento/show-da-banda-lets-bowie-cassiano-musicman-tributo-a-david-bowie/"
+    }
+   ],
+   "sessoes": [
+    {
+     "fim": {
+      "o": 0,
+      "v": "2027-01-08T22:00"
+     },
+     "inicio": {
+      "o": 0,
+      "v": "2027-01-08T21:00"
+     },
+     "link": {
+      "o": 0,
+      "v": "https://mis-sp.org.br/evento/show-da-banda-lets-bowie-cassiano-musicman-tributo-a-david-bowie/"
+     },
+     "lugar": "mis-museu-da-imagem-e-do-som"
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "Show da banda Let’s Bowie & Cassiano MusicMan | Tributo a David Bowie"
+   },
+   "trecho": {
+    "o": 0,
+    "v": "Na data em que David Bowie completaria oitenta anos, o MIS recebe um espetáculo musical da banda Let’s Bowie, em parceria com Cassiano MusicMan"
+   }
+  },
+  {
+   "area": {
+    "o": 0,
     "v": "cursos"
    },
    "categoria": {
@@ -318,7 +367,7 @@
    "origens": [
     {
      "api": "https://mis-sp.org.br/wp-json/tribe/events/v1/events/98896",
-     "coletado_em": "2026-12-14T23:01:23-03:00",
+     "coletado_em": "2026-12-15T23:27:26-03:00",
      "fonte": "mis",
      "url": "https://mis-sp.org.br/evento/enquadramento-e-composicao-fotografica-4/"
     }
@@ -371,7 +420,7 @@
    "origens": [
     {
      "api": "https://mis-sp.org.br/wp-json/tribe/events/v1/events/98901",
-     "coletado_em": "2026-12-14T23:01:23-03:00",
+     "coletado_em": "2026-12-15T23:27:26-03:00",
      "fonte": "mis",
      "url": "https://mis-sp.org.br/evento/imagem-em-disputa-arte-contemporanea-e-memoria-no-brasil/"
     }
@@ -424,7 +473,7 @@
    "origens": [
     {
      "api": "https://mis-sp.org.br/wp-json/tribe/events/v1/events/98905",
-     "coletado_em": "2026-12-14T23:01:23-03:00",
+     "coletado_em": "2026-12-15T23:27:26-03:00",
      "fonte": "mis",
      "url": "https://mis-sp.org.br/evento/grandes-mestres-do-cinema-3/"
     }
@@ -477,7 +526,7 @@
    "origens": [
     {
      "api": "https://mis-sp.org.br/wp-json/tribe/events/v1/events/98942",
-     "coletado_em": "2026-12-14T23:01:23-03:00",
+     "coletado_em": "2026-12-15T23:27:26-03:00",
      "fonte": "mis",
      "url": "https://mis-sp.org.br/evento/movimentos-cinematograficos-dissidentes-e-experimentacoes/"
     }
@@ -530,7 +579,7 @@
    "origens": [
     {
      "api": "https://mis-sp.org.br/wp-json/tribe/events/v1/events/98929",
-     "coletado_em": "2026-12-14T23:01:23-03:00",
+     "coletado_em": "2026-12-15T23:27:26-03:00",
      "fonte": "mis",
      "url": "https://mis-sp.org.br/evento/muito-antes-de-frida-e-tarsila-mulheres-artistas-do-seculo-16-ao-19/"
     }
@@ -583,7 +632,7 @@
    "origens": [
     {
      "api": "https://mis-sp.org.br/wp-json/tribe/events/v1/events/98931",
-     "coletado_em": "2026-12-14T23:01:23-03:00",
+     "coletado_em": "2026-12-15T23:27:26-03:00",
      "fonte": "mis",
      "url": "https://mis-sp.org.br/evento/anatomia-de-uma-historia-5/"
     }
@@ -636,7 +685,7 @@
    "origens": [
     {
      "api": "https://mis-sp.org.br/wp-json/tribe/events/v1/events/98940",
-     "coletado_em": "2026-12-14T23:01:23-03:00",
+     "coletado_em": "2026-12-15T23:27:26-03:00",
      "fonte": "mis",
      "url": "https://mis-sp.org.br/evento/historia-e-estetica-do-horror-2/"
     }
@@ -689,7 +738,7 @@
    "origens": [
     {
      "api": "https://mis-sp.org.br/wp-json/tribe/events/v1/events/98965",
-     "coletado_em": "2026-12-14T23:01:23-03:00",
+     "coletado_em": "2026-12-15T23:27:26-03:00",
      "fonte": "mis",
      "url": "https://mis-sp.org.br/evento/elaboracao-de-projetos-para-leis-de-incentivo-e-editais-culturais/"
     }
@@ -742,7 +791,7 @@
    "origens": [
     {
      "api": "https://mis-sp.org.br/wp-json/tribe/events/v1/events/98934",
-     "coletado_em": "2026-12-14T23:01:23-03:00",
+     "coletado_em": "2026-12-15T23:27:26-03:00",
      "fonte": "mis",
      "url": "https://mis-sp.org.br/evento/producao-audiovisual-com-celular/"
     }
@@ -787,7 +836,7 @@
    },
    "origens": [
     {
-     "coletado_em": "2026-12-14T23:01:23-03:00",
+     "coletado_em": "2026-12-15T23:27:26-03:00",
      "fonte": "mis",
      "url": "https://www.mis-sp.org.br"
     }
@@ -798,7 +847,7 @@
    }
   }
  ],
- "nota": "15 sessões nos próximos 45 dias",
+ "nota": "16 sessões nos próximos 45 dias",
  "ok": true,
- "rodou_em": "2026-12-14T23:01:23-03:00"
+ "rodou_em": "2026-12-15T23:27:26-03:00"
 }
