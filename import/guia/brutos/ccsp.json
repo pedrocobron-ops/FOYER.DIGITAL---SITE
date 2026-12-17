@@ -1,8 +1,735 @@
 {
- "coletado_em": "2026-12-14T23:02:42-03:00",
- "erro": "<urlopen error timed out>",
+ "coletado_em": "2026-12-17T10:23:12-03:00",
  "fonte": "ccsp",
  "itens": [
+  {
+   "area": {
+    "o": 0,
+    "v": "musica"
+   },
+   "categoria": {
+    "o": 0,
+    "v": "Música"
+   },
+   "id": "ccsp-piano-na-praca-com-nina-nicolaiewsky",
+   "imagem": {
+    "credito": "Divulgação / Centro Cultural São Paulo",
+    "o": 0,
+    "v": "https://centrocultural.sp.gov.br/wp-content/uploads/2026/12/POST-NINA-2-768x485.jpg"
+   },
+   "link_fonte": {
+    "o": 0,
+    "v": "https://centrocultural.sp.gov.br/piano-na-praca-com-nina-nicolaiewsky/"
+   },
+   "origens": [
+    {
+     "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
+     "coletado_em": "2026-12-17T10:22:20-03:00",
+     "fonte": "ccsp",
+     "url": "https://centrocultural.sp.gov.br/agenda/"
+    }
+   ],
+   "sessoes": [
+    {
+     "inicio": {
+      "o": 0,
+      "v": "2027-01-23T18:00"
+     },
+     "lugar": "centro-cultural-sao-paulo",
+     "sala": {
+      "o": 0,
+      "v": "Praça das Bibliotecas"
+     }
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "Piano na praça com NINA NICOLAIEWSKY"
+   },
+   "trecho": {
+    "o": 0,
+    "v": "Nina Nicolaiewsky apresenta no Piano na Praça seu trabalho autoral, baseado no EP “Receita de Casa”; Nina Nicolaiewsky apresenta em São Paulo um show inédito, em uma formação intimista para voz e piano."
+   }
+  },
+  {
+   "area": {
+    "o": 0,
+    "v": "musica"
+   },
+   "categoria": {
+    "o": 0,
+    "v": "Música"
+   },
+   "id": "ccsp-rapaz-de-bem-um-tributo-a-jhonny-alf-com-adyel-silva-e-marcos-eiras",
+   "imagem": {
+    "credito": "Divulgação / Centro Cultural São Paulo",
+    "o": 0,
+    "v": "https://centrocultural.sp.gov.br/wp-content/uploads/2025/01/POST-AdyelSilva-MarcosEiras-768x485.jpg"
+   },
+   "link_fonte": {
+    "o": 0,
+    "v": "https://centrocultural.sp.gov.br/rapaz-de-bem-um-tributo-a-jhonny-alf-com-adyel-silva-e-marcos-eiras/"
+   },
+   "origens": [
+    {
+     "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
+     "coletado_em": "2026-12-17T10:22:20-03:00",
+     "fonte": "ccsp",
+     "url": "https://centrocultural.sp.gov.br/agenda/"
+    }
+   ],
+   "sessoes": [
+    {
+     "inicio": {
+      "o": 0,
+      "v": "2027-01-24T19:30"
+     },
+     "lugar": "centro-cultural-sao-paulo",
+     "sala": {
+      "o": 0,
+      "v": "Sala Jardel Filho"
+     }
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "Rapaz de Bem – Um Tributo a Jhonny Alf com Adyel Silva e Marcos Eiras"
+   },
+   "trecho": {
+    "o": 0,
+    "v": "“Rapaz de Bem – Tributo a Johnny Alf” celebra a obra de um dos grandes nomes da música brasileira. Com as interpretações de Adyel Silva e Marcos Eiras, direção musical e arranjos de Thiago Alves,"
+   }
+  },
+  {
+   "area": {
+    "o": 0,
+    "v": "exposicao"
+   },
+   "id": "ccsp-35o-programa-de-exposicoes-do-ccsp-30-31",
+   "link_fonte": {
+    "o": 0,
+    "v": "https://centrocultural.sp.gov.br/agenda/"
+   },
+   "origens": [
+    {
+     "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
+     "coletado_em": "2026-12-17T10:22:20-03:00",
+     "fonte": "ccsp",
+     "url": "https://centrocultural.sp.gov.br/agenda/"
+    }
+   ],
+   "sessoes": [
+    {
+     "ate": {
+      "o": 0,
+      "v": "2027-01-31"
+     },
+     "estreia": {
+      "o": 0,
+      "v": "2027-01-30"
+     },
+     "lugar": "centro-cultural-sao-paulo",
+     "quando": {
+      "o": 0,
+      "obs": "recorrência \"diário\" como o site registra",
+      "v": "Todos os dias, 10:00, de 30/01/2027 a 31/01/2027"
+     },
+     "sala": {
+      "o": 0,
+      "v": "Piso Caio Graco e Piso Flávio de Carvalho"
+     }
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "35º PROGRAMA DE EXPOSIÇÕES DO CCSP – 30 31"
+   }
+  },
+  {
+   "area": {
+    "o": 0,
+    "v": "exposicao"
+   },
+   "id": "ccsp-35o-programa-de-exposicoes-do-ccsp-26-29",
+   "link_fonte": {
+    "o": 0,
+    "v": "https://centrocultural.sp.gov.br/agenda/"
+   },
+   "origens": [
+    {
+     "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
+     "coletado_em": "2026-12-17T10:22:20-03:00",
+     "fonte": "ccsp",
+     "url": "https://centrocultural.sp.gov.br/agenda/"
+    }
+   ],
+   "sessoes": [
+    {
+     "ate": {
+      "o": 0,
+      "v": "2027-01-29"
+     },
+     "estreia": {
+      "o": 0,
+      "v": "2027-01-26"
+     },
+     "lugar": "centro-cultural-sao-paulo",
+     "quando": {
+      "o": 0,
+      "obs": "recorrência \"diário\" como o site registra",
+      "v": "Todos os dias, 10:00, de 26/01/2027 a 29/01/2027"
+     },
+     "sala": {
+      "o": 0,
+      "v": "Piso Caio Graco e Piso Flávio de Carvalho"
+     }
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "35º PROGRAMA DE EXPOSIÇÕES DO CCSP – 26 29"
+   }
+  },
+  {
+   "area": {
+    "o": 0,
+    "v": "exposicao"
+   },
+   "id": "ccsp-35o-programa-de-exposicoes-do-ccsp-23-24",
+   "link_fonte": {
+    "o": 0,
+    "v": "https://centrocultural.sp.gov.br/agenda/"
+   },
+   "origens": [
+    {
+     "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
+     "coletado_em": "2026-12-17T10:22:20-03:00",
+     "fonte": "ccsp",
+     "url": "https://centrocultural.sp.gov.br/agenda/"
+    }
+   ],
+   "sessoes": [
+    {
+     "ate": {
+      "o": 0,
+      "v": "2027-01-24"
+     },
+     "estreia": {
+      "o": 0,
+      "v": "2027-01-23"
+     },
+     "lugar": "centro-cultural-sao-paulo",
+     "quando": {
+      "o": 0,
+      "obs": "recorrência \"diário\" como o site registra",
+      "v": "Todos os dias, 10:00, de 23/01/2027 a 24/01/2027"
+     },
+     "sala": {
+      "o": 0,
+      "v": "Piso Caio Graco e Piso Flávio de Carvalho"
+     }
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "35º PROGRAMA DE EXPOSIÇÕES DO CCSP – 23 24"
+   }
+  },
+  {
+   "area": {
+    "o": 0,
+    "v": "exposicao"
+   },
+   "id": "ccsp-35o-programa-de-exposicoes-do-ccsp-19-22",
+   "link_fonte": {
+    "o": 0,
+    "v": "https://centrocultural.sp.gov.br/agenda/"
+   },
+   "origens": [
+    {
+     "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
+     "coletado_em": "2026-12-17T10:22:20-03:00",
+     "fonte": "ccsp",
+     "url": "https://centrocultural.sp.gov.br/agenda/"
+    }
+   ],
+   "sessoes": [
+    {
+     "ate": {
+      "o": 0,
+      "v": "2027-01-22"
+     },
+     "estreia": {
+      "o": 0,
+      "v": "2027-01-19"
+     },
+     "lugar": "centro-cultural-sao-paulo",
+     "quando": {
+      "o": 0,
+      "obs": "recorrência \"diário\" como o site registra",
+      "v": "Todos os dias, 10:00, de 19/01/2027 a 22/01/2027"
+     },
+     "sala": {
+      "o": 0,
+      "v": "Piso Caio Graco e Piso Flávio de Carvalho"
+     }
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "35º PROGRAMA DE EXPOSIÇÕES DO CCSP – 19 22"
+   }
+  },
+  {
+   "area": {
+    "o": 0,
+    "v": "exposicao"
+   },
+   "id": "ccsp-35o-programa-de-exposicoes-do-ccsp-16-17",
+   "link_fonte": {
+    "o": 0,
+    "v": "https://centrocultural.sp.gov.br/agenda/"
+   },
+   "origens": [
+    {
+     "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
+     "coletado_em": "2026-12-17T10:22:20-03:00",
+     "fonte": "ccsp",
+     "url": "https://centrocultural.sp.gov.br/agenda/"
+    }
+   ],
+   "sessoes": [
+    {
+     "ate": {
+      "o": 0,
+      "v": "2027-01-17"
+     },
+     "estreia": {
+      "o": 0,
+      "v": "2027-01-16"
+     },
+     "lugar": "centro-cultural-sao-paulo",
+     "quando": {
+      "o": 0,
+      "obs": "recorrência \"diário\" como o site registra",
+      "v": "Todos os dias, 10:00, de 16/01/2027 a 17/01/2027"
+     },
+     "sala": {
+      "o": 0,
+      "v": "Piso Caio Graco e Piso Flávio de Carvalho"
+     }
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "35º PROGRAMA DE EXPOSIÇÕES DO CCSP – 16 17"
+   }
+  },
+  {
+   "area": {
+    "o": 0,
+    "v": "exposicao"
+   },
+   "id": "ccsp-35o-programa-de-exposicoes-do-ccsp-12-15",
+   "link_fonte": {
+    "o": 0,
+    "v": "https://centrocultural.sp.gov.br/agenda/"
+   },
+   "origens": [
+    {
+     "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
+     "coletado_em": "2026-12-17T10:22:20-03:00",
+     "fonte": "ccsp",
+     "url": "https://centrocultural.sp.gov.br/agenda/"
+    }
+   ],
+   "sessoes": [
+    {
+     "ate": {
+      "o": 0,
+      "v": "2027-01-15"
+     },
+     "estreia": {
+      "o": 0,
+      "v": "2027-01-12"
+     },
+     "lugar": "centro-cultural-sao-paulo",
+     "quando": {
+      "o": 0,
+      "obs": "recorrência \"diário\" como o site registra",
+      "v": "Todos os dias, 10:00, de 12/01/2027 a 15/01/2027"
+     },
+     "sala": {
+      "o": 0,
+      "v": "Piso Caio Graco e Piso Flávio de Carvalho"
+     }
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "35º PROGRAMA DE EXPOSIÇÕES DO CCSP – 12 15"
+   }
+  },
+  {
+   "area": {
+    "o": 0,
+    "v": "exposicao"
+   },
+   "id": "ccsp-35o-programa-de-exposicoes-do-ccsp-9-10",
+   "link_fonte": {
+    "o": 0,
+    "v": "https://centrocultural.sp.gov.br/agenda/"
+   },
+   "origens": [
+    {
+     "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
+     "coletado_em": "2026-12-17T10:22:20-03:00",
+     "fonte": "ccsp",
+     "url": "https://centrocultural.sp.gov.br/agenda/"
+    }
+   ],
+   "sessoes": [
+    {
+     "ate": {
+      "o": 0,
+      "v": "2027-01-10"
+     },
+     "estreia": {
+      "o": 0,
+      "v": "2027-01-09"
+     },
+     "lugar": "centro-cultural-sao-paulo",
+     "quando": {
+      "o": 0,
+      "obs": "recorrência \"diário\" como o site registra",
+      "v": "Todos os dias, 10:00, de 09/01/2027 a 10/01/2027"
+     },
+     "sala": {
+      "o": 0,
+      "v": "Piso Caio Graco e Piso Flávio de Carvalho"
+     }
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "35º PROGRAMA DE EXPOSIÇÕES DO CCSP – 9 10"
+   }
+  },
+  {
+   "area": {
+    "o": 0,
+    "v": "exposicao"
+   },
+   "id": "ccsp-35o-programa-de-exposicoes-do-ccsp-5-8",
+   "link_fonte": {
+    "o": 0,
+    "v": "https://centrocultural.sp.gov.br/agenda/"
+   },
+   "origens": [
+    {
+     "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
+     "coletado_em": "2026-12-17T10:22:20-03:00",
+     "fonte": "ccsp",
+     "url": "https://centrocultural.sp.gov.br/agenda/"
+    }
+   ],
+   "sessoes": [
+    {
+     "ate": {
+      "o": 0,
+      "v": "2027-01-08"
+     },
+     "estreia": {
+      "o": 0,
+      "v": "2027-01-05"
+     },
+     "lugar": "centro-cultural-sao-paulo",
+     "quando": {
+      "o": 0,
+      "obs": "recorrência \"diário\" como o site registra",
+      "v": "Todos os dias, 10:00, de 05/01/2027 a 08/01/2027"
+     },
+     "sala": {
+      "o": 0,
+      "v": "Piso Caio Graco e Piso Flávio de Carvalho"
+     }
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "35º PROGRAMA DE EXPOSIÇÕES DO CCSP – 5 8"
+   }
+  },
+  {
+   "area": {
+    "o": 0,
+    "v": "exposicao"
+   },
+   "id": "ccsp-35o-programa-de-exposicoes-do-ccsp-29-01",
+   "link_fonte": {
+    "o": 0,
+    "v": "https://centrocultural.sp.gov.br/agenda/"
+   },
+   "origens": [
+    {
+     "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
+     "coletado_em": "2026-12-17T10:22:20-03:00",
+     "fonte": "ccsp",
+     "url": "https://centrocultural.sp.gov.br/agenda/"
+    }
+   ],
+   "sessoes": [
+    {
+     "ate": {
+      "o": 0,
+      "v": "2027-01-01"
+     },
+     "estreia": {
+      "o": 0,
+      "v": "2026-12-29"
+     },
+     "lugar": "centro-cultural-sao-paulo",
+     "quando": {
+      "o": 0,
+      "obs": "recorrência \"diário\" como o site registra",
+      "v": "Todos os dias, 10:00, de 29/12/2026 a 01/01/2027"
+     },
+     "sala": {
+      "o": 0,
+      "v": "Piso Caio Graco e Piso Flávio de Carvalho"
+     }
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "35º PROGRAMA DE EXPOSIÇÕES DO CCSP – 29 01"
+   }
+  },
+  {
+   "area": {
+    "o": 0,
+    "v": "exposicao"
+   },
+   "id": "ccsp-35o-programa-de-exposicoes-do-ccsp-2-3",
+   "link_fonte": {
+    "o": 0,
+    "v": "https://centrocultural.sp.gov.br/agenda/"
+   },
+   "origens": [
+    {
+     "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
+     "coletado_em": "2026-12-17T10:22:20-03:00",
+     "fonte": "ccsp",
+     "url": "https://centrocultural.sp.gov.br/agenda/"
+    }
+   ],
+   "sessoes": [
+    {
+     "ate": {
+      "o": 0,
+      "v": "2027-01-03"
+     },
+     "estreia": {
+      "o": 0,
+      "v": "2027-01-02"
+     },
+     "lugar": "centro-cultural-sao-paulo",
+     "quando": {
+      "o": 0,
+      "obs": "recorrência \"diário\" como o site registra",
+      "v": "Todos os dias, 10:00, de 02/01/2027 a 03/01/2027"
+     },
+     "sala": {
+      "o": 0,
+      "v": "Piso Caio Graco e Piso Flávio de Carvalho"
+     }
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "35º PROGRAMA DE EXPOSIÇÕES DO CCSP – 2 3"
+   }
+  },
+  {
+   "area": {
+    "o": 0,
+    "v": "exposicao"
+   },
+   "id": "ccsp-35o-programa-de-exposicoes-do-ccsp-26-27",
+   "link_fonte": {
+    "o": 0,
+    "v": "https://centrocultural.sp.gov.br/agenda/"
+   },
+   "origens": [
+    {
+     "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
+     "coletado_em": "2026-12-17T10:22:20-03:00",
+     "fonte": "ccsp",
+     "url": "https://centrocultural.sp.gov.br/agenda/"
+    }
+   ],
+   "sessoes": [
+    {
+     "ate": {
+      "o": 0,
+      "v": "2026-12-27"
+     },
+     "estreia": {
+      "o": 0,
+      "v": "2026-12-26"
+     },
+     "lugar": "centro-cultural-sao-paulo",
+     "quando": {
+      "o": 0,
+      "obs": "recorrência \"diário\" como o site registra",
+      "v": "Todos os dias, 10:00, de 26/12/2026 a 27/12/2026"
+     },
+     "sala": {
+      "o": 0,
+      "v": "Piso Caio Graco e Piso Flávio de Carvalho"
+     }
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "35º PROGRAMA DE EXPOSIÇÕES DO CCSP – 26 27"
+   }
+  },
+  {
+   "area": {
+    "o": 0,
+    "v": "exposicao"
+   },
+   "id": "ccsp-35o-programa-de-exposicoes-do-ccsp-22-25",
+   "link_fonte": {
+    "o": 0,
+    "v": "https://centrocultural.sp.gov.br/agenda/"
+   },
+   "origens": [
+    {
+     "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
+     "coletado_em": "2026-12-17T10:22:20-03:00",
+     "fonte": "ccsp",
+     "url": "https://centrocultural.sp.gov.br/agenda/"
+    }
+   ],
+   "sessoes": [
+    {
+     "ate": {
+      "o": 0,
+      "v": "2026-12-25"
+     },
+     "estreia": {
+      "o": 0,
+      "v": "2026-12-22"
+     },
+     "lugar": "centro-cultural-sao-paulo",
+     "quando": {
+      "o": 0,
+      "obs": "recorrência \"diário\" como o site registra",
+      "v": "Todos os dias, 10:00, de 22/12/2026 a 25/12/2026"
+     },
+     "sala": {
+      "o": 0,
+      "v": "Piso Caio Graco e Piso Flávio de Carvalho"
+     }
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "35º PROGRAMA DE EXPOSIÇÕES DO CCSP – 22 25"
+   }
+  },
+  {
+   "area": {
+    "o": 0,
+    "v": "exposicao"
+   },
+   "id": "ccsp-35o-programa-de-exposicoes-do-ccsp-19-20",
+   "link_fonte": {
+    "o": 0,
+    "v": "https://centrocultural.sp.gov.br/agenda/"
+   },
+   "origens": [
+    {
+     "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
+     "coletado_em": "2026-12-17T10:22:20-03:00",
+     "fonte": "ccsp",
+     "url": "https://centrocultural.sp.gov.br/agenda/"
+    }
+   ],
+   "sessoes": [
+    {
+     "ate": {
+      "o": 0,
+      "v": "2026-12-20"
+     },
+     "estreia": {
+      "o": 0,
+      "v": "2026-12-19"
+     },
+     "lugar": "centro-cultural-sao-paulo",
+     "quando": {
+      "o": 0,
+      "obs": "recorrência \"diário\" como o site registra",
+      "v": "Todos os dias, 10:00, de 19/12/2026 a 20/12/2026"
+     },
+     "sala": {
+      "o": 0,
+      "v": "Piso Caio Graco e Piso Flávio de Carvalho"
+     }
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "35º PROGRAMA DE EXPOSIÇÕES DO CCSP – 19 20"
+   }
+  },
+  {
+   "area": {
+    "o": 0,
+    "v": "exposicao"
+   },
+   "id": "ccsp-35o-programa-de-exposicoes-do-ccsp-15-18",
+   "link_fonte": {
+    "o": 0,
+    "v": "https://centrocultural.sp.gov.br/agenda/"
+   },
+   "origens": [
+    {
+     "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
+     "coletado_em": "2026-12-17T10:22:20-03:00",
+     "fonte": "ccsp",
+     "url": "https://centrocultural.sp.gov.br/agenda/"
+    }
+   ],
+   "sessoes": [
+    {
+     "ate": {
+      "o": 0,
+      "v": "2026-12-18"
+     },
+     "estreia": {
+      "o": 0,
+      "v": "2026-12-15"
+     },
+     "lugar": "centro-cultural-sao-paulo",
+     "quando": {
+      "o": 0,
+      "obs": "recorrência \"diário\" como o site registra",
+      "v": "Todos os dias, 10:00, de 15/12/2026 a 18/12/2026"
+     },
+     "sala": {
+      "o": 0,
+      "v": "Piso Caio Graco e Piso Flávio de Carvalho"
+     }
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "35º PROGRAMA DE EXPOSIÇÕES DO CCSP – 15 18"
+   }
+  },
   {
    "area": {
     "o": 0,
@@ -25,7 +752,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-14T23:01:59-03:00",
+     "coletado_em": "2026-12-17T10:22:20-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -74,7 +801,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-14T23:01:59-03:00",
+     "coletado_em": "2026-12-17T10:22:20-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -114,7 +841,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-14T23:01:59-03:00",
+     "coletado_em": "2026-12-17T10:22:20-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -159,7 +886,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-14T23:01:59-03:00",
+     "coletado_em": "2026-12-17T10:22:20-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -204,7 +931,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-14T23:01:59-03:00",
+     "coletado_em": "2026-12-17T10:22:20-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -249,7 +976,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-14T23:01:59-03:00",
+     "coletado_em": "2026-12-17T10:22:20-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -294,7 +1021,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-14T23:01:59-03:00",
+     "coletado_em": "2026-12-17T10:22:20-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -348,7 +1075,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-14T23:01:59-03:00",
+     "coletado_em": "2026-12-17T10:22:20-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -378,64 +1105,6 @@
   {
    "area": {
     "o": 0,
-    "v": "cinema"
-   },
-   "categoria": {
-    "o": 0,
-    "v": "Cinema"
-   },
-   "id": "ccsp-1o-animalia-fest",
-   "imagem": {
-    "credito": "Divulgação / Centro Cultural São Paulo",
-    "o": 0,
-    "v": "https://centrocultural.sp.gov.br/wp-content/uploads/2026/12/POST-animalia-2-768x485.jpg"
-   },
-   "link_fonte": {
-    "o": 0,
-    "v": "https://centrocultural.sp.gov.br/1o-animalia-fest/"
-   },
-   "origens": [
-    {
-     "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-14T23:01:59-03:00",
-     "fonte": "ccsp",
-     "url": "https://centrocultural.sp.gov.br/agenda/"
-    }
-   ],
-   "sessoes": [
-    {
-     "ate": {
-      "o": 0,
-      "v": "2026-12-16"
-     },
-     "estreia": {
-      "o": 0,
-      "v": "2026-12-15"
-     },
-     "lugar": "centro-cultural-sao-paulo",
-     "quando": {
-      "o": 0,
-      "obs": "recorrência \"diário\" como o site registra",
-      "v": "Todos os dias, de 15/12/2026 a 16/12/2026"
-     },
-     "sala": {
-      "o": 0,
-      "v": "Sala Paulo Emílio"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "1º ANIMALIA FEST"
-   },
-   "trecho": {
-    "o": 0,
-    "v": "Cachorros e gatos, ursos e lobos, antas e capivaras. Nas telas do Animalia Fest, diferentes espécies compartilham a cena e nos convidam a repensar as relações entre humanos e outros animais."
-   }
-  },
-  {
-   "area": {
-    "o": 0,
     "v": "danca"
    },
    "categoria": {
@@ -455,7 +1124,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-14T23:01:59-03:00",
+     "coletado_em": "2026-12-17T10:22:20-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -513,7 +1182,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-14T23:01:59-03:00",
+     "coletado_em": "2026-12-17T10:22:20-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -591,7 +1260,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-14T23:01:59-03:00",
+     "coletado_em": "2026-12-17T10:22:20-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -640,7 +1309,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-14T23:01:59-03:00",
+     "coletado_em": "2026-12-17T10:22:20-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -689,7 +1358,7 @@
    "imagem": {
     "credito": "Divulgação / Centro Cultural São Paulo",
     "o": 0,
-    "v": "https://centrocultural.sp.gov.br/wp-content/uploads/2026/12/POST-palestra-acervo3-768x485.jpg"
+    "v": "https://centrocultural.sp.gov.br/wp-content/uploads/2026/12/POST-acervo-dossie-30-768x485.jpg"
    },
    "link_fonte": {
     "o": 0,
@@ -698,7 +1367,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-14T23:01:59-03:00",
+     "coletado_em": "2026-12-17T10:22:20-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -747,7 +1416,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-14T23:01:59-03:00",
+     "coletado_em": "2026-12-17T10:22:20-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -805,7 +1474,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-14T23:01:59-03:00",
+     "coletado_em": "2026-12-17T10:22:20-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -854,7 +1523,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-14T23:01:59-03:00",
+     "coletado_em": "2026-12-17T10:22:20-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -899,7 +1568,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-14T23:01:59-03:00",
+     "coletado_em": "2026-12-17T10:22:20-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -957,7 +1626,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-14T23:01:59-03:00",
+     "coletado_em": "2026-12-17T10:22:20-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1006,7 +1675,7 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-14T23:01:59-03:00",
+     "coletado_em": "2026-12-17T10:22:20-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
@@ -1036,51 +1705,6 @@
   {
    "area": {
     "o": 0,
-    "v": "eventos"
-   },
-   "id": "ccsp-phenomena-festival-2026-15-16",
-   "link_fonte": {
-    "o": 0,
-    "v": "https://centrocultural.sp.gov.br/agenda/"
-   },
-   "origens": [
-    {
-     "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-14T23:01:59-03:00",
-     "fonte": "ccsp",
-     "url": "https://centrocultural.sp.gov.br/agenda/"
-    }
-   ],
-   "sessoes": [
-    {
-     "ate": {
-      "o": 0,
-      "v": "2026-12-16"
-     },
-     "estreia": {
-      "o": 0,
-      "v": "2026-12-15"
-     },
-     "lugar": "centro-cultural-sao-paulo",
-     "quando": {
-      "o": 0,
-      "obs": "recorrência \"diário\" como o site registra",
-      "v": "Todos os dias, de 15/12/2026 a 16/12/2026"
-     },
-     "sala": {
-      "o": 0,
-      "v": "Sala Lima Barreto"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "Phenomena Festival 2026 – 15-16"
-   }
-  },
-  {
-   "area": {
-    "o": 0,
     "v": "danca"
    },
    "categoria": {
@@ -1100,32 +1724,12 @@
    "origens": [
     {
      "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-14T23:01:59-03:00",
+     "coletado_em": "2026-12-17T10:22:20-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br/agenda/"
     }
    ],
    "sessoes": [
-    {
-     "ate": {
-      "o": 0,
-      "v": "2026-12-16"
-     },
-     "estreia": {
-      "o": 0,
-      "v": "2026-12-02"
-     },
-     "lugar": "centro-cultural-sao-paulo",
-     "quando": {
-      "o": 0,
-      "obs": "recorrência \"diário\" como o site registra",
-      "v": "Todos os dias, 19:00, de 02/12/2026 a 16/12/2026"
-     },
-     "sala": {
-      "o": 0,
-      "v": "Jardim Sul"
-     }
-    },
     {
      "ate": {
       "o": 0,
@@ -1155,105 +1759,6 @@
     "o": 0,
     "v": "O workshop Passinho Charme, conduzido por Murilo Prado, propõe uma vivência prática de dança a partir dos movimentos e da musicalidade que caracterizam os bailes charme."
    }
-  },
-  {
-   "area": {
-    "o": 0,
-    "v": "cursos"
-   },
-   "categoria": {
-    "o": 0,
-    "v": "Ação Cultural"
-   },
-   "id": "ccsp-curso-teorico-de-perucaria-hair-by-elbe-class",
-   "imagem": {
-    "credito": "Divulgação / Centro Cultural São Paulo",
-    "o": 0,
-    "v": "https://centrocultural.sp.gov.br/wp-content/uploads/2026/10/POST-curso-perucaria-1-768x485.jpg"
-   },
-   "link_fonte": {
-    "o": 0,
-    "v": "https://centrocultural.sp.gov.br/curso-teorico-de-perucaria-hair-by-elbe-class-2/"
-   },
-   "origens": [
-    {
-     "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-14T23:01:59-03:00",
-     "fonte": "ccsp",
-     "url": "https://centrocultural.sp.gov.br/agenda/"
-    }
-   ],
-   "sessoes": [
-    {
-     "ate": {
-      "o": 0,
-      "v": "2026-12-16"
-     },
-     "estreia": {
-      "o": 0,
-      "v": "2026-12-02"
-     },
-     "lugar": "centro-cultural-sao-paulo",
-     "quando": {
-      "o": 0,
-      "obs": "recorrência \"diário\" como o site registra",
-      "v": "Todos os dias, 18:00, de 02/12/2026 a 16/12/2026"
-     },
-     "sala": {
-      "o": 0,
-      "v": "Lab Foto – entrada da Portaria do Foyer"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "Curso Teórico de Perucaria – Hair by Elbe Class"
-   },
-   "trecho": {
-    "o": 0,
-    "v": "O Curso Teórico de Perucaria – Hair by Elbe Class apresenta técnicas de modelagem em perucas sintéticas, materiais utilizados, formas de acesso a esses materiais e dicas sobre perucaria em geral. Voltado a um público…"
-   }
-  },
-  {
-   "area": {
-    "o": 0,
-    "v": "danca"
-   },
-   "id": "ccsp-narrativas-com-a-danca-sem-fronteiras-02-09-e-16-12",
-   "link_fonte": {
-    "o": 0,
-    "v": "https://centrocultural.sp.gov.br/agenda/"
-   },
-   "origens": [
-    {
-     "api": "https://centrocultural.sp.gov.br/wp-json/wp/v2/sessao",
-     "coletado_em": "2026-12-14T23:01:59-03:00",
-     "fonte": "ccsp",
-     "url": "https://centrocultural.sp.gov.br/agenda/"
-    }
-   ],
-   "sessoes": [
-    {
-     "ate": {
-      "o": 0,
-      "v": "2026-12-16"
-     },
-     "estreia": {
-      "o": 0,
-      "v": "2026-12-02"
-     },
-     "lugar": "centro-cultural-sao-paulo",
-     "quando": {
-      "o": 0,
-      "obs": "recorrência \"diário\" como o site registra",
-      "v": "Todos os dias, 15:00, de 02/12/2026 a 16/12/2026"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "Narrativas com a Dança sem Fronteiras – 02, 09 e 16/12"
-   }
   }
  ],
  "lugares": [
@@ -1269,7 +1774,7 @@
    },
    "origens": [
     {
-     "coletado_em": "2026-12-14T23:01:59-03:00",
+     "coletado_em": "2026-12-17T10:22:20-03:00",
      "fonte": "ccsp",
      "url": "https://centrocultural.sp.gov.br"
     }
@@ -1280,7 +1785,7 @@
    }
   }
  ],
- "nota": "488 sessões conferidas",
- "ok": false,
- "rodou_em": "2026-12-16T14:30:15-03:00"
+ "nota": "504 sessões conferidas",
+ "ok": true,
+ "rodou_em": "2026-12-17T10:23:12-03:00"
 }

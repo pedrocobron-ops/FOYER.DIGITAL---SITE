@@ -1,6 +1,5 @@
 {
- "coletado_em": "2026-12-14T23:01:31-03:00",
- "erro": "<urlopen error [Errno 101] Network is unreachable>",
+ "coletado_em": "2026-12-17T10:21:42-03:00",
  "fonte": "museufutebol",
  "itens": [
   {
@@ -21,9 +20,21 @@
    "origens": [
     {
      "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23214",
-     "coletado_em": "2026-12-14T23:01:31-03:00",
+     "coletado_em": "2026-12-17T10:21:42-03:00",
      "fonte": "museufutebol",
      "url": "https://museudofutebol.org.br/evento/encontro-de-colecionadores-de-figurinhas-135/"
+    },
+    {
+     "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23265",
+     "coletado_em": "2026-12-17T10:21:42-03:00",
+     "fonte": "museufutebol",
+     "url": "https://museudofutebol.org.br/evento/encontro-de-colecionadores-de-figurinhas-136/"
+    },
+    {
+     "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23267",
+     "coletado_em": "2026-12-17T10:21:42-03:00",
+     "fonte": "museufutebol",
+     "url": "https://museudofutebol.org.br/evento/encontro-de-colecionadores-de-figurinhas-137/"
     }
    ],
    "sessoes": [
@@ -47,6 +58,52 @@
      },
      "sala": {
       "o": 0,
+      "v": "Área externa do Museu do Futebol"
+     }
+    },
+    {
+     "fim": {
+      "o": 1,
+      "v": "2027-01-23T13:00"
+     },
+     "inicio": {
+      "o": 1,
+      "v": "2027-01-23T09:00"
+     },
+     "link": {
+      "o": 1,
+      "v": "https://museudofutebol.org.br/evento/encontro-de-colecionadores-de-figurinhas-136/"
+     },
+     "lugar": "museu-do-futebol",
+     "preco": {
+      "o": 1,
+      "v": "Livre"
+     },
+     "sala": {
+      "o": 1,
+      "v": "Área externa do Museu do Futebol"
+     }
+    },
+    {
+     "fim": {
+      "o": 2,
+      "v": "2027-01-31T13:00"
+     },
+     "inicio": {
+      "o": 2,
+      "v": "2027-01-31T09:00"
+     },
+     "link": {
+      "o": 2,
+      "v": "https://museudofutebol.org.br/evento/encontro-de-colecionadores-de-figurinhas-137/"
+     },
+     "lugar": "museu-do-futebol",
+     "preco": {
+      "o": 2,
+      "v": "Livre"
+     },
+     "sala": {
+      "o": 2,
       "v": "Área externa do Museu do Futebol"
      }
     }
@@ -78,49 +135,49 @@
    "origens": [
     {
      "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23212",
-     "coletado_em": "2026-12-14T23:01:31-03:00",
+     "coletado_em": "2026-12-17T10:21:42-03:00",
      "fonte": "museufutebol",
      "url": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-367/"
     },
     {
      "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23218",
-     "coletado_em": "2026-12-14T23:01:31-03:00",
+     "coletado_em": "2026-12-17T10:21:42-03:00",
      "fonte": "museufutebol",
      "url": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-368/"
     },
     {
      "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23220",
-     "coletado_em": "2026-12-14T23:01:31-03:00",
+     "coletado_em": "2026-12-17T10:21:42-03:00",
      "fonte": "museufutebol",
      "url": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-369/"
     },
     {
      "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23222",
-     "coletado_em": "2026-12-14T23:01:31-03:00",
+     "coletado_em": "2026-12-17T10:21:42-03:00",
      "fonte": "museufutebol",
      "url": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-370/"
     },
     {
      "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23228",
-     "coletado_em": "2026-12-14T23:01:31-03:00",
+     "coletado_em": "2026-12-17T10:21:42-03:00",
      "fonte": "museufutebol",
      "url": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-372/"
     },
     {
      "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23224",
-     "coletado_em": "2026-12-14T23:01:31-03:00",
+     "coletado_em": "2026-12-17T10:21:42-03:00",
      "fonte": "museufutebol",
      "url": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-371/"
     },
     {
      "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23232",
-     "coletado_em": "2026-12-14T23:01:31-03:00",
+     "coletado_em": "2026-12-17T10:21:42-03:00",
      "fonte": "museufutebol",
      "url": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-374/"
     },
     {
      "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23230",
-     "coletado_em": "2026-12-14T23:01:31-03:00",
+     "coletado_em": "2026-12-17T10:21:42-03:00",
      "fonte": "museufutebol",
      "url": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-373/"
     }
@@ -302,7 +359,7 @@
    },
    "origens": [
     {
-     "coletado_em": "2026-12-14T23:01:31-03:00",
+     "coletado_em": "2026-12-17T10:21:42-03:00",
      "fonte": "museufutebol",
      "url": "https://www.museudofutebol.org.br"
     }
@@ -313,7 +370,7 @@
    }
   }
  ],
- "nota": "9 sessões nos próximos 45 dias",
- "ok": false,
- "rodou_em": "2026-12-16T14:27:21-03:00"
+ "nota": "11 sessões nos próximos 45 dias",
+ "ok": true,
+ "rodou_em": "2026-12-17T10:21:42-03:00"
 }

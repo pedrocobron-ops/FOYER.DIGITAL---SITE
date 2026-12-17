@@ -1,106 +1,7 @@
 {
- "coletado_em": "2026-12-14T23:00:39-03:00",
- "erro": "Expecting value: line 1 column 1 (char 0)",
+ "coletado_em": "2026-12-17T10:20:51-03:00",
  "fonte": "cinemateca",
  "itens": [
-  {
-   "area": {
-    "o": 0,
-    "v": "cinema"
-   },
-   "categoria": {
-    "o": 0,
-    "v": "Sessão"
-   },
-   "id": "cinemateca-a-paixao-de-joana-darc",
-   "imagem": {
-    "credito": "Divulgação / Cinemateca Brasileira",
-    "o": 0,
-    "v": "https://cinemateca.org.br/wp-content/uploads/2026/11/images-original-768x576.webp"
-   },
-   "link_fonte": {
-    "o": 0,
-    "v": "https://cinemateca.org.br/exibicao/a-paixao-de-joana-darc/"
-   },
-   "origens": [
-    {
-     "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67371",
-     "coletado_em": "2026-12-14T23:00:39-03:00",
-     "fonte": "cinemateca",
-     "url": "https://cinemateca.org.br/exibicao/a-paixao-de-joana-darc/"
-    }
-   ],
-   "sessoes": [
-    {
-     "inicio": {
-      "o": 0,
-      "v": "2026-12-15T20:00"
-     },
-     "link": {
-      "o": 0,
-      "v": "https://cinemateca.org.br/exibicao/a-paixao-de-joana-darc/"
-     },
-     "lugar": "cinemateca-brasileira",
-     "sala": {
-      "o": 0,
-      "v": "Espaço Alberto Cavalcanti / Área Externa"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "A PAIXÃO DE JOANA D’ARC"
-   }
-  },
-  {
-   "area": {
-    "o": 0,
-    "v": "cinema"
-   },
-   "categoria": {
-    "o": 0,
-    "v": "Sessão"
-   },
-   "id": "cinemateca-sede-de-amar-capuzes-negros",
-   "imagem": {
-    "credito": "Divulgação / Cinemateca Brasileira",
-    "o": 0,
-    "v": "https://cinemateca.org.br/wp-content/uploads/2026/11/cbs_id_sede_de_amar_capuzes_negros-scaled-e1796410181906-768x805.jpg"
-   },
-   "link_fonte": {
-    "o": 0,
-    "v": "https://cinemateca.org.br/exibicao/sede-de-amar-capuzes-negros/"
-   },
-   "origens": [
-    {
-     "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67954",
-     "coletado_em": "2026-12-14T23:00:39-03:00",
-     "fonte": "cinemateca",
-     "url": "https://cinemateca.org.br/exibicao/sede-de-amar-capuzes-negros/"
-    }
-   ],
-   "sessoes": [
-    {
-     "inicio": {
-      "o": 0,
-      "v": "2026-12-16T19:30"
-     },
-     "link": {
-      "o": 0,
-      "v": "https://cinemateca.org.br/exibicao/sede-de-amar-capuzes-negros/"
-     },
-     "lugar": "cinemateca-brasileira",
-     "sala": {
-      "o": 0,
-      "v": "Sala Grande Otelo"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "SEDE DE AMAR – CAPUZES NEGROS"
-   }
-  },
   {
    "area": {
     "o": 0,
@@ -118,7 +19,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67573",
-     "coletado_em": "2026-12-14T23:00:39-03:00",
+     "coletado_em": "2026-12-17T10:20:51-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/sessao-dupla-esta-rua-tao-augusta-e-audacia/"
     }
@@ -162,7 +63,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67575",
-     "coletado_em": "2026-12-14T23:00:39-03:00",
+     "coletado_em": "2026-12-17T10:20:51-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/as-libertinas/"
     }
@@ -206,7 +107,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67577",
-     "coletado_em": "2026-12-14T23:00:39-03:00",
+     "coletado_em": "2026-12-17T10:20:51-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/sessao-dupla-esta-rua-tao-augusta-e-lilian-m-confissoes-amorosas-relatorio-confidencial-2/"
     }
@@ -250,7 +151,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67579",
-     "coletado_em": "2026-12-14T23:00:39-03:00",
+     "coletado_em": "2026-12-17T10:20:51-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/sessao-dupla-sangue-corsario-e-alma-corsaria-2/"
     }
@@ -294,7 +195,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67581",
-     "coletado_em": "2026-12-14T23:00:39-03:00",
+     "coletado_em": "2026-12-17T10:20:51-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/sessao-dupla-olhar-e-sensacao-e-filme-demencia-2/"
     }
@@ -338,7 +239,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67583",
-     "coletado_em": "2026-12-14T23:00:39-03:00",
+     "coletado_em": "2026-12-17T10:20:51-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/sessao-dupla-equilibrio-e-graca-e-bens-confiscados-2/"
     }
@@ -382,7 +283,7 @@
    "origens": [
     {
      "api": "https://cinemateca.org.br/wp-json/tribe/events/v1/events/67585",
-     "coletado_em": "2026-12-14T23:00:39-03:00",
+     "coletado_em": "2026-12-17T10:20:51-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br/exibicao/dois-corregos-verdades-submersas-no-tempo/"
     }
@@ -423,7 +324,7 @@
    },
    "origens": [
     {
-     "coletado_em": "2026-12-14T23:00:39-03:00",
+     "coletado_em": "2026-12-17T10:20:51-03:00",
      "fonte": "cinemateca",
      "url": "https://cinemateca.org.br"
     }
@@ -434,7 +335,7 @@
    }
   }
  ],
- "nota": "9 sessões nos próximos 45 dias",
- "ok": false,
- "rodou_em": "2026-12-16T14:22:45-03:00"
+ "nota": "7 sessões nos próximos 45 dias",
+ "ok": true,
+ "rodou_em": "2026-12-17T10:20:51-03:00"
 }
