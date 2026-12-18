@@ -1,8 +1,480 @@
 {
- "coletado_em": "2026-12-16T14:27:40-03:00",
- "erro": "nenhum filme lido: o formato da página pode ter mudado",
+ "coletado_em": "2026-12-18T09:58:05-03:00",
  "fonte": "belasartes",
  "itens": [
+  {
+   "area": {
+    "o": 0,
+    "v": "cinema"
+   },
+   "categoria": {
+    "o": 0,
+    "v": "Ficção Científica"
+   },
+   "ficha": {
+    "o": 0,
+    "v": "Direção: Denis Villeneuve | EUA"
+   },
+   "id": "belasartes-duna-parte-tres",
+   "imagem": {
+    "credito": "Cartaz / Divulgação / Cine Belas Artes",
+    "o": 0,
+    "v": "https://nyc3.digitaloceanspaces.com/assets.cinebelasartes.com.br/wp-content/uploads/2026/12/duna-parte-tres-1.jpg"
+   },
+   "link_fonte": {
+    "o": 0,
+    "v": "https://www.cinebelasartes.com.br/filme/duna-parte-tres/"
+   },
+   "origens": [
+    {
+     "coletado_em": "2026-12-18T09:58:05-03:00",
+     "fonte": "belasartes",
+     "url": "https://www.cinebelasartes.com.br/"
+    }
+   ],
+   "sessoes": [
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "14 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 150
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/duna-parte-tres/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-18T13:00"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 1 - Leon Cakoff"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "14 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 150
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/duna-parte-tres/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-18T16:00"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 1 - Leon Cakoff"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "14 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 150
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/duna-parte-tres/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-18T19:20"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 1 - Leon Cakoff"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "14 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 150
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/duna-parte-tres/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-19T13:00"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 1 - Leon Cakoff"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "14 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 150
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/duna-parte-tres/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-19T16:00"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 1 - Leon Cakoff"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "14 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 150
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/duna-parte-tres/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-19T19:20"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 1 - Leon Cakoff"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "14 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 150
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/duna-parte-tres/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-20T13:00"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 1 - Leon Cakoff"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "14 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 150
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/duna-parte-tres/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-20T16:00"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 1 - Leon Cakoff"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "14 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 150
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/duna-parte-tres/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-20T19:20"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 1 - Leon Cakoff"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "14 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 150
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/duna-parte-tres/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-21T13:00"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 1 - Leon Cakoff"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "14 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 150
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/duna-parte-tres/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-21T16:00"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 1 - Leon Cakoff"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "14 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 150
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/duna-parte-tres/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-21T19:20"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 1 - Leon Cakoff"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "14 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 150
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/duna-parte-tres/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-22T13:00"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 1 - Leon Cakoff"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "14 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 150
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/duna-parte-tres/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-22T16:00"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 1 - Leon Cakoff"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "14 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 150
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/duna-parte-tres/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-22T19:20"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 1 - Leon Cakoff"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "14 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 150
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/duna-parte-tres/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-23T13:00"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 1 - Leon Cakoff"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "14 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 150
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/duna-parte-tres/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-23T16:00"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 1 - Leon Cakoff"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "14 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 150
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/duna-parte-tres/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-23T19:20"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 1 - Leon Cakoff"
+     }
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "Duna: Parte Três"
+   },
+   "trecho": {
+    "o": 0,
+    "v": "Quase duas décadas depois de assumir o controle do Império, Paul Atreides governa como um imperador implacável e precisa enfrentar as consequências de seu reinado. Enquanto antigos aliados retornam, novas ameaças surgem…"
+   }
+  },
   {
    "area": {
     "o": 0,
@@ -28,7 +500,7 @@
    },
    "origens": [
     {
-     "coletado_em": "2026-12-16T14:27:40-03:00",
+     "coletado_em": "2026-12-18T09:58:05-03:00",
      "fonte": "belasartes",
      "url": "https://www.cinebelasartes.com.br/"
     }
@@ -50,12 +522,12 @@
      "inicio": {
       "o": 0,
       "obs": "ano deduzido: o site escreve dia/mês",
-      "v": "2026-12-16T15:30"
+      "v": "2026-12-18T15:30"
      },
      "lugar": "cine-belas-artes",
      "sala": {
       "o": 0,
-      "v": "Sala 1 - Leon Cakoff"
+      "v": "Sala 2 - Carmen Miranda"
      }
     },
     {
@@ -74,12 +546,228 @@
      "inicio": {
       "o": 0,
       "obs": "ano deduzido: o site escreve dia/mês",
-      "v": "2026-12-16T19:00"
+      "v": "2026-12-18T19:00"
      },
      "lugar": "cine-belas-artes",
      "sala": {
       "o": 0,
-      "v": "Sala 1 - Leon Cakoff"
+      "v": "Sala 2 - Carmen Miranda"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "18 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 174
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/tudo-pode-ser-visto/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-19T15:30"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 2 - Carmen Miranda"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "18 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 174
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/tudo-pode-ser-visto/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-19T19:00"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 2 - Carmen Miranda"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "18 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 174
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/tudo-pode-ser-visto/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-20T19:00"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 2 - Carmen Miranda"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "18 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 174
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/tudo-pode-ser-visto/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-21T15:30"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 2 - Carmen Miranda"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "18 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 174
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/tudo-pode-ser-visto/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-21T19:00"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 2 - Carmen Miranda"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "18 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 174
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/tudo-pode-ser-visto/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-22T15:30"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 2 - Carmen Miranda"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "18 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 174
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/tudo-pode-ser-visto/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-22T19:00"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 2 - Carmen Miranda"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "18 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 174
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/tudo-pode-ser-visto/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-23T15:30"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 2 - Carmen Miranda"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "18 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 174
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/tudo-pode-ser-visto/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-23T19:00"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 2 - Carmen Miranda"
      }
     }
    ],
@@ -99,25 +787,25 @@
    },
    "categoria": {
     "o": 0,
-    "v": "Drama"
+    "v": "Documentário"
    },
    "ficha": {
     "o": 0,
-    "v": "Direção: Beth de Araújo | EUA"
+    "v": "Direção: Gustavo Ribeiro | Brasil"
    },
-   "id": "belasartes-josephine-fragmentos-de-um-crime",
+   "id": "belasartes-intervencao",
    "imagem": {
     "credito": "Cartaz / Divulgação / Cine Belas Artes",
     "o": 0,
-    "v": "https://nyc3.digitaloceanspaces.com/assets.cinebelasartes.com.br/wp-content/uploads/2026/11/josephine-1.png"
+    "v": "https://nyc3.digitaloceanspaces.com/assets.cinebelasartes.com.br/wp-content/uploads/2026/12/intervencao-1.png"
    },
    "link_fonte": {
     "o": 0,
-    "v": "https://www.cinebelasartes.com.br/filme/josephine-fragmentos-de-um-crime/"
+    "v": "https://www.cinebelasartes.com.br/filme/intervencao/"
    },
    "origens": [
     {
-     "coletado_em": "2026-12-16T14:27:40-03:00",
+     "coletado_em": "2026-12-18T09:58:05-03:00",
      "fonte": "belasartes",
      "url": "https://www.cinebelasartes.com.br/"
     }
@@ -126,220 +814,131 @@
     {
      "classificacao": {
       "o": 0,
-      "v": "16 anos"
+      "v": "12 anos"
      },
      "duracao_min": {
       "o": 0,
-      "v": 119
+      "v": 96
      },
      "ingresso": {
       "o": 0,
-      "v": "https://www.cinebelasartes.com.br/filme/josephine-fragmentos-de-um-crime/"
+      "v": "https://www.cinebelasartes.com.br/filme/intervencao/"
      },
      "inicio": {
       "o": 0,
       "obs": "ano deduzido: o site escreve dia/mês",
-      "v": "2026-12-16T13:00"
+      "v": "2026-12-18T13:30"
      },
      "lugar": "cine-belas-artes",
      "sala": {
       "o": 0,
-      "v": "Sala 1 - Leon Cakoff"
+      "v": "Sala 2 - Carmen Miranda"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "12 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 96
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/intervencao/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-19T13:30"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 2 - Carmen Miranda"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "12 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 96
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/intervencao/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-21T13:30"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 2 - Carmen Miranda"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "12 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 96
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/intervencao/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-22T13:30"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 2 - Carmen Miranda"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "12 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 96
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/intervencao/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-23T13:30"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 2 - Carmen Miranda"
      }
     }
    ],
    "titulo": {
     "o": 0,
-    "v": "Josephine: Fragmentos de um Crime"
+    "v": "Intervenção"
    },
    "trecho": {
     "o": 0,
-    "v": "Depois de testemunhar acidentalmente um crime violento, Josephine, uma menina de 8 anos, procura formas de se sentir segura, enquanto os adultos ao seu redor são incapazes de consolá-la."
-   }
-  },
-  {
-   "area": {
-    "o": 0,
-    "v": "cinema"
-   },
-   "categoria": {
-    "o": 0,
-    "v": "Comédia"
-   },
-   "ficha": {
-    "o": 0,
-    "v": "Direção: Riccardo Milani | Itália"
-   },
-   "id": "belasartes-a-ultima-praia",
-   "imagem": {
-    "credito": "Cartaz / Divulgação / Cine Belas Artes",
-    "o": 0,
-    "v": "https://nyc3.digitaloceanspaces.com/assets.cinebelasartes.com.br/wp-content/uploads/2026/12/A-ULTIMA-PRAi_CARTAZ-DIGITAL-1-400x600.jpg"
-   },
-   "link_fonte": {
-    "o": 0,
-    "v": "https://www.cinebelasartes.com.br/filme/a-ultima-praia/"
-   },
-   "origens": [
-    {
-     "coletado_em": "2026-12-16T14:27:40-03:00",
-     "fonte": "belasartes",
-     "url": "https://www.cinebelasartes.com.br/"
-    }
-   ],
-   "sessoes": [
-    {
-     "classificacao": {
-      "o": 0,
-      "v": "10 anos"
-     },
-     "duracao_min": {
-      "o": 0,
-      "v": 118
-     },
-     "ingresso": {
-      "o": 0,
-      "v": "https://www.cinebelasartes.com.br/filme/a-ultima-praia/"
-     },
-     "inicio": {
-      "o": 0,
-      "obs": "ano deduzido: o site escreve dia/mês",
-      "v": "2026-12-16T13:50"
-     },
-     "lugar": "cine-belas-artes",
-     "sala": {
-      "o": 0,
-      "v": "Sala 2 - Carmen Miranda"
-     }
-    },
-    {
-     "classificacao": {
-      "o": 0,
-      "v": "10 anos"
-     },
-     "duracao_min": {
-      "o": 0,
-      "v": 118
-     },
-     "ingresso": {
-      "o": 0,
-      "v": "https://www.cinebelasartes.com.br/filme/a-ultima-praia/"
-     },
-     "inicio": {
-      "o": 0,
-      "obs": "ano deduzido: o site escreve dia/mês",
-      "v": "2026-12-16T16:10"
-     },
-     "lugar": "cine-belas-artes",
-     "sala": {
-      "o": 0,
-      "v": "Sala 2 - Carmen Miranda"
-     }
-    },
-    {
-     "classificacao": {
-      "o": 0,
-      "v": "10 anos"
-     },
-     "duracao_min": {
-      "o": 0,
-      "v": 118
-     },
-     "ingresso": {
-      "o": 0,
-      "v": "https://www.cinebelasartes.com.br/filme/a-ultima-praia/"
-     },
-     "inicio": {
-      "o": 0,
-      "obs": "ano deduzido: o site escreve dia/mês",
-      "v": "2026-12-16T18:30"
-     },
-     "lugar": "cine-belas-artes",
-     "sala": {
-      "o": 0,
-      "v": "Sala 2 - Carmen Miranda"
-     }
-    },
-    {
-     "classificacao": {
-      "o": 0,
-      "v": "10 anos"
-     },
-     "duracao_min": {
-      "o": 0,
-      "v": 118
-     },
-     "ingresso": {
-      "o": 0,
-      "v": "https://www.cinebelasartes.com.br/filme/a-ultima-praia/"
-     },
-     "inicio": {
-      "o": 0,
-      "obs": "ano deduzido: o site escreve dia/mês",
-      "v": "2026-12-16T20:50"
-     },
-     "lugar": "cine-belas-artes",
-     "sala": {
-      "o": 0,
-      "v": "Sala 2 - Carmen Miranda"
-     }
-    },
-    {
-     "classificacao": {
-      "o": 0,
-      "v": "10 anos"
-     },
-     "duracao_min": {
-      "o": 0,
-      "v": 118
-     },
-     "ingresso": {
-      "o": 0,
-      "v": "https://www.cinebelasartes.com.br/filme/a-ultima-praia/"
-     },
-     "inicio": {
-      "o": 0,
-      "obs": "ano deduzido: o site escreve dia/mês",
-      "v": "2026-12-16T17:50"
-     },
-     "lugar": "cine-belas-artes",
-     "sala": {
-      "o": 0,
-      "v": "Sala 3 - Rubens Ewald Filho"
-     }
-    },
-    {
-     "classificacao": {
-      "o": 0,
-      "v": "10 anos"
-     },
-     "duracao_min": {
-      "o": 0,
-      "v": 118
-     },
-     "ingresso": {
-      "o": 0,
-      "v": "https://www.cinebelasartes.com.br/filme/a-ultima-praia/"
-     },
-     "inicio": {
-      "o": 0,
-      "obs": "ano deduzido: o site escreve dia/mês",
-      "v": "2026-12-16T18:20"
-     },
-     "lugar": "cine-belas-artes",
-     "sala": {
-      "o": 0,
-      "v": "Sala 6 - Léo Mendes"
-     }
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "A Última Praia"
-   },
-   "trecho": {
-    "o": 0,
-    "v": "Comédia baseada em história real sobre um pastor da Sardenha que desafia um poderoso grupo imobiliário que oferece milhões por sua terra. A intenção é construir um resort de luxo, mas ele se recusa a vender e acaba…"
+    "v": "Filmado ao longo de quatro anos, Intervenção acompanha o cotidiano dos moradores de uma comunidade, formada por duas favelas e um conjunto habitacional na zona oeste de São Paulo, que luta para ser urbanizada. Porém,…"
    }
   },
   {
@@ -367,7 +966,7 @@
    },
    "origens": [
     {
-     "coletado_em": "2026-12-16T14:27:40-03:00",
+     "coletado_em": "2026-12-18T09:58:05-03:00",
      "fonte": "belasartes",
      "url": "https://www.cinebelasartes.com.br/"
     }
@@ -389,7 +988,7 @@
      "inicio": {
       "o": 0,
       "obs": "ano deduzido: o site escreve dia/mês",
-      "v": "2026-12-16T14:30"
+      "v": "2026-12-18T16:30"
      },
      "lugar": "cine-belas-artes",
      "sala": {
@@ -413,7 +1012,7 @@
      "inicio": {
       "o": 0,
       "obs": "ano deduzido: o site escreve dia/mês",
-      "v": "2026-12-16T16:00"
+      "v": "2026-12-18T18:20"
      },
      "lugar": "cine-belas-artes",
      "sala": {
@@ -437,7 +1036,7 @@
      "inicio": {
       "o": 0,
       "obs": "ano deduzido: o site escreve dia/mês",
-      "v": "2026-12-16T16:30"
+      "v": "2026-12-18T20:30"
      },
      "lugar": "cine-belas-artes",
      "sala": {
@@ -461,7 +1060,7 @@
      "inicio": {
       "o": 0,
       "obs": "ano deduzido: o site escreve dia/mês",
-      "v": "2026-12-16T18:30"
+      "v": "2026-12-19T14:30"
      },
      "lugar": "cine-belas-artes",
      "sala": {
@@ -485,7 +1084,439 @@
      "inicio": {
       "o": 0,
       "obs": "ano deduzido: o site escreve dia/mês",
-      "v": "2026-12-16T20:30"
+      "v": "2026-12-19T16:30"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 3 - Rubens Ewald Filho"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "14 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 93
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/feito-pipa/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-19T18:20"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 3 - Rubens Ewald Filho"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "14 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 93
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/feito-pipa/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-19T20:30"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 3 - Rubens Ewald Filho"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "14 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 93
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/feito-pipa/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-20T14:30"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 3 - Rubens Ewald Filho"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "14 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 93
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/feito-pipa/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-20T16:30"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 3 - Rubens Ewald Filho"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "14 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 93
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/feito-pipa/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-20T18:20"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 3 - Rubens Ewald Filho"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "14 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 93
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/feito-pipa/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-20T20:30"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 3 - Rubens Ewald Filho"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "14 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 93
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/feito-pipa/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-21T14:30"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 3 - Rubens Ewald Filho"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "14 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 93
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/feito-pipa/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-21T16:30"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 3 - Rubens Ewald Filho"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "14 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 93
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/feito-pipa/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-21T18:20"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 3 - Rubens Ewald Filho"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "14 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 93
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/feito-pipa/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-21T20:30"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 3 - Rubens Ewald Filho"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "14 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 93
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/feito-pipa/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-22T14:30"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 3 - Rubens Ewald Filho"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "14 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 93
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/feito-pipa/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-22T16:30"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 3 - Rubens Ewald Filho"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "14 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 93
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/feito-pipa/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-22T18:20"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 3 - Rubens Ewald Filho"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "14 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 93
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/feito-pipa/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-22T20:30"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 3 - Rubens Ewald Filho"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "14 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 93
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/feito-pipa/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-23T14:30"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 3 - Rubens Ewald Filho"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "14 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 93
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/feito-pipa/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-23T16:30"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 3 - Rubens Ewald Filho"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "14 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 93
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/feito-pipa/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-23T18:20"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 3 - Rubens Ewald Filho"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "14 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 93
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/feito-pipa/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-23T20:30"
      },
      "lugar": "cine-belas-artes",
      "sala": {
@@ -510,25 +1541,25 @@
    },
    "categoria": {
     "o": 0,
-    "v": "Drama"
+    "v": "Comédia"
    },
    "ficha": {
     "o": 0,
-    "v": "Direção: Andrey Zvyagintsev | Alemanha"
+    "v": "Direção: Riccardo Milani | Itália"
    },
-   "id": "belasartes-minotauro",
+   "id": "belasartes-a-ultima-praia",
    "imagem": {
     "credito": "Cartaz / Divulgação / Cine Belas Artes",
     "o": 0,
-    "v": "https://nyc3.digitaloceanspaces.com/assets.cinebelasartes.com.br/wp-content/uploads/2026/12/minotauro-1.png"
+    "v": "https://nyc3.digitaloceanspaces.com/assets.cinebelasartes.com.br/wp-content/uploads/2026/12/A-ULTIMA-PRAi_CARTAZ-DIGITAL-1-400x600.jpg"
    },
    "link_fonte": {
     "o": 0,
-    "v": "https://www.cinebelasartes.com.br/filme/minotauro/"
+    "v": "https://www.cinebelasartes.com.br/filme/a-ultima-praia/"
    },
    "origens": [
     {
-     "coletado_em": "2026-12-16T14:27:40-03:00",
+     "coletado_em": "2026-12-18T09:58:05-03:00",
      "fonte": "belasartes",
      "url": "https://www.cinebelasartes.com.br/"
     }
@@ -537,20 +1568,20 @@
     {
      "classificacao": {
       "o": 0,
-      "v": "14 anos"
+      "v": "10 anos"
      },
      "duracao_min": {
       "o": 0,
-      "v": 135
+      "v": 118
      },
      "ingresso": {
       "o": 0,
-      "v": "https://www.cinebelasartes.com.br/filme/minotauro/"
+      "v": "https://www.cinebelasartes.com.br/filme/a-ultima-praia/"
      },
      "inicio": {
       "o": 0,
       "obs": "ano deduzido: o site escreve dia/mês",
-      "v": "2026-12-16T13:10"
+      "v": "2026-12-18T13:50"
      },
      "lugar": "cine-belas-artes",
      "sala": {
@@ -561,20 +1592,20 @@
     {
      "classificacao": {
       "o": 0,
-      "v": "14 anos"
+      "v": "10 anos"
      },
      "duracao_min": {
       "o": 0,
-      "v": 135
+      "v": 118
      },
      "ingresso": {
       "o": 0,
-      "v": "https://www.cinebelasartes.com.br/filme/minotauro/"
+      "v": "https://www.cinebelasartes.com.br/filme/a-ultima-praia/"
      },
      "inicio": {
       "o": 0,
       "obs": "ano deduzido: o site escreve dia/mês",
-      "v": "2026-12-16T15:50"
+      "v": "2026-12-18T16:10"
      },
      "lugar": "cine-belas-artes",
      "sala": {
@@ -585,20 +1616,452 @@
     {
      "classificacao": {
       "o": 0,
-      "v": "14 anos"
+      "v": "10 anos"
      },
      "duracao_min": {
       "o": 0,
-      "v": 135
+      "v": 118
      },
      "ingresso": {
       "o": 0,
-      "v": "https://www.cinebelasartes.com.br/filme/minotauro/"
+      "v": "https://www.cinebelasartes.com.br/filme/a-ultima-praia/"
      },
      "inicio": {
       "o": 0,
       "obs": "ano deduzido: o site escreve dia/mês",
-      "v": "2026-12-16T20:40"
+      "v": "2026-12-18T18:30"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 4 - Helena Ignez"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "10 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 118
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/a-ultima-praia/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-19T13:50"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 4 - Helena Ignez"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "10 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 118
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/a-ultima-praia/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-19T16:10"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 4 - Helena Ignez"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "10 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 118
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/a-ultima-praia/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-19T18:30"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 4 - Helena Ignez"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "10 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 118
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/a-ultima-praia/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-20T13:50"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 4 - Helena Ignez"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "10 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 118
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/a-ultima-praia/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-20T16:10"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 4 - Helena Ignez"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "10 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 118
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/a-ultima-praia/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-20T18:30"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 4 - Helena Ignez"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "10 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 118
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/a-ultima-praia/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-21T13:50"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 4 - Helena Ignez"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "10 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 118
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/a-ultima-praia/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-21T16:10"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 4 - Helena Ignez"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "10 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 118
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/a-ultima-praia/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-21T18:30"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 4 - Helena Ignez"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "10 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 118
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/a-ultima-praia/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-22T13:30"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 4 - Helena Ignez"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "10 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 118
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/a-ultima-praia/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-22T15:50"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 4 - Helena Ignez"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "10 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 118
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/a-ultima-praia/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-22T18:10"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 4 - Helena Ignez"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "10 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 118
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/a-ultima-praia/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-23T13:30"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 4 - Helena Ignez"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "10 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 118
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/a-ultima-praia/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-23T13:50"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 4 - Helena Ignez"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "10 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 118
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/a-ultima-praia/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-23T15:50"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 4 - Helena Ignez"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "10 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 118
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/a-ultima-praia/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-23T16:10"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 4 - Helena Ignez"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "10 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 118
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/a-ultima-praia/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-23T18:10"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 4 - Helena Ignez"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "10 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 118
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/a-ultima-praia/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-23T18:30"
      },
      "lugar": "cine-belas-artes",
      "sala": {
@@ -609,11 +2072,11 @@
    ],
    "titulo": {
     "o": 0,
-    "v": "Minotauro"
+    "v": "A Última Praia"
    },
    "trecho": {
     "o": 0,
-    "v": "Rússia, 2022. Quando Gleb, um diretor de empresa bem-sucedido, se vê sitiado por pressões corporativas crescentes e por um mundo cada vez mais instável, o colapso de sua vida cuidadosamente organizada acelera rumo à…"
+    "v": "Comédia baseada em história real sobre um pastor da Sardenha que desafia um poderoso grupo imobiliário que oferece milhões por sua terra. A intenção é construir um resort de luxo, mas ele se recusa a vender e acaba…"
    }
   },
   {
@@ -623,25 +2086,25 @@
    },
    "categoria": {
     "o": 0,
-    "v": "Romance"
+    "v": "Drama"
    },
    "ficha": {
     "o": 0,
-    "v": "Direção: Adrian Chiarella | Austrália"
+    "v": "Direção: Lukas Dhont | Bélgica"
    },
-   "id": "belasartes-leviticus-ritual-de-sangue",
+   "id": "belasartes-covarde",
    "imagem": {
     "credito": "Cartaz / Divulgação / Cine Belas Artes",
     "o": 0,
-    "v": "https://nyc3.digitaloceanspaces.com/assets.cinebelasartes.com.br/wp-content/uploads/2026/11/leviticus_poster_21x30-1.jpg"
+    "v": "https://nyc3.digitaloceanspaces.com/assets.cinebelasartes.com.br/wp-content/uploads/2026/12/covarde-1.jpg"
    },
    "link_fonte": {
     "o": 0,
-    "v": "https://www.cinebelasartes.com.br/filme/leviticus-ritual-de-sangue/"
+    "v": "https://www.cinebelasartes.com.br/filme/covarde/"
    },
    "origens": [
     {
-     "coletado_em": "2026-12-16T14:27:40-03:00",
+     "coletado_em": "2026-12-18T09:58:05-03:00",
      "fonte": "belasartes",
      "url": "https://www.cinebelasartes.com.br/"
     }
@@ -654,16 +2117,112 @@
      },
      "duracao_min": {
       "o": 0,
-      "v": 88
+      "v": 128
      },
      "ingresso": {
       "o": 0,
-      "v": "https://www.cinebelasartes.com.br/filme/leviticus-ritual-de-sangue/"
+      "v": "https://www.cinebelasartes.com.br/filme/covarde/"
      },
      "inicio": {
       "o": 0,
       "obs": "ano deduzido: o site escreve dia/mês",
-      "v": "2026-12-16T18:40"
+      "v": "2026-12-18T20:50"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 4 - Helena Ignez"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "16 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 128
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/covarde/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-19T20:50"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 4 - Helena Ignez"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "16 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 128
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/covarde/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-20T20:50"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 4 - Helena Ignez"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "16 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 128
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/covarde/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-21T20:50"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 4 - Helena Ignez"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "16 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 128
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/covarde/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-23T20:50"
      },
      "lugar": "cine-belas-artes",
      "sala": {
@@ -674,11 +2233,11 @@
    ],
    "titulo": {
     "o": 0,
-    "v": "Leviticus: Ritual de Sangue"
+    "v": "Covarde"
    },
    "trecho": {
     "o": 0,
-    "v": "Dois adolescentes precisam escapar de um monstro violento capaz de se transformar na pessoa que a vítima mais deseja no mundo. Por estarem apaixonados, a criatura assume a aparência de um para atrair o outro,…"
+    "v": "Em 1916, em plena Primeira Guerra Mundial, o jovem soldado belga Pierre é enviado para o brutal front de batalha das trincheiras. Para tentar manter a sanidade, ele decide juntar-se a uma trupe de teatro improvisada nos…"
    }
   },
   {
@@ -706,7 +2265,7 @@
    },
    "origens": [
     {
-     "coletado_em": "2026-12-16T14:27:40-03:00",
+     "coletado_em": "2026-12-18T09:58:05-03:00",
      "fonte": "belasartes",
      "url": "https://www.cinebelasartes.com.br/"
     }
@@ -728,7 +2287,7 @@
      "inicio": {
       "o": 0,
       "obs": "ano deduzido: o site escreve dia/mês",
-      "v": "2026-12-16T13:00"
+      "v": "2026-12-18T13:00"
      },
      "lugar": "cine-belas-artes",
      "sala": {
@@ -752,7 +2311,103 @@
      "inicio": {
       "o": 0,
       "obs": "ano deduzido: o site escreve dia/mês",
-      "v": "2026-12-16T20:30"
+      "v": "2026-12-19T13:00"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 5 - Luiz Carlos Merten"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "14 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 100
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/o-sertao-das-nossas-memorias/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-20T13:00"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 5 - Luiz Carlos Merten"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "14 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 100
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/o-sertao-das-nossas-memorias/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-21T13:00"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 5 - Luiz Carlos Merten"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "14 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 100
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/o-sertao-das-nossas-memorias/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-22T13:00"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 5 - Luiz Carlos Merten"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "14 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 100
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/o-sertao-das-nossas-memorias/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-23T13:00"
      },
      "lugar": "cine-belas-artes",
      "sala": {
@@ -795,7 +2450,7 @@
    },
    "origens": [
     {
-     "coletado_em": "2026-12-16T14:27:40-03:00",
+     "coletado_em": "2026-12-18T09:58:05-03:00",
      "fonte": "belasartes",
      "url": "https://www.cinebelasartes.com.br/"
     }
@@ -817,7 +2472,127 @@
      "inicio": {
       "o": 0,
       "obs": "ano deduzido: o site escreve dia/mês",
-      "v": "2026-12-16T16:20"
+      "v": "2026-12-18T16:20"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 5 - Luiz Carlos Merten"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "12 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 116
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/100-dias/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-19T16:20"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 5 - Luiz Carlos Merten"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "12 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 116
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/100-dias/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-20T16:20"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 5 - Luiz Carlos Merten"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "12 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 116
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/100-dias/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-21T16:20"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 5 - Luiz Carlos Merten"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "12 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 116
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/100-dias/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-22T16:20"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 5 - Luiz Carlos Merten"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "12 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 116
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/100-dias/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-23T16:20"
      },
      "lugar": "cine-belas-artes",
      "sala": {
@@ -860,7 +2635,7 @@
    },
    "origens": [
     {
-     "coletado_em": "2026-12-16T14:27:40-03:00",
+     "coletado_em": "2026-12-18T09:58:05-03:00",
      "fonte": "belasartes",
      "url": "https://www.cinebelasartes.com.br/"
     }
@@ -882,7 +2657,127 @@
      "inicio": {
       "o": 0,
       "obs": "ano deduzido: o site escreve dia/mês",
-      "v": "2026-12-16T15:00"
+      "v": "2026-12-18T15:00"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 5 - Luiz Carlos Merten"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "12 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 62
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/tarkovsky-tempo-de-viagem/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-19T15:00"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 5 - Luiz Carlos Merten"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "12 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 62
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/tarkovsky-tempo-de-viagem/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-20T15:00"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 5 - Luiz Carlos Merten"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "12 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 62
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/tarkovsky-tempo-de-viagem/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-21T15:00"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 5 - Luiz Carlos Merten"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "12 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 62
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/tarkovsky-tempo-de-viagem/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-22T15:00"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 5 - Luiz Carlos Merten"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "12 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 62
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/tarkovsky-tempo-de-viagem/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-23T15:00"
      },
      "lugar": "cine-belas-artes",
      "sala": {
@@ -925,7 +2820,7 @@
    },
    "origens": [
     {
-     "coletado_em": "2026-12-16T14:27:40-03:00",
+     "coletado_em": "2026-12-18T09:58:05-03:00",
      "fonte": "belasartes",
      "url": "https://www.cinebelasartes.com.br/"
     }
@@ -947,7 +2842,127 @@
      "inicio": {
       "o": 0,
       "obs": "ano deduzido: o site escreve dia/mês",
-      "v": "2026-12-16T18:40"
+      "v": "2026-12-18T18:40"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 5 - Luiz Carlos Merten"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "18 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 85
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/jim-queen/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-19T18:40"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 5 - Luiz Carlos Merten"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "18 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 85
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/jim-queen/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-20T18:40"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 5 - Luiz Carlos Merten"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "18 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 85
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/jim-queen/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-21T18:40"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 5 - Luiz Carlos Merten"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "18 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 85
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/jim-queen/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-22T18:40"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 5 - Luiz Carlos Merten"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "18 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 85
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/jim-queen/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-23T18:40"
      },
      "lugar": "cine-belas-artes",
      "sala": {
@@ -976,6 +2991,191 @@
    },
    "ficha": {
     "o": 0,
+    "v": "Direção: Andrey Zvyagintsev | Alemanha"
+   },
+   "id": "belasartes-minotauro",
+   "imagem": {
+    "credito": "Cartaz / Divulgação / Cine Belas Artes",
+    "o": 0,
+    "v": "https://nyc3.digitaloceanspaces.com/assets.cinebelasartes.com.br/wp-content/uploads/2026/12/minotauro-1.png"
+   },
+   "link_fonte": {
+    "o": 0,
+    "v": "https://www.cinebelasartes.com.br/filme/minotauro/"
+   },
+   "origens": [
+    {
+     "coletado_em": "2026-12-18T09:58:05-03:00",
+     "fonte": "belasartes",
+     "url": "https://www.cinebelasartes.com.br/"
+    }
+   ],
+   "sessoes": [
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "14 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 135
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/minotauro/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-18T20:30"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 5 - Luiz Carlos Merten"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "14 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 135
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/minotauro/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-19T20:30"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 5 - Luiz Carlos Merten"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "14 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 135
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/minotauro/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-20T20:30"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 5 - Luiz Carlos Merten"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "14 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 135
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/minotauro/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-21T20:30"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 5 - Luiz Carlos Merten"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "14 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 135
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/minotauro/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-22T20:30"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 5 - Luiz Carlos Merten"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "14 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 135
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/minotauro/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-23T20:30"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 5 - Luiz Carlos Merten"
+     }
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "Minotauro"
+   },
+   "trecho": {
+    "o": 0,
+    "v": "Rússia, 2022. Quando Gleb, um diretor de empresa bem-sucedido, se vê sitiado por pressões corporativas crescentes e por um mundo cada vez mais instável, o colapso de sua vida cuidadosamente organizada acelera rumo à…"
+   }
+  },
+  {
+   "area": {
+    "o": 0,
+    "v": "cinema"
+   },
+   "categoria": {
+    "o": 0,
+    "v": "Drama"
+   },
+   "ficha": {
+    "o": 0,
     "v": "Direção: André Sturm | Brasil"
    },
    "id": "belasartes-a-conspiracao-condor",
@@ -990,7 +3190,7 @@
    },
    "origens": [
     {
-     "coletado_em": "2026-12-16T14:27:40-03:00",
+     "coletado_em": "2026-12-18T09:58:05-03:00",
      "fonte": "belasartes",
      "url": "https://www.cinebelasartes.com.br/"
     }
@@ -1012,7 +3212,79 @@
      "inicio": {
       "o": 0,
       "obs": "ano deduzido: o site escreve dia/mês",
-      "v": "2026-12-16T14:00"
+      "v": "2026-12-18T14:00"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 6 - Léo Mendes"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "12 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 113
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/a-conspiracao-condor/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-21T14:00"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 6 - Léo Mendes"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "12 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 113
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/a-conspiracao-condor/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-22T14:00"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 6 - Léo Mendes"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "12 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 113
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/a-conspiracao-condor/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-23T14:00"
      },
      "lugar": "cine-belas-artes",
      "sala": {
@@ -1055,7 +3327,7 @@
    },
    "origens": [
     {
-     "coletado_em": "2026-12-16T14:27:40-03:00",
+     "coletado_em": "2026-12-18T09:58:05-03:00",
      "fonte": "belasartes",
      "url": "https://www.cinebelasartes.com.br/"
     }
@@ -1077,7 +3349,127 @@
      "inicio": {
       "o": 0,
       "obs": "ano deduzido: o site escreve dia/mês",
-      "v": "2026-12-16T16:30"
+      "v": "2026-12-18T16:30"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 6 - Léo Mendes"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "12 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 90
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/meu-verao-na-sicilia/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-19T16:30"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 6 - Léo Mendes"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "12 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 90
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/meu-verao-na-sicilia/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-20T16:30"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 6 - Léo Mendes"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "12 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 90
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/meu-verao-na-sicilia/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-21T16:30"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 6 - Léo Mendes"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "12 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 90
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/meu-verao-na-sicilia/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-22T16:30"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 6 - Léo Mendes"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "12 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 90
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/meu-verao-na-sicilia/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-23T16:30"
      },
      "lugar": "cine-belas-artes",
      "sala": {
@@ -1102,25 +3494,25 @@
    },
    "categoria": {
     "o": 0,
-    "v": "Animação"
+    "v": "Romance"
    },
    "ficha": {
     "o": 0,
-    "v": "Direção: Brad Bird | Canadá"
+    "v": "Direção: Adrian Chiarella | Austrália"
    },
-   "id": "belasartes-ray-gunn",
+   "id": "belasartes-leviticus-ritual-de-sangue",
    "imagem": {
     "credito": "Cartaz / Divulgação / Cine Belas Artes",
     "o": 0,
-    "v": "https://nyc3.digitaloceanspaces.com/assets.cinebelasartes.com.br/wp-content/uploads/2026/12/ray-gunn-1.jpg"
+    "v": "https://nyc3.digitaloceanspaces.com/assets.cinebelasartes.com.br/wp-content/uploads/2026/11/leviticus_poster_21x30-1.jpg"
    },
    "link_fonte": {
     "o": 0,
-    "v": "https://www.cinebelasartes.com.br/filme/ray-gunn/"
+    "v": "https://www.cinebelasartes.com.br/filme/leviticus-ritual-de-sangue/"
    },
    "origens": [
     {
-     "coletado_em": "2026-12-16T14:27:40-03:00",
+     "coletado_em": "2026-12-18T09:58:05-03:00",
      "fonte": "belasartes",
      "url": "https://www.cinebelasartes.com.br/"
     }
@@ -1129,20 +3521,140 @@
     {
      "classificacao": {
       "o": 0,
-      "v": "14 anos"
+      "v": "16 anos"
      },
      "duracao_min": {
       "o": 0,
-      "v": 119
+      "v": 88
      },
      "ingresso": {
       "o": 0,
-      "v": "https://www.cinebelasartes.com.br/filme/ray-gunn/"
+      "v": "https://www.cinebelasartes.com.br/filme/leviticus-ritual-de-sangue/"
      },
      "inicio": {
       "o": 0,
       "obs": "ano deduzido: o site escreve dia/mês",
-      "v": "2026-12-16T18:20"
+      "v": "2026-12-18T18:30"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 6 - Léo Mendes"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "16 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 88
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/leviticus-ritual-de-sangue/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-19T18:30"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 6 - Léo Mendes"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "16 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 88
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/leviticus-ritual-de-sangue/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-20T18:30"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 6 - Léo Mendes"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "16 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 88
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/leviticus-ritual-de-sangue/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-21T18:30"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 6 - Léo Mendes"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "16 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 88
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/leviticus-ritual-de-sangue/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-22T18:30"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 6 - Léo Mendes"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "16 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 88
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/leviticus-ritual-de-sangue/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-23T18:30"
      },
      "lugar": "cine-belas-artes",
      "sala": {
@@ -1153,11 +3665,11 @@
    ],
    "titulo": {
     "o": 0,
-    "v": "Ray Gunn"
+    "v": "Leviticus: Ritual de Sangue"
    },
    "trecho": {
     "o": 0,
-    "v": "Em Metropia, uma gigantesca cidade de um futuro alternativo imaginado a partir de 1939, o detetive particular Raymond Gunn é envolvido em um caso que reúne alienígenas, assassinato e uma estrela multimídia chamada Venus…"
+    "v": "Dois adolescentes precisam escapar de um monstro violento capaz de se transformar na pessoa que a vítima mais deseja no mundo. Por estarem apaixonados, a criatura assume a aparência de um para atrair o outro,…"
    }
   },
   {
@@ -1185,7 +3697,7 @@
    },
    "origens": [
     {
-     "coletado_em": "2026-12-16T14:27:40-03:00",
+     "coletado_em": "2026-12-18T09:58:05-03:00",
      "fonte": "belasartes",
      "url": "https://www.cinebelasartes.com.br/"
     }
@@ -1207,7 +3719,127 @@
      "inicio": {
       "o": 0,
       "obs": "ano deduzido: o site escreve dia/mês",
-      "v": "2026-12-16T20:40"
+      "v": "2026-12-18T20:20"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 6 - Léo Mendes"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "16 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 116
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/cavalo-selvagem-nove/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-19T20:20"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 6 - Léo Mendes"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "16 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 116
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/cavalo-selvagem-nove/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-20T20:20"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 6 - Léo Mendes"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "16 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 116
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/cavalo-selvagem-nove/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-21T20:20"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 6 - Léo Mendes"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "16 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 116
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/cavalo-selvagem-nove/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-22T20:20"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 6 - Léo Mendes"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "16 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 116
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/cavalo-selvagem-nove/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-23T20:20"
      },
      "lugar": "cine-belas-artes",
      "sala": {
@@ -1250,7 +3882,7 @@
    },
    "origens": [
     {
-     "coletado_em": "2026-12-16T14:27:40-03:00",
+     "coletado_em": "2026-12-18T09:58:05-03:00",
      "fonte": "belasartes",
      "url": "https://www.cinebelasartes.com.br/"
     }
@@ -1272,7 +3904,55 @@
      "inicio": {
       "o": 0,
       "obs": "ano deduzido: o site escreve dia/mês",
-      "v": "2026-12-16T14:00"
+      "v": "2026-12-19T14:00"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 6 - Léo Mendes"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "14 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 123
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/as-provadoras-de-hitler/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-20T14:00"
+     },
+     "lugar": "cine-belas-artes",
+     "sala": {
+      "o": 0,
+      "v": "Sala 6 - Léo Mendes"
+     }
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "14 anos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 123
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://www.cinebelasartes.com.br/filme/as-provadoras-de-hitler/"
+     },
+     "inicio": {
+      "o": 0,
+      "obs": "ano deduzido: o site escreve dia/mês",
+      "v": "2026-12-23T14:00"
      },
      "lugar": "cine-belas-artes",
      "sala": {
@@ -1304,7 +3984,7 @@
    },
    "origens": [
     {
-     "coletado_em": "2026-12-16T14:27:40-03:00",
+     "coletado_em": "2026-12-18T09:58:05-03:00",
      "fonte": "belasartes",
      "url": "https://www.cinebelasartes.com.br/"
     }
@@ -1315,6 +3995,6 @@
    }
   }
  ],
- "ok": false,
- "rodou_em": "2026-12-17T10:22:15-03:00"
+ "ok": true,
+ "rodou_em": "2026-12-18T09:58:05-03:00"
 }

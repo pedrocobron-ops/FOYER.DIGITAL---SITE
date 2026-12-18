@@ -1,5 +1,5 @@
 {
- "coletado_em": "2026-12-17T10:21:58-03:00",
+ "coletado_em": "2026-12-18T09:57:50-03:00",
  "fonte": "municipal",
  "itens": [
   {
@@ -23,7 +23,7 @@
    },
    "origens": [
     {
-     "coletado_em": "2026-12-17T10:21:46-03:00",
+     "coletado_em": "2026-12-18T09:57:45-03:00",
      "fonte": "municipal",
      "url": "https://theatromunicipal.org.br/eventos/corpo-sonoro/"
     }
@@ -57,6 +57,77 @@
   {
    "area": {
     "o": 0,
+    "v": "musica"
+   },
+   "categoria": {
+    "o": 0,
+    "v": "Concertos"
+   },
+   "id": "municipal-9761",
+   "imagem": {
+    "credito": "Divulgação / Theatro Municipal",
+    "o": 0,
+    "v": "https://theatromunicipal.org.br/wp-content/uploads/2025/08/LARISSAPAZ-7084-e1755567673937.jpg"
+   },
+   "link_fonte": {
+    "o": 0,
+    "v": "https://theatromunicipal.org.br/eventos/concerto-noite-de-festa/"
+   },
+   "origens": [
+    {
+     "coletado_em": "2026-12-18T09:57:45-03:00",
+     "fonte": "municipal",
+     "url": "https://theatromunicipal.org.br/eventos/concerto-noite-de-festa/"
+    }
+   ],
+   "sessoes": [
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "Livre para todos os públicos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 80
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://theatromunicipalsp.byinti.com/#/event/noite-de-festa"
+     },
+     "inicio": {
+      "o": 0,
+      "v": "2026-12-18T20:00"
+     },
+     "lugar": "theatro-municipal"
+    },
+    {
+     "classificacao": {
+      "o": 0,
+      "v": "Livre para todos os públicos"
+     },
+     "duracao_min": {
+      "o": 0,
+      "v": 80
+     },
+     "ingresso": {
+      "o": 0,
+      "v": "https://theatromunicipalsp.byinti.com/#/event/noite-de-festa"
+     },
+     "inicio": {
+      "o": 0,
+      "v": "2026-12-19T17:00"
+     },
+     "lugar": "theatro-municipal"
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "Noite de Festa"
+   }
+  },
+  {
+   "area": {
+    "o": 0,
     "v": "danca"
    },
    "categoria": {
@@ -81,20 +152,6 @@
     }
    ],
    "sessoes": [
-    {
-     "classificacao": {
-      "o": 0,
-      "v": "Acima de 16 anos"
-     },
-     "duracao_min": {
-      "o": 0,
-      "v": 60
-     },
-     "inicio": {
-      "o": 0,
-      "v": "2026-12-17T20:30"
-     }
-    },
     {
      "classificacao": {
       "o": 0,
@@ -193,77 +250,6 @@
   {
    "area": {
     "o": 0,
-    "v": "musica"
-   },
-   "categoria": {
-    "o": 0,
-    "v": "Concertos"
-   },
-   "id": "municipal-9761",
-   "imagem": {
-    "credito": "Divulgação / Theatro Municipal",
-    "o": 0,
-    "v": "https://theatromunicipal.org.br/wp-content/uploads/2025/08/LARISSAPAZ-7084-e1755567673937.jpg"
-   },
-   "link_fonte": {
-    "o": 0,
-    "v": "https://theatromunicipal.org.br/eventos/concerto-noite-de-festa/"
-   },
-   "origens": [
-    {
-     "coletado_em": "2026-12-17T10:21:46-03:00",
-     "fonte": "municipal",
-     "url": "https://theatromunicipal.org.br/eventos/concerto-noite-de-festa/"
-    }
-   ],
-   "sessoes": [
-    {
-     "classificacao": {
-      "o": 0,
-      "v": "Livre para todos os públicos"
-     },
-     "duracao_min": {
-      "o": 0,
-      "v": 80
-     },
-     "ingresso": {
-      "o": 0,
-      "v": "https://theatromunicipalsp.byinti.com/#/event/noite-de-festa"
-     },
-     "inicio": {
-      "o": 0,
-      "v": "2026-12-18T20:00"
-     },
-     "lugar": "theatro-municipal"
-    },
-    {
-     "classificacao": {
-      "o": 0,
-      "v": "Livre para todos os públicos"
-     },
-     "duracao_min": {
-      "o": 0,
-      "v": 80
-     },
-     "ingresso": {
-      "o": 0,
-      "v": "https://theatromunicipalsp.byinti.com/#/event/noite-de-festa"
-     },
-     "inicio": {
-      "o": 0,
-      "v": "2026-12-19T17:00"
-     },
-     "lugar": "theatro-municipal"
-    }
-   ],
-   "titulo": {
-    "o": 0,
-    "v": "Noite de Festa"
-   }
-  },
-  {
-   "area": {
-    "o": 0,
     "v": "teatro"
    },
    "categoria": {
@@ -344,7 +330,7 @@
    },
    "origens": [
     {
-     "coletado_em": "2026-12-17T10:21:46-03:00",
+     "coletado_em": "2026-12-18T09:57:45-03:00",
      "fonte": "municipal",
      "url": "https://theatromunicipal.org.br/eventos/corpo-sonoro/"
     }
@@ -353,5 +339,5 @@
  ],
  "nota": "65 páginas de evento conferidas",
  "ok": true,
- "rodou_em": "2026-12-17T10:21:58-03:00"
+ "rodou_em": "2026-12-18T09:57:50-03:00"
 }
