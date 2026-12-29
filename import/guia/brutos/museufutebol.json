@@ -1,7 +1,163 @@
 {
- "coletado_em": "2026-12-28T13:56:08-03:00",
+ "coletado_em": "2026-12-29T12:11:03-03:00",
  "fonte": "museufutebol",
  "itens": [
+  {
+   "area": {
+    "o": 0,
+    "v": "eventos"
+   },
+   "id": "museufutebol-reciclando-o-jogo-com-maravilixo",
+   "imagem": {
+    "credito": "Divulgação / Museu do Futebol",
+    "o": 0,
+    "v": "https://museudofutebol.org.br/wp-content/uploads/2026/12/Ferias-no-Museu-Poster-768x467.png"
+   },
+   "link_fonte": {
+    "o": 0,
+    "v": "https://museudofutebol.org.br/evento/reciclando-o-jogo-com-maravilixo/"
+   },
+   "origens": [
+    {
+     "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23377",
+     "coletado_em": "2026-12-29T12:11:03-03:00",
+     "fonte": "museufutebol",
+     "url": "https://museudofutebol.org.br/evento/reciclando-o-jogo-com-maravilixo/"
+    },
+    {
+     "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23380",
+     "coletado_em": "2026-12-29T12:11:03-03:00",
+     "fonte": "museufutebol",
+     "url": "https://museudofutebol.org.br/evento/reciclando-o-jogo-com-maravilixo-2/"
+    }
+   ],
+   "sessoes": [
+    {
+     "fim": {
+      "o": 0,
+      "v": "2027-01-09T14:00"
+     },
+     "inicio": {
+      "o": 0,
+      "v": "2027-01-09T11:00"
+     },
+     "link": {
+      "o": 0,
+      "v": "https://museudofutebol.org.br/evento/reciclando-o-jogo-com-maravilixo/"
+     },
+     "lugar": "museu-do-futebol",
+     "preco": {
+      "o": 0,
+      "v": "Livre"
+     }
+    },
+    {
+     "fim": {
+      "o": 1,
+      "v": "2027-01-23T14:00"
+     },
+     "inicio": {
+      "o": 1,
+      "v": "2027-01-23T11:00"
+     },
+     "link": {
+      "o": 1,
+      "v": "https://museudofutebol.org.br/evento/reciclando-o-jogo-com-maravilixo-2/"
+     },
+     "lugar": "museu-do-futebol",
+     "preco": {
+      "o": 1,
+      "v": "Livre"
+     }
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "Reciclando o Jogo com Maravilixo"
+   },
+   "trecho": {
+    "o": 0,
+    "v": "Uma oficina que une criatividade, sustentabilidade e futebol! Por meio da técnica de prensagem térmica, o público será convidado a transformar sacolas plásticas em novos objetos inspirados no universo do futebol. A…"
+   }
+  },
+  {
+   "area": {
+    "o": 0,
+    "v": "eventos"
+   },
+   "id": "museufutebol-futebolverso-com-gibiteca-balao",
+   "imagem": {
+    "credito": "Divulgação / Museu do Futebol",
+    "o": 0,
+    "v": "https://museudofutebol.org.br/wp-content/uploads/2026/12/Ferias-no-Museu-Poster-768x467.png"
+   },
+   "link_fonte": {
+    "o": 0,
+    "v": "https://museudofutebol.org.br/evento/futebolverso-com-gibiteca-balao/"
+   },
+   "origens": [
+    {
+     "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23383",
+     "coletado_em": "2026-12-29T12:11:03-03:00",
+     "fonte": "museufutebol",
+     "url": "https://museudofutebol.org.br/evento/futebolverso-com-gibiteca-balao/"
+    },
+    {
+     "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23385",
+     "coletado_em": "2026-12-29T12:11:03-03:00",
+     "fonte": "museufutebol",
+     "url": "https://museudofutebol.org.br/evento/futebolverso-com-gibiteca-balao-2/"
+    }
+   ],
+   "sessoes": [
+    {
+     "fim": {
+      "o": 0,
+      "v": "2027-01-16T15:30"
+     },
+     "inicio": {
+      "o": 0,
+      "v": "2027-01-16T10:30"
+     },
+     "link": {
+      "o": 0,
+      "v": "https://museudofutebol.org.br/evento/futebolverso-com-gibiteca-balao/"
+     },
+     "lugar": "museu-do-futebol",
+     "preco": {
+      "o": 0,
+      "v": "Livre"
+     }
+    },
+    {
+     "fim": {
+      "o": 1,
+      "v": "2027-01-30T15:30"
+     },
+     "inicio": {
+      "o": 1,
+      "v": "2027-01-30T10:30"
+     },
+     "link": {
+      "o": 1,
+      "v": "https://museudofutebol.org.br/evento/futebolverso-com-gibiteca-balao-2/"
+     },
+     "lugar": "museu-do-futebol",
+     "preco": {
+      "o": 1,
+      "v": "Livre"
+     }
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "Futebolverso com Gibiteca Balão"
+   },
+   "trecho": {
+    "o": 0,
+    "v": "Uma atividade que une futebol, diversão e cultura geek! A programação reúne jogos de tabuleiro, RPG, retrogames, histórias em quadrinhos e atividades de swordplay, convidando o público a explorar diferentes linguagens,…"
+   }
+  },
   {
    "area": {
     "o": 0,
@@ -20,13 +176,13 @@
    "origens": [
     {
      "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23265",
-     "coletado_em": "2026-12-28T13:56:08-03:00",
+     "coletado_em": "2026-12-29T12:11:03-03:00",
      "fonte": "museufutebol",
      "url": "https://museudofutebol.org.br/evento/encontro-de-colecionadores-de-figurinhas-136/"
     },
     {
      "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23267",
-     "coletado_em": "2026-12-28T13:56:08-03:00",
+     "coletado_em": "2026-12-29T12:11:03-03:00",
      "fonte": "museufutebol",
      "url": "https://museudofutebol.org.br/evento/encontro-de-colecionadores-de-figurinhas-137/"
     }
@@ -102,7 +258,7 @@
    },
    "origens": [
     {
-     "coletado_em": "2026-12-28T13:56:08-03:00",
+     "coletado_em": "2026-12-29T12:11:03-03:00",
      "fonte": "museufutebol",
      "url": "https://www.museudofutebol.org.br"
     }
@@ -113,7 +269,7 @@
    }
   }
  ],
- "nota": "2 sessões nos próximos 45 dias",
+ "nota": "6 sessões nos próximos 45 dias",
  "ok": true,
- "rodou_em": "2026-12-28T13:56:08-03:00"
+ "rodou_em": "2026-12-29T12:11:03-03:00"
 }
