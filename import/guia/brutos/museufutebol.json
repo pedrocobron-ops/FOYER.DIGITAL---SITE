@@ -1,7 +1,60 @@
 {
- "coletado_em": "2026-12-29T12:11:03-03:00",
+ "coletado_em": "2026-12-30T11:31:00-03:00",
  "fonte": "museufutebol",
  "itens": [
+  {
+   "area": {
+    "o": 0,
+    "v": "eventos"
+   },
+   "id": "museufutebol-super-terca",
+   "imagem": {
+    "credito": "Divulgação / Museu do Futebol",
+    "o": 0,
+    "v": "https://museudofutebol.org.br/wp-content/uploads/2025/04/Museu_20240703_001_NiltonFukuda-768x410.jpg"
+   },
+   "link_fonte": {
+    "o": 0,
+    "v": "https://museudofutebol.org.br/evento/super-terca-18/"
+   },
+   "origens": [
+    {
+     "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23392",
+     "coletado_em": "2026-12-30T11:31:00-03:00",
+     "fonte": "museufutebol",
+     "url": "https://museudofutebol.org.br/evento/super-terca-18/"
+    }
+   ],
+   "sessoes": [
+    {
+     "fim": {
+      "o": 0,
+      "v": "2027-01-05T21:00"
+     },
+     "inicio": {
+      "o": 0,
+      "v": "2027-01-05T09:00"
+     },
+     "link": {
+      "o": 0,
+      "v": "https://museudofutebol.org.br/evento/super-terca-18/"
+     },
+     "lugar": "museu-do-futebol",
+     "sala": {
+      "o": 0,
+      "v": "Museu do Futebol"
+     }
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "Super Terça"
+   },
+   "trecho": {
+    "o": 0,
+    "v": "Na primeira terça-feira de cada mês, o Museu do Futebol tem horário estendido até às 21h e entrada gratuita, com acesso permitido até às 20h."
+   }
+  },
   {
    "area": {
     "o": 0,
@@ -20,13 +73,13 @@
    "origens": [
     {
      "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23377",
-     "coletado_em": "2026-12-29T12:11:03-03:00",
+     "coletado_em": "2026-12-30T11:31:00-03:00",
      "fonte": "museufutebol",
      "url": "https://museudofutebol.org.br/evento/reciclando-o-jogo-com-maravilixo/"
     },
     {
      "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23380",
-     "coletado_em": "2026-12-29T12:11:03-03:00",
+     "coletado_em": "2026-12-30T11:31:00-03:00",
      "fonte": "museufutebol",
      "url": "https://museudofutebol.org.br/evento/reciclando-o-jogo-com-maravilixo-2/"
     }
@@ -98,13 +151,13 @@
    "origens": [
     {
      "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23383",
-     "coletado_em": "2026-12-29T12:11:03-03:00",
+     "coletado_em": "2026-12-30T11:31:00-03:00",
      "fonte": "museufutebol",
      "url": "https://museudofutebol.org.br/evento/futebolverso-com-gibiteca-balao/"
     },
     {
      "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23385",
-     "coletado_em": "2026-12-29T12:11:03-03:00",
+     "coletado_em": "2026-12-30T11:31:00-03:00",
      "fonte": "museufutebol",
      "url": "https://museudofutebol.org.br/evento/futebolverso-com-gibiteca-balao-2/"
     }
@@ -176,13 +229,13 @@
    "origens": [
     {
      "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23265",
-     "coletado_em": "2026-12-29T12:11:03-03:00",
+     "coletado_em": "2026-12-30T11:31:00-03:00",
      "fonte": "museufutebol",
      "url": "https://museudofutebol.org.br/evento/encontro-de-colecionadores-de-figurinhas-136/"
     },
     {
      "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23267",
-     "coletado_em": "2026-12-29T12:11:03-03:00",
+     "coletado_em": "2026-12-30T11:31:00-03:00",
      "fonte": "museufutebol",
      "url": "https://museudofutebol.org.br/evento/encontro-de-colecionadores-de-figurinhas-137/"
     }
@@ -258,7 +311,7 @@
    },
    "origens": [
     {
-     "coletado_em": "2026-12-29T12:11:03-03:00",
+     "coletado_em": "2026-12-30T11:31:00-03:00",
      "fonte": "museufutebol",
      "url": "https://www.museudofutebol.org.br"
     }
@@ -269,7 +322,7 @@
    }
   }
  ],
- "nota": "6 sessões nos próximos 45 dias",
+ "nota": "7 sessões nos próximos 45 dias",
  "ok": true,
- "rodou_em": "2026-12-29T12:11:03-03:00"
+ "rodou_em": "2026-12-30T11:31:00-03:00"
 }
