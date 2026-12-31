@@ -1,7 +1,135 @@
 {
- "coletado_em": "2026-12-30T11:31:00-03:00",
+ "coletado_em": "2026-12-31T11:42:05-03:00",
  "fonte": "museufutebol",
  "itens": [
+  {
+   "area": {
+    "o": 0,
+    "v": "cursos"
+   },
+   "id": "museufutebol-visitas-educativas-para-publico-espontaneo",
+   "imagem": {
+    "credito": "Divulgação / Museu do Futebol",
+    "o": 0,
+    "v": "https://museudofutebol.org.br/wp-content/uploads/2024/12/0817_Amaury_02-1-768x435.jpg"
+   },
+   "link_fonte": {
+    "o": 0,
+    "v": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-375/"
+   },
+   "origens": [
+    {
+     "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23402",
+     "coletado_em": "2026-12-31T11:42:05-03:00",
+     "fonte": "museufutebol",
+     "url": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-375/"
+    },
+    {
+     "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23404",
+     "coletado_em": "2026-12-31T11:42:05-03:00",
+     "fonte": "museufutebol",
+     "url": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-376/"
+    },
+    {
+     "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23408",
+     "coletado_em": "2026-12-31T11:42:05-03:00",
+     "fonte": "museufutebol",
+     "url": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-378/"
+    },
+    {
+     "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23406",
+     "coletado_em": "2026-12-31T11:42:05-03:00",
+     "fonte": "museufutebol",
+     "url": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-377/"
+    }
+   ],
+   "sessoes": [
+    {
+     "fim": {
+      "o": 0,
+      "v": "2027-01-02T12:30"
+     },
+     "inicio": {
+      "o": 0,
+      "v": "2027-01-02T11:00"
+     },
+     "link": {
+      "o": 0,
+      "v": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-375/"
+     },
+     "lugar": "museu-do-futebol",
+     "sala": {
+      "o": 0,
+      "v": "Grande Área"
+     }
+    },
+    {
+     "fim": {
+      "o": 1,
+      "v": "2027-01-02T15:30"
+     },
+     "inicio": {
+      "o": 1,
+      "v": "2027-01-02T14:00"
+     },
+     "link": {
+      "o": 1,
+      "v": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-376/"
+     },
+     "lugar": "museu-do-futebol",
+     "sala": {
+      "o": 1,
+      "v": "Grande Área"
+     }
+    },
+    {
+     "fim": {
+      "o": 2,
+      "v": "2027-01-03T12:30"
+     },
+     "inicio": {
+      "o": 2,
+      "v": "2027-01-03T11:00"
+     },
+     "link": {
+      "o": 2,
+      "v": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-378/"
+     },
+     "lugar": "museu-do-futebol",
+     "sala": {
+      "o": 2,
+      "v": "Grande Área"
+     }
+    },
+    {
+     "fim": {
+      "o": 3,
+      "v": "2027-01-03T15:30"
+     },
+     "inicio": {
+      "o": 3,
+      "v": "2027-01-03T14:00"
+     },
+     "link": {
+      "o": 3,
+      "v": "https://museudofutebol.org.br/evento/visitas-educativas-para-publico-espontaneo-377/"
+     },
+     "lugar": "museu-do-futebol",
+     "sala": {
+      "o": 3,
+      "v": "Grande Área"
+     }
+    }
+   ],
+   "titulo": {
+    "o": 0,
+    "v": "Visitas educativas para público espontâneo"
+   },
+   "trecho": {
+    "o": 0,
+    "v": "Nos fins de semana e feriados, o Museu do Futebol oferece visitas acompanhadas pelo time educativo, com grupos de até 15 pessoas por ordem de chegada. A experiência dura cerca de 11h30, começa pela mostra temporária e…"
+   }
+  },
   {
    "area": {
     "o": 0,
@@ -20,7 +148,7 @@
    "origens": [
     {
      "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23392",
-     "coletado_em": "2026-12-30T11:31:00-03:00",
+     "coletado_em": "2026-12-31T11:42:05-03:00",
      "fonte": "museufutebol",
      "url": "https://museudofutebol.org.br/evento/super-terca-18/"
     }
@@ -73,13 +201,13 @@
    "origens": [
     {
      "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23377",
-     "coletado_em": "2026-12-30T11:31:00-03:00",
+     "coletado_em": "2026-12-31T11:42:05-03:00",
      "fonte": "museufutebol",
      "url": "https://museudofutebol.org.br/evento/reciclando-o-jogo-com-maravilixo/"
     },
     {
      "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23380",
-     "coletado_em": "2026-12-30T11:31:00-03:00",
+     "coletado_em": "2026-12-31T11:42:05-03:00",
      "fonte": "museufutebol",
      "url": "https://museudofutebol.org.br/evento/reciclando-o-jogo-com-maravilixo-2/"
     }
@@ -151,13 +279,13 @@
    "origens": [
     {
      "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23383",
-     "coletado_em": "2026-12-30T11:31:00-03:00",
+     "coletado_em": "2026-12-31T11:42:05-03:00",
      "fonte": "museufutebol",
      "url": "https://museudofutebol.org.br/evento/futebolverso-com-gibiteca-balao/"
     },
     {
      "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23385",
-     "coletado_em": "2026-12-30T11:31:00-03:00",
+     "coletado_em": "2026-12-31T11:42:05-03:00",
      "fonte": "museufutebol",
      "url": "https://museudofutebol.org.br/evento/futebolverso-com-gibiteca-balao-2/"
     }
@@ -229,13 +357,13 @@
    "origens": [
     {
      "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23265",
-     "coletado_em": "2026-12-30T11:31:00-03:00",
+     "coletado_em": "2026-12-31T11:42:05-03:00",
      "fonte": "museufutebol",
      "url": "https://museudofutebol.org.br/evento/encontro-de-colecionadores-de-figurinhas-136/"
     },
     {
      "api": "https://museudofutebol.org.br/wp-json/tribe/events/v1/events/23267",
-     "coletado_em": "2026-12-30T11:31:00-03:00",
+     "coletado_em": "2026-12-31T11:42:05-03:00",
      "fonte": "museufutebol",
      "url": "https://museudofutebol.org.br/evento/encontro-de-colecionadores-de-figurinhas-137/"
     }
@@ -311,7 +439,7 @@
    },
    "origens": [
     {
-     "coletado_em": "2026-12-30T11:31:00-03:00",
+     "coletado_em": "2026-12-31T11:42:05-03:00",
      "fonte": "museufutebol",
      "url": "https://www.museudofutebol.org.br"
     }
@@ -322,7 +450,7 @@
    }
   }
  ],
- "nota": "7 sessões nos próximos 45 dias",
+ "nota": "11 sessões nos próximos 45 dias",
  "ok": true,
- "rodou_em": "2026-12-30T11:31:00-03:00"
+ "rodou_em": "2026-12-31T11:42:05-03:00"
 }
